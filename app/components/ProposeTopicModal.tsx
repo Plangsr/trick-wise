@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { AlertCircle, CheckCircle2, X } from "lucide-react";
 import { apiFetch, slugifyAscii } from "@/app/components/api";
 import type { Category, Topic } from "@/types/domain";
@@ -29,6 +29,16 @@ export function ProposeTopicModal({
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [successMessage, setSuccessMessage] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    setCategoryId(defaultCategoryId || categories[0]?.id || "");
+    setTitleTh("");
+    setSlug("");
+    setDescription("");
+    setError(null);
+    setSuccessMessage(null);
+  }, [open, defaultCategoryId, categories]);
 
   if (!open) return null;
 

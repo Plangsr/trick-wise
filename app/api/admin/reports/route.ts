@@ -5,6 +5,7 @@ import {
   jsonError,
   jsonOk,
   jsonRateLimited,
+  parseUuidParam,
   readBoundedJson,
 } from "@/lib/http";
 import { checkRateLimit } from "@/lib/rate-limit";
@@ -13,6 +14,14 @@ import { adminReportActionSchema } from "@/lib/validation";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+
+function truncatePreview(text: string | null | undefined, maxLen = 140): string | null {
+  if (!text) return null;
+  const normalized = text.replace(/\s+/g, " ").trim();
+  if (!normalized) return null;
+  if (normalized.length <= maxLen) return normalized;
+  return `${normalized.slice(0, maxLen - 1).trimEnd()}…`;
+}
 
 export async function GET(req: Request) {
   try {
@@ -42,6 +51,8 @@ export async function GET(req: Request) {
       id: string;
       reporter_id: string | null;
       resolved_by: string | null;
+      target_type: string;
+      target_id: string;
       [key: string]: unknown;
     }>;
 
@@ -53,26 +64,128 @@ export async function GET(req: Request) {
       ),
     );
 
-    const profileMap = new Map<string, { id: string; display_name: string; role: string }>();
-    if (userIds.length > 0) {
-      const { data: profiles } = await admin
-        .from("profiles")
-        .select("id, display_name, role")
-        .in("id", userIds);
-      for (const p of (profiles ?? []) as Array<{
-        id: string;
-        display_name: string;
-        role: string;
-      }>) {
-        profileMap.set(p.id, p);
-      }
+    const postTargetIds: string[] = [];
+    const commentTargetIds: string[] = [];
+    const reviewTargetIds: string[] = [];
+    const referenceTargetIds: string[] = [];
+
+    for (const r of rows) {
+      const validId = parseUuidParam(r.target_id);
+      if (!validId) continue;
+      if (r.target_type === "post") postTargetIds.push(validId);
+      else if (r.target_type === "comment") commentTargetIds.push(validId);
+      else if (r.target_type === "review") reviewTargetIds.push(validId);
+      else if (r.target_type === "reference") referenceTargetIds.push(validId);
     }
 
-    const reports = rows.map((row) => ({
-      ...row,
-      reporter: row.reporter_id ? profileMap.get(row.reporter_id) ?? null : null,
-      resolver: row.resolved_by ? profileMap.get(row.resolved_by) ?? null : null,
-    }));
+    const uniquePosts = Array.from(new Set(postTargetIds));
+    const uniqueComments = Array.from(new Set(commentTargetIds));
+    const uniqueReviews = Array.from(new Set(reviewTargetIds));
+    const uniqueReferences = Array.from(new Set(referenceTargetIds));
+
+    const [profilesRes, postsRes, commentsRes, reviewsRes, referencesRes] =
+      await Promise.all([
+        userIds.length > 0
+          ? admin.from("profiles").select("id, display_name, role").in("id", userIds)
+          : Promise.resolve({ data: [] }),
+        uniquePosts.length > 0
+          ? admin.from("posts").select("id, title, summary").in("id", uniquePosts)
+          : Promise.resolve({ data: [] }),
+        uniqueComments.length > 0
+          ? admin.from("comments").select("id, post_id, body").in("id", uniqueComments)
+          : Promise.resolve({ data: [] }),
+        uniqueReviews.length > 0
+          ? admin
+              .from("reviews")
+              .select("id, post_id, practicality_score, ease_score, comment")
+              .in("id", uniqueReviews)
+          : Promise.resolve({ data: [] }),
+        uniqueReferences.length > 0
+          ? admin
+              .from("post_references")
+              .select("id, post_id, title, source_name")
+              .in("id", uniqueReferences)
+          : Promise.resolve({ data: [] }),
+      ]);
+
+    const profileMap = new Map<string, { id: string; display_name: string; role: string }>();
+    for (const p of (profilesRes.data ?? []) as Array<{
+      id: string;
+      display_name: string;
+      role: string;
+    }>) {
+      profileMap.set(p.id, p);
+    }
+
+    const targetMetaMap = new Map<
+      string,
+      { post_id: string | null; target_preview: string | null }
+    >();
+
+    for (const p of (postsRes.data ?? []) as Array<{
+      id: string;
+      title: string;
+      summary: string;
+    }>) {
+      targetMetaMap.set(`post:${p.id.toLowerCase()}`, {
+        post_id: p.id,
+        target_preview: truncatePreview(p.title || p.summary),
+      });
+    }
+
+    for (const c of (commentsRes.data ?? []) as Array<{
+      id: string;
+      post_id: string;
+      body: string;
+    }>) {
+      targetMetaMap.set(`comment:${c.id.toLowerCase()}`, {
+        post_id: c.post_id,
+        target_preview: truncatePreview(c.body),
+      });
+    }
+
+    for (const r of (reviewsRes.data ?? []) as Array<{
+      id: string;
+      post_id: string;
+      practicality_score: number;
+      ease_score: number;
+      comment: string;
+    }>) {
+      const reviewText = r.comment?.trim()
+        ? r.comment
+        : `คะแนนใช้ได้จริง ${r.practicality_score}/5 • ทำตามง่าย ${r.ease_score}/5`;
+      targetMetaMap.set(`review:${r.id.toLowerCase()}`, {
+        post_id: r.post_id,
+        target_preview: truncatePreview(reviewText),
+      });
+    }
+
+    for (const ref of (referencesRes.data ?? []) as Array<{
+      id: string;
+      post_id: string;
+      title: string;
+      source_name: string;
+    }>) {
+      const refText = ref.source_name?.trim()
+        ? `${ref.title} (${ref.source_name.trim()})`
+        : ref.title;
+      targetMetaMap.set(`reference:${ref.id.toLowerCase()}`, {
+        post_id: ref.post_id,
+        target_preview: truncatePreview(refText),
+      });
+    }
+
+    const reports = rows.map((row) => {
+      const key = `${row.target_type}:${String(row.target_id ?? "").toLowerCase()}`;
+      const resolvedMeta = targetMetaMap.get(key);
+      return {
+        ...row,
+        post_id: resolvedMeta?.post_id ?? null,
+        target_preview: resolvedMeta?.target_preview ?? null,
+        reporter: row.reporter_id ? profileMap.get(row.reporter_id) ?? null : null,
+        resolver: row.resolved_by ? profileMap.get(row.resolved_by) ?? null : null,
+      };
+    });
 
     return jsonOk({ reports });
   } catch (error) {

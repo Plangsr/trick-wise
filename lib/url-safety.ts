@@ -72,10 +72,30 @@ export function sanitizeSafeRedirectPath(
   }
 }
 
+export const TRUSTED_IMAGE_HOST_SUFFIXES = [
+  ".supabase.co",
+  ".googleusercontent.com",
+] as const;
+
+export const TRUSTED_IMAGE_EXACT_HOSTS = [
+  "avatars.githubusercontent.com",
+] as const;
+
+export function isTrustedImageHost(hostname: string): boolean {
+  const host = hostname.toLowerCase();
+  if (TRUSTED_IMAGE_EXACT_HOSTS.some((exact) => host === exact)) {
+    return true;
+  }
+  return TRUSTED_IMAGE_HOST_SUFFIXES.some(
+    (suffix) => host.length > suffix.length && host.endsWith(suffix),
+  );
+}
+
 /**
  * Validates URLs rendered inside `<img src="...">` elements.
  * Permits safe local relative paths under `/` (excluding `//`) and HTTPS URLs
- * on trusted origins (by default `*.supabase.co`, or any valid HTTPS if explicitly allowed).
+ * on trusted origins (`*.supabase.co`, `*.googleusercontent.com`,
+ * `avatars.githubusercontent.com`, or any valid HTTPS if explicitly allowed).
  */
 export function isSafeImageDisplayUrl(
   input: string | null | undefined,
@@ -104,6 +124,5 @@ export function isSafeImageDisplayUrl(
     return true;
   }
 
-  const host = parsed.hostname.toLowerCase();
-  return host.endsWith(".supabase.co");
+  return isTrustedImageHost(parsed.hostname);
 }

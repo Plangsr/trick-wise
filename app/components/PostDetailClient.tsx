@@ -17,6 +17,7 @@ import {
   FlaskConical,
   Info,
   MessageSquare,
+  Pencil,
   Send,
   ShieldAlert,
   Sparkles,
@@ -114,6 +115,8 @@ export function PostDetailClient({ postId }: PostDetailClientProps) {
   const [commentSubmitting, setCommentSubmitting] = useState(false);
   const [commentError, setCommentError] = useState<string | null>(null);
   const [deletingCommentId, setDeletingCommentId] = useState<string | null>(null);
+  const [deletingNoteId, setDeletingNoteId] = useState<string | null>(null);
+  const [deletingReviewId, setDeletingReviewId] = useState<string | null>(null);
 
   const loadDetail = useCallback(async () => {
     setLoading(true);
@@ -133,9 +136,17 @@ export function PostDetailClient({ postId }: PostDetailClientProps) {
       setTriedWorked(res.data.myReview.tried_and_worked);
       setReviewNicheIds(res.data.myReview.reviewer_niche_tag_ids ?? []);
       setReviewComment(res.data.myReview.comment ?? "");
+    } else {
+      setPracticality(4);
+      setEase(4);
+      setTriedWorked(true);
+      setReviewNicheIds([]);
+      setReviewComment("");
     }
     setLoading(false);
-  }, [postId]);
+    // Re-run when auth user changes so myReview / edit permissions stay aligned
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [postId, user?.id]);
 
   useEffect(() => {
     void loadDetail();
@@ -210,12 +221,10 @@ export function PostDetailClient({ postId }: PostDetailClientProps) {
   const displayImages = post.images.filter((img) =>
     isSafeImageDisplayUrl(img.url ?? img.storage_path, { allowAnyHttps: false }),
   );
-  const canDeletePost = Boolean(
-    user &&
-      ((post.author?.id && post.author.id === user.id) ||
-        user.role === "admin" ||
-        user.role === "sub_admin"),
-  );
+  const isOwner = Boolean(user && post.author?.id && post.author.id === user.id);
+  const isStaff = Boolean(user && (user.role === "admin" || user.role === "sub_admin"));
+  const canEditPost = Boolean(isOwner && post.status !== "removed" && !isDemoEnv);
+  const canDeletePost = Boolean(isOwner || isStaff);
   const canWriteExpertNote = Boolean(
     user && (user.role === "admin" || user.expertCategoryIds.includes(post.category_id)),
   );
@@ -355,6 +364,38 @@ export function PostDetailClient({ postId }: PostDetailClientProps) {
     }
   };
 
+  const handleDeleteExpertNote = async (noteId: string) => {
+    setNoteError(null);
+    setNoteSuccess(null);
+    setDeletingNoteId(noteId);
+    const res = await apiFetch(`/api/expert-notes/${encodeURIComponent(noteId)}`, {
+      method: "DELETE",
+    });
+    setDeletingNoteId(null);
+    if (res.ok) {
+      setNoteSuccess("ลบหมายเหตุผู้เชี่ยวชาญเรียบร้อยแล้ว");
+      await loadDetail();
+    } else {
+      setNoteError(res.error || "ไม่สามารถลบหมายเหตุได้");
+    }
+  };
+
+  const handleStaffDeleteReview = async (reviewId: string) => {
+    setReviewError(null);
+    setReviewMessage(null);
+    setDeletingReviewId(reviewId);
+    const res = await apiFetch(`/api/admin/reviews/${encodeURIComponent(reviewId)}`, {
+      method: "DELETE",
+    });
+    setDeletingReviewId(null);
+    if (res.ok) {
+      setReviewMessage("ลบรีวิวที่ผิดกติกาเรียบร้อยแล้ว");
+      await loadDetail();
+    } else {
+      setReviewError(res.error || "ไม่สามารถลบรีวิวได้");
+    }
+  };
+
   const handleDeletePost = async () => {
     setDeletingPost(true);
     setPostActionError(null);
@@ -397,6 +438,24 @@ export function PostDetailClient({ postId }: PostDetailClientProps) {
       <div className="grid gap-6 lg:grid-cols-12">
         {/* Main Editorial Post Column */}
         <div className="space-y-6 lg:col-span-8">
+          {post.status !== "published" && (
+            <div className="flex items-start gap-2.5 rounded-2xl border border-amber-300/80 bg-amber-50 p-4 text-xs text-amber-950 dark:border-amber-500/40 dark:bg-amber-950/50 dark:text-amber-200">
+              <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" strokeWidth={1.75} />
+              <div className="space-y-1">
+                <p className="font-semibold">
+                  {post.status === "hidden"
+                    ? "โพสต์นี้ถูกซ่อนชั่วคราวโดยผู้ดูแลระบบ (แสดงเฉพาะเจ้าของและทีมผู้ดูแล)"
+                    : "โพสต์นี้ถูกลบออกจากการเผยแพร่สาธารณะ"}
+                </p>
+                {post.moderation_note && (
+                  <p className="text-amber-900/90 dark:text-amber-200/90">
+                    หมายเหตุ: {post.moderation_note}
+                  </p>
+                )}
+              </div>
+            </div>
+          )}
+
           <article className="tw-card overflow-hidden p-5 sm:p-8">
             {/* Badges */}
             <div className="flex flex-wrap items-center gap-2">
@@ -422,12 +481,21 @@ export function PostDetailClient({ postId }: PostDetailClientProps) {
             {/* Author & Actions Row */}
             <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-y border-border py-3.5">
               <div className="flex flex-wrap items-center gap-2.5 text-sm">
-                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand-soft text-xs font-bold text-brand-800 dark:text-brand-200">
-                  {post.author?.display_name
-                    ? post.author.display_name.slice(0, 1).toUpperCase()
-                    : post.is_demo
-                      ? "T"
-                      : "?"}
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full bg-brand-soft text-xs font-bold text-brand-800 dark:text-brand-200">
+                  {post.author?.avatar_url ? (
+                    <SafeImage
+                      src={post.author.avatar_url}
+                      alt={post.author.display_name}
+                      className="h-full w-full object-cover"
+                      fallbackClassName="flex h-full w-full items-center justify-center text-brand"
+                    />
+                  ) : post.author?.display_name ? (
+                    post.author.display_name.slice(0, 1).toUpperCase()
+                  ) : post.is_demo ? (
+                    "T"
+                  ) : (
+                    "?"
+                  )}
                 </span>
                 <div>
                   <div className="flex flex-wrap items-center gap-2">
@@ -443,7 +511,16 @@ export function PostDetailClient({ postId }: PostDetailClientProps) {
                 </div>
               </div>
 
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2">
+                {canEditPost && (
+                  <Link
+                    href={`/posts/${post.id}/edit`}
+                    className="tw-btn-ghost text-xs text-brand hover:bg-brand-soft dark:text-brand-light"
+                  >
+                    <Pencil className="h-3.5 w-3.5" strokeWidth={1.75} />
+                    แก้ไขโพสต์
+                  </Link>
+                )}
                 {!isDemoEnv && (
                   <button
                     type="button"
@@ -632,17 +709,35 @@ export function PostDetailClient({ postId }: PostDetailClientProps) {
                             >
                               <div className="flex flex-wrap items-start justify-between gap-2">
                                 <p className="font-semibold text-ink">{ref.title}</p>
-                                {targetHref && (
-                                  <a
-                                    href={targetHref}
-                                    target="_blank"
-                                    rel="noopener noreferrer nofollow"
-                                    className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-lg border border-sky-300/80 bg-sky-50 px-2.5 py-1 text-xs font-medium text-sky-900 hover:bg-sky-100 dark:border-sky-500/40 dark:bg-sky-950/60 dark:text-sky-200"
-                                  >
-                                    เปิดแหล่งอ้างอิง
-                                    <ExternalLink className="h-3 w-3" strokeWidth={1.75} />
-                                  </a>
-                                )}
+                                <div className="flex shrink-0 items-center gap-1.5">
+                                  {targetHref && (
+                                    <a
+                                      href={targetHref}
+                                      target="_blank"
+                                      rel="noopener noreferrer nofollow"
+                                      className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-lg border border-sky-300/80 bg-sky-50 px-2.5 py-1 text-xs font-medium text-sky-900 hover:bg-sky-100 dark:border-sky-500/40 dark:bg-sky-950/60 dark:text-sky-200"
+                                    >
+                                      เปิดแหล่งอ้างอิง
+                                      <ExternalLink className="h-3 w-3" strokeWidth={1.75} />
+                                    </a>
+                                  )}
+                                  {!isDemoEnv && (
+                                    <button
+                                      type="button"
+                                      onClick={() =>
+                                        setReportTarget({
+                                          type: "reference",
+                                          id: ref.id,
+                                          label: ref.title,
+                                        })
+                                      }
+                                      aria-label={`รายงานแหล่งอ้างอิง ${ref.title}`}
+                                      className="rounded-lg p-1.5 text-ink-muted hover:bg-surface hover:text-rose-600"
+                                    >
+                                      <Flag className="h-3.5 w-3.5" strokeWidth={1.75} />
+                                    </button>
+                                  )}
+                                </div>
                               </div>
                               <p className="mt-1 text-xs text-ink-secondary">
                                 {[
@@ -694,32 +789,62 @@ export function PostDetailClient({ postId }: PostDetailClientProps) {
               </p>
             ) : (
               <div className="mt-4 space-y-3">
-                {expertNotes.map((note) => (
-                  <div
-                    key={note.id}
-                    className="rounded-xl border border-border bg-surface-muted/40 p-4"
-                  >
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <span
-                          className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${EXPERT_NOTE_BADGE_STYLES[note.note_type]}`}
-                        >
-                          {EXPERT_NOTE_TYPE_LABELS[note.note_type]}
-                        </span>
-                        <span className="text-xs font-semibold text-ink">
-                          {note.expert?.display_name ?? "ผู้เชี่ยวชาญ"}
-                        </span>
-                        <VerifiedExpertBadge compact />
+                {expertNotes.map((note) => {
+                  const canDeleteNote = Boolean(
+                    user && (note.expert_id === user.id || isStaff),
+                  );
+                  return (
+                    <div
+                      key={note.id}
+                      className="rounded-xl border border-border bg-surface-muted/40 p-4"
+                    >
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span className="flex h-6 w-6 shrink-0 items-center justify-center overflow-hidden rounded-full bg-emerald-100 text-[10px] font-bold text-emerald-900 dark:bg-emerald-950/70 dark:text-emerald-200">
+                            {note.expert?.avatar_url ? (
+                              <SafeImage
+                                src={note.expert.avatar_url}
+                                alt={note.expert.display_name}
+                                className="h-full w-full object-cover"
+                                fallbackClassName="flex h-full w-full items-center justify-center"
+                              />
+                            ) : (
+                              (note.expert?.display_name ?? "E").slice(0, 1).toUpperCase()
+                            )}
+                          </span>
+                          <span
+                            className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${EXPERT_NOTE_BADGE_STYLES[note.note_type]}`}
+                          >
+                            {EXPERT_NOTE_TYPE_LABELS[note.note_type]}
+                          </span>
+                          <span className="text-xs font-semibold text-ink">
+                            {note.expert?.display_name ?? "ผู้เชี่ยวชาญ"}
+                          </span>
+                          <VerifiedExpertBadge compact />
+                        </div>
+                        <div className="flex items-center gap-1.5">
+                          <span className="text-[11px] text-ink-muted">
+                            {formatThaiDateTime(note.created_at)}
+                          </span>
+                          {canDeleteNote && (
+                            <button
+                              type="button"
+                              disabled={deletingNoteId === note.id}
+                              onClick={() => handleDeleteExpertNote(note.id)}
+                              aria-label="ลบหมายเหตุผู้เชี่ยวชาญ"
+                              className="rounded-lg p-1 text-ink-muted hover:bg-rose-50 hover:text-rose-600 dark:hover:bg-rose-950/50"
+                            >
+                              <Trash2 className="h-3.5 w-3.5" strokeWidth={1.75} />
+                            </button>
+                          )}
+                        </div>
                       </div>
-                      <span className="text-[11px] text-ink-muted">
-                        {formatThaiDateTime(note.created_at)}
-                      </span>
+                      <p className="mt-2.5 whitespace-pre-wrap text-sm leading-relaxed text-ink-secondary">
+                        {note.body}
+                      </p>
                     </div>
-                    <p className="mt-2.5 whitespace-pre-wrap text-sm leading-relaxed text-ink-secondary">
-                      {note.body}
-                    </p>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             )}
 
@@ -788,6 +913,18 @@ export function PostDetailClient({ postId }: PostDetailClientProps) {
                   >
                     <div className="flex flex-wrap items-start justify-between gap-2">
                       <div className="flex flex-wrap items-center gap-2">
+                        <span className="flex h-6 w-6 shrink-0 items-center justify-center overflow-hidden rounded-full bg-brand-soft text-[10px] font-bold text-brand-800 dark:text-brand-200">
+                          {rev.author?.avatar_url ? (
+                            <SafeImage
+                              src={rev.author.avatar_url}
+                              alt={rev.author.display_name}
+                              className="h-full w-full object-cover"
+                              fallbackClassName="flex h-full w-full items-center justify-center"
+                            />
+                          ) : (
+                            (rev.author?.display_name ?? "U").slice(0, 1).toUpperCase()
+                          )}
+                        </span>
                         <span className="text-sm font-semibold text-ink">
                           {rev.author?.display_name ?? "สมาชิก TrickWise"}
                         </span>
@@ -813,6 +950,17 @@ export function PostDetailClient({ postId }: PostDetailClientProps) {
                         <span className="text-[11px] text-ink-muted">
                           {formatThaiDate(rev.updated_at)}
                         </span>
+                        {isStaff && user && rev.user_id !== user.id && (
+                          <button
+                            type="button"
+                            disabled={deletingReviewId === rev.id}
+                            onClick={() => handleStaffDeleteReview(rev.id)}
+                            aria-label="ลบรีวิวนี้ (ผู้ดูแลระบบ)"
+                            className="rounded-lg p-1 text-ink-muted hover:bg-rose-50 hover:text-rose-600 dark:hover:bg-rose-950/50"
+                          >
+                            <Trash2 className="h-3.5 w-3.5" strokeWidth={1.75} />
+                          </button>
+                        )}
                         {!isDemoEnv && (
                           <button
                             type="button"
@@ -903,6 +1051,20 @@ export function PostDetailClient({ postId }: PostDetailClientProps) {
                     >
                       <div className="flex items-center justify-between gap-2">
                         <div className="flex flex-wrap items-center gap-2">
+                          <span className="flex h-6 w-6 shrink-0 items-center justify-center overflow-hidden rounded-full bg-brand-soft text-[10px] font-bold text-brand-800 dark:text-brand-200">
+                            {comment.author?.avatar_url ? (
+                              <SafeImage
+                                src={comment.author.avatar_url}
+                                alt={comment.author.display_name}
+                                className="h-full w-full object-cover"
+                                fallbackClassName="flex h-full w-full items-center justify-center"
+                              />
+                            ) : comment.author?.display_name ? (
+                              comment.author.display_name.slice(0, 1).toUpperCase()
+                            ) : (
+                              "?"
+                            )}
+                          </span>
                           <span className="text-sm font-semibold text-ink">
                             {comment.author?.display_name ?? "สมาชิกที่ลบบัญชีแล้ว"}
                           </span>

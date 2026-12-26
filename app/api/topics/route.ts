@@ -11,6 +11,7 @@ import {
   readBoundedJson,
 } from "@/lib/http";
 import { checkRateLimit } from "@/lib/rate-limit";
+import { loadPublishedPostCountsByTopic } from "@/lib/server-data";
 import { isServiceRoleConfigured } from "@/lib/supabase/env";
 import { createAdminSupabaseClient } from "@/lib/supabase/server";
 import { proposeTopicSchema } from "@/lib/validation";
@@ -37,25 +38,35 @@ function generateSafeSlug(title: string, providedSlug?: string): string {
 export async function GET() {
   try {
     if (!isServiceRoleConfigured()) {
-      return jsonOk({ topics: DEMO_TOPICS, demoMode: true });
+      const demoCounts = await loadPublishedPostCountsByTopic();
+      const topics = DEMO_TOPICS.map((topic) => ({
+        ...topic,
+        post_count: topic.post_count ?? demoCounts.get(topic.id) ?? 0,
+      }));
+      return jsonOk({ topics, demoMode: true });
     }
 
     const admin = createAdminSupabaseClient();
-    const { data, error } = await admin
-      .from("topics")
-      .select(
-        "id, category_id, slug, title_th, description, status, merged_into_id, created_at, updated_at",
-      )
-      .eq("status", "approved")
-      .order("title_th", { ascending: true });
+    const [topicsRes, topicPostCounts] = await Promise.all([
+      admin
+        .from("topics")
+        .select(
+          "id, category_id, slug, title_th, description, status, merged_into_id, created_at, updated_at",
+        )
+        .eq("status", "approved")
+        .order("title_th", { ascending: true }),
+      loadPublishedPostCountsByTopic(),
+    ]);
 
-    if (error) {
+    if (topicsRes.error) {
       return jsonError("ไม่สามารถโหลดรายการหัวข้อได้", 500, "DB_ERROR");
     }
 
-    const topics = ((data ?? []) as Array<Record<string, unknown>>).map((row) => ({
+    const topics = ((topicsRes.data ?? []) as Array<Record<string, unknown>>).map((row) => ({
       ...row,
       proposed_by: null,
+      post_count:
+        typeof row.id === "string" ? (topicPostCounts.get(row.id) ?? 0) : 0,
     }));
 
     return jsonOk({ topics, demoMode: false });

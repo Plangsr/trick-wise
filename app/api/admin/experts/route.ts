@@ -151,6 +151,22 @@ export async function PATCH(req: Request) {
       if (domainError) {
         return jsonError("ไม่สามารถเพิกถอนสิทธิ์ผู้เชี่ยวชาญได้", 500, "DB_ERROR");
       }
+
+      const { error: syncApprovedError } = await admin
+        .from("expert_applications")
+        .update({
+          status: "revoked",
+          admin_note: admin_note || null,
+          reviewed_by: actor.id,
+          reviewed_at: nowIso,
+        })
+        .eq("user_id", app.user_id)
+        .eq("category_id", app.category_id)
+        .eq("status", "approved");
+
+      if (syncApprovedError) {
+        return jsonError("ไม่สามารถซิงก์สถานะคำขอผู้เชี่ยวชาญได้", 500, "DB_ERROR");
+      }
     }
 
     const { data: updated, error: updateError } = await admin

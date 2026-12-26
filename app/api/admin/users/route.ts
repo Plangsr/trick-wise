@@ -10,6 +10,7 @@ import {
   jsonError,
   jsonOk,
   jsonRateLimited,
+  parseUuidParam,
   readBoundedJson,
 } from "@/lib/http";
 import { checkRateLimit } from "@/lib/rate-limit";
@@ -28,15 +29,25 @@ export async function GET(req: Request) {
     await requireStaff();
 
     const url = new URL(req.url);
-    const search = url.searchParams.get("q")?.trim().toLowerCase().slice(0, 80) ?? "";
+    const rawQ = url.searchParams.get("q")?.trim().slice(0, 80) ?? "";
+    const safeQ = rawQ.replace(/[\\%_]/g, (ch) => `\\${ch}`);
+    const exactUuid = parseUuidParam(rawQ);
 
     const admin = createAdminSupabaseClient();
+    let profilesQuery = admin
+      .from("profiles")
+      .select(PROFILE_FIELDS)
+      .order("created_at", { ascending: false })
+      .limit(200);
+
+    if (exactUuid) {
+      profilesQuery = profilesQuery.eq("id", exactUuid);
+    } else if (safeQ.length > 0) {
+      profilesQuery = profilesQuery.ilike("display_name", `%${safeQ}%`);
+    }
+
     const [profilesRes, domainsRes, categoriesRes] = await Promise.all([
-      admin
-        .from("profiles")
-        .select(PROFILE_FIELDS)
-        .order("created_at", { ascending: false })
-        .limit(200),
+      profilesQuery,
       admin
         .from("expert_domains")
         .select("user_id, category_id, granted_at")
@@ -75,18 +86,10 @@ export async function GET(req: Request) {
       domainsByUser.set(row.user_id, list);
     }
 
-    let users = ((profilesRes.data ?? []) as PublicProfile[]).map((profile) => ({
+    const users = ((profilesRes.data ?? []) as PublicProfile[]).map((profile) => ({
       ...profile,
       expert_domains: domainsByUser.get(profile.id) ?? [],
     }));
-
-    if (search) {
-      users = users.filter(
-        (u) =>
-          u.display_name.toLowerCase().includes(search) ||
-          u.id.toLowerCase().includes(search),
-      );
-    }
 
     return jsonOk({ users });
   } catch (error) {
@@ -159,14 +162,31 @@ export async function PATCH(req: Request) {
         return jsonError("กรุณาระบุหมวดหมู่ที่ต้องการเพิกถอนสิทธิ์", 400, "VALIDATION_ERROR");
       }
 
+      const nowIso = new Date().toISOString();
+
       const { error } = await admin
         .from("expert_domains")
-        .update({ is_active: false, revoked_at: new Date().toISOString() })
+        .update({ is_active: false, revoked_at: nowIso })
         .eq("user_id", user_id)
         .eq("category_id", category_id);
 
       if (error) {
         return jsonError("ไม่สามารถเพิกถอนสิทธิ์ผู้เชี่ยวชาญได้", 500, "DB_ERROR");
+      }
+
+      const { error: appSyncError } = await admin
+        .from("expert_applications")
+        .update({
+          status: "revoked",
+          reviewed_by: actor.id,
+          reviewed_at: nowIso,
+        })
+        .eq("user_id", target.id)
+        .eq("category_id", category_id)
+        .eq("status", "approved");
+
+      if (appSyncError) {
+        return jsonError("ไม่สามารถซิงก์สถานะคำขอผู้เชี่ยวชาญได้", 500, "DB_ERROR");
       }
 
       await writeAuditLog(

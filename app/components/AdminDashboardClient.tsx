@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
   AlertCircle,
@@ -13,6 +13,7 @@ import {
   Layers,
   LayoutDashboard,
   Lock,
+  Search,
   Settings,
   ShieldCheck,
   Tag,
@@ -90,8 +91,14 @@ interface ExpertAppRow extends ExpertApplication {
   evidence_count?: number;
 }
 
+function isActiveSuspension(suspendedUntil: string | null | undefined): boolean {
+  if (!suspendedUntil) return false;
+  const ms = new Date(suspendedUntil).getTime();
+  return Number.isFinite(ms) && ms > Date.now();
+}
+
 export function AdminDashboardClient() {
-  const { user, authLoaded, demoMode } = useAppShell();
+  const { user, authLoaded, demoMode, refreshMeta, refreshUser } = useAppShell();
   const isAdmin = user?.role === "admin";
   const isStaff = user?.role === "admin" || user?.role === "sub_admin";
 
@@ -104,7 +111,10 @@ export function AdminDashboardClient() {
   const [topics, setTopics] = useState<TopicRow[]>([]);
   const [mergeTargets, setMergeTargets] = useState<Map<string, string>>(new Map());
   const [posts, setPosts] = useState<PostRow[]>([]);
+  const [postQuery, setPostQuery] = useState("");
+  const [postStatusFilter, setPostStatusFilter] = useState("");
   const [users, setUsers] = useState<UserRow[]>([]);
+  const [userQuery, setUserQuery] = useState("");
   const [expertApps, setExpertApps] = useState<ExpertAppRow[]>([]);
   const [evidenceLinks, setEvidenceLinks] = useState<
     Record<string, Array<{ name: string; signedUrl: string; expiresIn: number }>>
@@ -112,36 +122,61 @@ export function AdminDashboardClient() {
   const [loadingEvidenceId, setLoadingEvidenceId] = useState<string | null>(null);
   const [loadingTab, setLoadingTab] = useState(false);
 
-  const loadTabData = useCallback(async (targetTab: AdminTab) => {
-    setLoadingTab(true);
-    setError(null);
-    if (targetTab === "overview") {
-      const res = await apiFetch<OverviewData>("/api/admin/overview");
-      if (res.ok && res.data) setOverview(res.data);
-      else setError(res.error || "ไม่สามารถโหลดภาพรวมได้");
-    } else if (targetTab === "reports") {
-      const res = await apiFetch<{ reports: ReportRow[] }>("/api/admin/reports");
-      if (res.ok && res.data) setReports(res.data.reports);
-      else setError(res.error || "ไม่สามารถโหลดรายการรายงานได้");
-    } else if (targetTab === "topics") {
-      const res = await apiFetch<{ topics: TopicRow[] }>("/api/admin/topics");
-      if (res.ok && res.data) setTopics(res.data.topics);
-      else setError(res.error || "ไม่สามารถโหลดรายการหัวข้อได้");
-    } else if (targetTab === "posts") {
-      const res = await apiFetch<{ posts: PostRow[] }>("/api/admin/posts");
-      if (res.ok && res.data) setPosts(res.data.posts);
-      else setError(res.error || "ไม่สามารถโหลดรายการโพสต์ได้");
-    } else if (targetTab === "users") {
-      const res = await apiFetch<{ users: UserRow[] }>("/api/admin/users");
-      if (res.ok && res.data) setUsers(res.data.users);
-      else setError(res.error || "ไม่สามารถโหลดรายชื่อสมาชิกได้");
-    } else if (targetTab === "experts") {
-      const res = await apiFetch<{ applications: ExpertAppRow[] }>("/api/admin/experts");
-      if (res.ok && res.data) setExpertApps(res.data.applications);
-      else setError(res.error || "ไม่สามารถโหลดคำขอรับรองผู้เชี่ยวชาญได้");
-    }
-    setLoadingTab(false);
-  }, []);
+  const postQueryRef = useRef(postQuery);
+  const postStatusRef = useRef(postStatusFilter);
+  const userQueryRef = useRef(userQuery);
+  postQueryRef.current = postQuery;
+  postStatusRef.current = postStatusFilter;
+  userQueryRef.current = userQuery;
+
+  const loadTabData = useCallback(
+    async (
+      targetTab: AdminTab,
+      opts?: { postQ?: string; postStatus?: string; userQ?: string },
+    ) => {
+      setLoadingTab(true);
+      setError(null);
+      if (targetTab === "overview") {
+        const res = await apiFetch<OverviewData>("/api/admin/overview");
+        if (res.ok && res.data) setOverview(res.data);
+        else setError(res.error || "ไม่สามารถโหลดภาพรวมได้");
+      } else if (targetTab === "reports") {
+        const res = await apiFetch<{ reports: ReportRow[] }>("/api/admin/reports");
+        if (res.ok && res.data) setReports(res.data.reports);
+        else setError(res.error || "ไม่สามารถโหลดรายการรายงานได้");
+      } else if (targetTab === "topics") {
+        const res = await apiFetch<{ topics: TopicRow[] }>("/api/admin/topics");
+        if (res.ok && res.data) setTopics(res.data.topics);
+        else setError(res.error || "ไม่สามารถโหลดรายการหัวข้อได้");
+      } else if (targetTab === "posts") {
+        const params = new URLSearchParams();
+        const pq = (opts?.postQ ?? postQueryRef.current).trim();
+        const ps = opts?.postStatus ?? postStatusRef.current;
+        if (pq) params.set("q", pq);
+        if (ps) params.set("status", ps);
+        const qs = params.toString();
+        const url = qs ? `/api/admin/posts?${qs}` : "/api/admin/posts";
+        const res = await apiFetch<{ posts: PostRow[] }>(url);
+        if (res.ok && res.data) setPosts(res.data.posts);
+        else setError(res.error || "ไม่สามารถโหลดรายการโพสต์ได้");
+      } else if (targetTab === "users") {
+        const params = new URLSearchParams();
+        const uq = (opts?.userQ ?? userQueryRef.current).trim();
+        if (uq) params.set("q", uq);
+        const qs = params.toString();
+        const url = qs ? `/api/admin/users?${qs}` : "/api/admin/users";
+        const res = await apiFetch<{ users: UserRow[] }>(url);
+        if (res.ok && res.data) setUsers(res.data.users);
+        else setError(res.error || "ไม่สามารถโหลดรายชื่อสมาชิกได้");
+      } else if (targetTab === "experts") {
+        const res = await apiFetch<{ applications: ExpertAppRow[] }>("/api/admin/experts");
+        if (res.ok && res.data) setExpertApps(res.data.applications);
+        else setError(res.error || "ไม่สามารถโหลดคำขอรับรองผู้เชี่ยวชาญได้");
+      }
+      setLoadingTab(false);
+    },
+    [],
+  );
 
   useEffect(() => {
     if (!authLoaded || !isStaff || demoMode) return;
@@ -201,6 +236,7 @@ export function AdminDashboardClient() {
           : "ปฏิเสธหัวข้อแล้ว",
     );
     void loadTabData("topics");
+    void refreshMeta();
   };
 
   const handlePostAction = async (postId: string, action: "publish" | "hide" | "remove") => {
@@ -235,6 +271,9 @@ export function AdminDashboardClient() {
     }
     setNotice("อัปเดตสถานะสมาชิกเรียบร้อยแล้ว");
     void loadTabData("users");
+    if (extra?.role || action === "revoke_expert_domain") {
+      void refreshUser();
+    }
   };
 
   const handleExpertAction = async (
@@ -259,6 +298,7 @@ export function AdminDashboardClient() {
           : "ปฏิเสธคำขอเรียบร้อยแล้ว",
     );
     void loadTabData("experts");
+    void refreshUser();
   };
 
   const loadSignedEvidence = async (applicationId: string) => {
@@ -399,7 +439,7 @@ export function AdminDashboardClient() {
           <div className="h-64 animate-pulse rounded-2xl bg-surface-muted" />
         ) : tab === "overview" && overview ? (
           <div className="space-y-6">
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            <div className={`grid gap-4 sm:grid-cols-2 ${isAdmin ? "lg:grid-cols-6" : "lg:grid-cols-5"}`}>
               <div className="tw-card p-4">
                 <p className="text-xs text-ink-muted">รายงานรอตรวจ</p>
                 <p className="tabular-nums-mono mt-1 text-2xl font-bold text-rose-600 dark:text-rose-400">
@@ -425,13 +465,19 @@ export function AdminDashboardClient() {
                 </p>
               </div>
               <div className="tw-card p-4">
-                <p className="text-xs text-ink-muted">
-                  {isAdmin ? "คำขอผู้เชี่ยวชาญรอตรวจ" : "สมาชิกทั้งหมด"}
-                </p>
-                <p className="tabular-nums-mono mt-1 text-2xl font-bold text-emerald-700 dark:text-emerald-300">
-                  {isAdmin ? (overview.counts.pendingExperts ?? 0) : overview.counts.totalUsers}
+                <p className="text-xs text-ink-muted">สมาชิกทั้งหมด</p>
+                <p className="tabular-nums-mono mt-1 text-2xl font-bold text-ink">
+                  {overview.counts.totalUsers}
                 </p>
               </div>
+              {isAdmin && (
+                <div className="tw-card p-4">
+                  <p className="text-xs text-ink-muted">คำขอผู้เชี่ยวชาญรอตรวจ</p>
+                  <p className="tabular-nums-mono mt-1 text-2xl font-bold text-emerald-700 dark:text-emerald-300">
+                    {overview.counts.pendingExperts ?? 0}
+                  </p>
+                </div>
+              )}
             </div>
 
             <div className="grid gap-6 lg:grid-cols-2">
@@ -507,10 +553,26 @@ export function AdminDashboardClient() {
                 <tbody className="divide-y divide-border">
                   {reports.map((rep) => (
                     <tr key={rep.id}>
-                      <td className="py-3 pr-3 font-medium text-ink">
-                        {REPORT_TARGET_TYPE_LABELS[rep.target_type]}
-                        <div className="font-mono text-[10px] text-ink-muted">
-                          {rep.target_id.slice(0, 8)}
+                      <td className="max-w-[220px] py-3 pr-3 font-medium text-ink">
+                        <div>{REPORT_TARGET_TYPE_LABELS[rep.target_type]}</div>
+                        {rep.target_preview && (
+                          <p className="mt-0.5 line-clamp-2 text-[11px] font-normal text-ink-secondary">
+                            {rep.target_preview}
+                          </p>
+                        )}
+                        <div className="mt-1 flex flex-wrap items-center gap-2">
+                          <span className="font-mono text-[10px] text-ink-muted">
+                            {rep.target_id.slice(0, 8)}
+                          </span>
+                          {rep.post_id && (
+                            <Link
+                              href={`/posts/${rep.post_id}`}
+                              className="inline-flex items-center gap-0.5 text-[11px] font-semibold text-brand hover:underline dark:text-brand-light"
+                            >
+                              เปิดดูโพสต์
+                              <ExternalLink className="h-3 w-3" strokeWidth={1.75} />
+                            </Link>
+                          )}
                         </div>
                       </td>
                       <td className="max-w-xs py-3 pr-3">
@@ -637,7 +699,52 @@ export function AdminDashboardClient() {
           </div>
         ) : tab === "posts" ? (
           <div className="tw-card overflow-x-auto p-5">
-            <h2 className="mb-4 text-base font-bold text-ink">จัดการโพสต์ทริก ({posts.length})</h2>
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+              <h2 className="text-base font-bold text-ink">จัดการโพสต์ทริก ({posts.length})</h2>
+              <form
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  void loadTabData("posts", { postQ: postQuery, postStatus: postStatusFilter });
+                }}
+                className="flex flex-wrap items-center gap-2"
+              >
+                <div className="relative">
+                  <Search
+                    className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-muted"
+                    strokeWidth={1.75}
+                  />
+                  <input
+                    id="admin-posts-search"
+                    name="admin-posts-search"
+                    type="search"
+                    value={postQuery}
+                    onChange={(e) => setPostQuery(e.target.value)}
+                    placeholder="ค้นหาชื่อทริก..."
+                    className="tw-input w-48 py-1.5 pl-8 text-xs"
+                  />
+                </div>
+                <select
+                  id="admin-posts-status"
+                  name="admin-posts-status"
+                  value={postStatusFilter}
+                  onChange={(e) => {
+                    const nextStatus = e.target.value;
+                    setPostStatusFilter(nextStatus);
+                    void loadTabData("posts", { postQ: postQuery, postStatus: nextStatus });
+                  }}
+                  aria-label="กรองสถานะโพสต์"
+                  className="tw-input w-36 py-1.5 text-xs"
+                >
+                  <option value="">ทุกสถานะ</option>
+                  <option value="published">เผยแพร่</option>
+                  <option value="hidden">ซ่อนชั่วคราว</option>
+                  <option value="removed">ลบแล้ว</option>
+                </select>
+                <button type="submit" className="tw-btn-secondary py-1.5 text-xs">
+                  ค้นหา
+                </button>
+              </form>
+            </div>
             <table className="w-full min-w-[680px] text-left text-xs">
               <thead>
                 <tr className="border-b border-border text-ink-muted">
@@ -709,9 +816,37 @@ export function AdminDashboardClient() {
           </div>
         ) : tab === "users" ? (
           <div className="tw-card overflow-x-auto p-5">
-            <h2 className="mb-4 text-base font-bold text-ink">
-              จัดการสมาชิก ({users.length})
-            </h2>
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+              <h2 className="text-base font-bold text-ink">
+                จัดการสมาชิก ({users.length})
+              </h2>
+              <form
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  void loadTabData("users", { userQ: userQuery });
+                }}
+                className="flex items-center gap-2"
+              >
+                <div className="relative">
+                  <Search
+                    className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-muted"
+                    strokeWidth={1.75}
+                  />
+                  <input
+                    id="admin-users-search"
+                    name="admin-users-search"
+                    type="search"
+                    value={userQuery}
+                    onChange={(e) => setUserQuery(e.target.value)}
+                    placeholder="ค้นหาชื่อแสดงผลหรือ ID..."
+                    className="tw-input w-52 py-1.5 pl-8 text-xs"
+                  />
+                </div>
+                <button type="submit" className="tw-btn-secondary py-1.5 text-xs">
+                  ค้นหา
+                </button>
+              </form>
+            </div>
             <table className="w-full min-w-[740px] text-left text-xs">
               <thead>
                 <tr className="border-b border-border text-ink-muted">
@@ -781,7 +916,7 @@ export function AdminDashboardClient() {
                           <span className="rounded-full bg-rose-100 px-2 py-0.5 text-[11px] font-medium text-rose-800 dark:bg-rose-950/60 dark:text-rose-200">
                             ถูกแบน
                           </span>
-                        ) : row.suspended_until ? (
+                        ) : isActiveSuspension(row.suspended_until) ? (
                           <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-medium text-amber-900 dark:bg-amber-950/60 dark:text-amber-200">
                             ระงับชั่วคราว
                           </span>
@@ -816,7 +951,7 @@ export function AdminDashboardClient() {
                                 </button>
                               </>
                             )}
-                            {(row.is_banned || row.suspended_until) && (
+                            {(row.is_banned || isActiveSuspension(row.suspended_until)) && (
                               <button
                                 type="button"
                                 onClick={() => handleUserAction(row.id, "unban")}

@@ -413,6 +413,10 @@ describe("lib/url-safety.ts", () => {
     assert.equal(urlSafety.isSafeImageDisplayUrl("data:image/svg+xml,<svg/>"), false);
     assert.equal(urlSafety.isSafeImageDisplayUrl("http://abc.supabase.co/storage/a.png"), false);
     assert.equal(urlSafety.isSafeImageDisplayUrl("https://abc.supabase.co/storage/v1/object/public/post-images/u/a.png"), true);
+    assert.equal(urlSafety.isSafeImageDisplayUrl("https://lh3.googleusercontent.com/a/ACg8ocTest=s96-c"), true);
+    assert.equal(urlSafety.isSafeImageDisplayUrl("http://lh3.googleusercontent.com/a/ACg8ocTest=s96-c"), false);
+    assert.equal(urlSafety.isSafeImageDisplayUrl("https://evil.googleusercontent.com.attacker.test/a.png"), false);
+    assert.equal(urlSafety.isSafeImageDisplayUrl("https://avatars.githubusercontent.com/u/12345"), true);
     assert.equal(urlSafety.isSafeImageDisplayUrl("https://evil.com/pic.png"), false);
     assert.equal(urlSafety.isSafeImageDisplayUrl("https://evil.com/a.supabase.co/pic.png"), false);
     assert.equal(urlSafety.isSafeImageDisplayUrl("https://user:pass@abc.supabase.co/pic.png"), false);
@@ -451,6 +455,17 @@ describe("lib/validation.ts", () => {
       suspend_reason: "Spam",
     });
     assert.equal(okSuspend.success, true);
+
+    assert.equal(validation.updateProfileSchema.safeParse({}).success, false);
+    assert.equal(validation.updateProfileSchema.safeParse({ display_name: "A" }).success, false);
+    assert.equal(
+      validation.updateProfileSchema.safeParse({ display_name: "Somchai", bio: "Learner" }).success,
+      true,
+    );
+    assert.equal(
+      validation.updateProfileSchema.safeParse({ clear_avatar: true }).success,
+      true,
+    );
 
     const missingHours = validation.adminUserActionSchema.safeParse({
       user_id: UUID,

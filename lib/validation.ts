@@ -307,3 +307,24 @@ export const adminPostActionSchema = z.object({
   action: z.enum(["publish", "hide", "remove"]),
   moderation_note: z.string().trim().max(500).optional().default(""),
 });
+
+export const updateProfileSchema = z
+  .object({
+    display_name: z
+      .string()
+      .trim()
+      .min(2, "ชื่อแสดงผลต้องมีอย่างน้อย 2 ตัวอักษร")
+      .max(80, "ชื่อแสดงผลต้องไม่เกิน 80 ตัวอักษร")
+      .optional(),
+    bio: z.string().trim().max(500, "คำแนะนำตัวต้องไม่เกิน 500 ตัวอักษร").optional(),
+    avatar_storage_path: z.string().trim().min(1).max(500).nullable().optional(),
+    clear_avatar: z.boolean().optional(),
+  })
+  .refine(
+    (data) =>
+      data.display_name !== undefined ||
+      data.bio !== undefined ||
+      data.avatar_storage_path !== undefined ||
+      data.clear_avatar !== undefined,
+    { message: "ต้องมีข้อมูลอย่างน้อย 1 รายการสำหรับแก้ไขโปรไฟล์" },
+  );

@@ -390,14 +390,19 @@ DECLARE
   safe_avatar_url text;
 BEGIN
   raw_name := COALESCE(
+    NULLIF(btrim(NEW.raw_user_meta_data ->> 'display_name'), ''),
     NULLIF(btrim(NEW.raw_user_meta_data ->> 'full_name'), ''),
     NULLIF(btrim(NEW.raw_user_meta_data ->> 'name'), ''),
+    NULLIF(btrim(NEW.raw_user_meta_data ->> 'preferred_username'), ''),
     'สมาชิก TrickWise'
   );
-  safe_display_name := left(raw_name, 80);
+  safe_display_name := btrim(left(raw_name, 80));
 
-  raw_avatar := NULLIF(btrim(NEW.raw_user_meta_data ->> 'avatar_url'), '');
-  IF raw_avatar IS NOT NULL AND raw_avatar ~* '^https?://' THEN
+  raw_avatar := COALESCE(
+    NULLIF(btrim(NEW.raw_user_meta_data ->> 'avatar_url'), ''),
+    NULLIF(btrim(NEW.raw_user_meta_data ->> 'picture'), '')
+  );
+  IF raw_avatar IS NOT NULL AND raw_avatar ~* '^https://' THEN
     safe_avatar_url := left(raw_avatar, 500);
   ELSE
     safe_avatar_url := NULL;
@@ -405,7 +410,8 @@ BEGIN
 
   INSERT INTO public.profiles (id, display_name, avatar_url)
   VALUES (NEW.id, safe_display_name, safe_avatar_url)
-  ON CONFLICT (id) DO NOTHING;
+  ON CONFLICT (id) DO UPDATE
+    SET avatar_url = COALESCE(public.profiles.avatar_url, EXCLUDED.avatar_url);
 
   RETURN NEW;
 END;

@@ -79,6 +79,14 @@ export async function PATCH(req: Request, context: RouteContext) {
       return jsonError("คุณไม่มีสิทธิ์แก้ไขโพสต์ของผู้ใช้อื่น", 403, "FORBIDDEN");
     }
 
+    if (existingPost.status === "removed") {
+      return jsonError(
+        "โพสต์นี้ถูกลบโดยผู้ดูแลระบบแล้ว จึงไม่สามารถแก้ไขได้",
+        403,
+        "POST_REMOVED",
+      );
+    }
+
     const body = await readBoundedJson(req, 65_536);
     const parsed = updatePostSchema.safeParse(body);
     if (!parsed.success) {
@@ -151,7 +159,27 @@ export async function PATCH(req: Request, context: RouteContext) {
     }
 
     if (payload.images !== undefined) {
-      await admin.from("post_images").delete().eq("post_id", postId);
+      const { data: prevImages, error: prevImgErr } = await admin
+        .from("post_images")
+        .select("storage_path")
+        .eq("post_id", postId);
+
+      if (prevImgErr) {
+        return jsonError("ไม่สามารถตรวจสอบรูปภาพเดิมของโพสต์ได้", 500, "DB_ERROR");
+      }
+
+      const previousPaths = ((prevImages ?? []) as Array<{ storage_path: string }>).map(
+        (row) => row.storage_path,
+      );
+
+      const { error: delImgErr } = await admin
+        .from("post_images")
+        .delete()
+        .eq("post_id", postId);
+      if (delImgErr) {
+        return jsonError("ไม่สามารถอัปเดตรูปภาพประกอบได้", 500, "DB_ERROR");
+      }
+
       if (payload.images.length > 0) {
         const rows = payload.images.map((img, idx) => ({
           post_id: postId,
@@ -162,6 +190,32 @@ export async function PATCH(req: Request, context: RouteContext) {
         const { error } = await admin.from("post_images").insert(rows);
         if (error) {
           return jsonError("ไม่สามารถอัปเดตรูปภาพประกอบได้", 500, "DB_ERROR");
+        }
+      }
+
+      if (previousPaths.length > 0) {
+        const retainedPaths = new Set(payload.images.map((img) => img.storage_path));
+        const displacedPaths = Array.from(
+          new Set(
+            previousPaths.filter(
+              (oldPath) =>
+                !retainedPaths.has(oldPath) &&
+                !oldPath.startsWith("/images/") &&
+                isOwnedStoragePath(oldPath, user.id, ["png", "jpg", "webp"]),
+            ),
+          ),
+        );
+
+        if (displacedPaths.length > 0) {
+          const { error: storageErr } = await admin.storage
+            .from(STORAGE_BUCKETS.POST_IMAGES)
+            .remove(displacedPaths);
+          if (storageErr) {
+            console.error(
+              "[api/posts/[id] PATCH] displaced post image cleanup error:",
+              storageErr.message,
+            );
+          }
         }
       }
     }

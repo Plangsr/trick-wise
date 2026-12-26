@@ -304,6 +304,49 @@ export async function getSiteSettings(): Promise<{
   };
 }
 
+export async function loadPublishedPostCountsByTopic(): Promise<Map<string, number>> {
+  const counts = new Map<string, number>();
+
+  if (!isServiceRoleConfigured()) {
+    for (const post of DEMO_POSTS) {
+      if (post.status === "published") {
+        counts.set(post.topic_id, (counts.get(post.topic_id) ?? 0) + 1);
+      }
+    }
+    return counts;
+  }
+
+  const admin = createAdminSupabaseClient();
+  const PAGE_SIZE = 1000;
+  const MAX_ROWS = 5000;
+
+  for (let offset = 0; offset < MAX_ROWS; offset += PAGE_SIZE) {
+    const { data, error } = await admin
+      .from("posts")
+      .select("topic_id")
+      .eq("status", "published")
+      .order("id", { ascending: true })
+      .range(offset, offset + PAGE_SIZE - 1);
+
+    if (error) {
+      throw new Error(`Failed to count published posts by topic: ${error.message}`);
+    }
+
+    const rows = (data ?? []) as Array<{ topic_id: string | null }>;
+    for (const row of rows) {
+      if (row.topic_id) {
+        counts.set(row.topic_id, (counts.get(row.topic_id) ?? 0) + 1);
+      }
+    }
+
+    if (rows.length < PAGE_SIZE) {
+      break;
+    }
+  }
+
+  return counts;
+}
+
 export async function getCatalogMeta(): Promise<{
   categories: Category[];
   topics: Topic[];
@@ -312,9 +355,13 @@ export async function getCatalogMeta(): Promise<{
   demoMode: boolean;
 }> {
   if (!isServiceRoleConfigured()) {
+    const demoCounts = await loadPublishedPostCountsByTopic();
     return {
       categories: DEMO_CATEGORIES,
-      topics: DEMO_TOPICS,
+      topics: DEMO_TOPICS.map((topic) => ({
+        ...topic,
+        post_count: topic.post_count ?? demoCounts.get(topic.id) ?? 0,
+      })),
       nicheTags: DEMO_NICHE_TAGS,
       settings: DEMO_SITE_SETTINGS,
       demoMode: true,
@@ -322,7 +369,7 @@ export async function getCatalogMeta(): Promise<{
   }
 
   const admin = createAdminSupabaseClient();
-  const [catRes, topicRes, tagRes, settingsRes] = await Promise.all([
+  const [catRes, topicRes, tagRes, settingsRes, topicPostCounts] = await Promise.all([
     admin
       .from("categories")
       .select(
@@ -351,6 +398,7 @@ export async function getCatalogMeta(): Promise<{
       )
       .eq("id", 1)
       .maybeSingle(),
+    loadPublishedPostCountsByTopic(),
   ]);
 
   if (catRes.error) throw new Error(`Failed to load categories: ${catRes.error.message}`);
@@ -359,7 +407,11 @@ export async function getCatalogMeta(): Promise<{
   if (settingsRes.error) throw new Error(`Failed to load site_settings: ${settingsRes.error.message}`);
 
   const topics: Topic[] = ((topicRes.data ?? []) as Array<Omit<Topic, "proposed_by">>).map(
-    (topic) => ({ ...topic, proposed_by: null }),
+    (topic) => ({
+      ...topic,
+      proposed_by: null,
+      post_count: topicPostCounts.get(topic.id) ?? 0,
+    }),
   );
 
   return {
@@ -714,8 +766,9 @@ export async function getPostDetail(
   const post = rawPost as PostRecord;
   const isStaff = viewer?.role === "admin" || viewer?.role === "sub_admin";
   const isOwner = Boolean(viewer && post.author_id && viewer.id === post.author_id);
+  const canViewUnpublished = isStaff || isOwner;
 
-  if (post.status !== "published" && !isStaff && !isOwner) {
+  if (post.status !== "published" && !canViewUnpublished) {
     return null;
   }
 
@@ -847,6 +900,7 @@ export async function getPostDetail(
     best_for: post.best_for,
     limitations: post.limitations,
     status: post.status,
+    moderation_note: canViewUnpublished ? post.moderation_note : null,
     is_demo: post.is_demo,
     created_at: post.created_at,
     updated_at: post.updated_at,

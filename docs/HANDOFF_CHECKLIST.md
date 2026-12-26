@@ -71,7 +71,7 @@ Supabase Free Tier จำกัดจำนวนโปรเจกต์ที�
 | `NEXT_PUBLIC_SUPABASE_URL` | `https://<project-ref>.supabase.co` | จาก Supabase Project Settings → API |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | `<your-supabase-anon-key>` | Public anon key |
 | `SUPABASE_SERVICE_ROLE_KEY` | `<your-supabase-service-role-key>` | **Secret / Server-only** ห้ามใส่ prefix `NEXT_PUBLIC_` |
-| `NEXT_PUBLIC_APP_URL` | `https://<your-production-domain>` | URL จริงหลัง deploy (ไม่มี `/` ปิดท้าย) |
+| `NEXT_PUBLIC_APP_URL` | `https://trick-wise.vercel.app` | URL จริงหลัง deploy (ไม่มี `/` ปิดท้าย) ใช้เป็นฐานสร้างลิงก์ OAuth / Email callback |
 | `ADMIN_EMAILS` | `<your-admin-email>` | คั่นหลายอีเมลด้วย `,` ได้ ใช้ bootstrap สิทธิ์ `admin` เมื่อยืนยันอีเมลแล้วเท่านั้น |
 
 - [ ] กด **Deploy** (หรือ **Redeploy** หลังจากบันทึก Environment Variables ครบแล้วเพื่อให้ค่าใหม่มีผล)
@@ -79,20 +79,30 @@ Supabase Free Tier จำกัดจำนวนโปรเจกต์ที�
 
 ---
 
-## 4. ตั้งค่า Google OAuth ใน Google Cloud & Supabase Auth
+## 4. ตั้งค่า Supabase URL Configuration & Google OAuth
 
+> [!IMPORTANT]
+> **ทำไมต้องเปลี่ยน `Site URL` จาก `http://localhost:3000` เป็น `https://trick-wise.vercel.app` ทันที:**
+> ค่าเริ่มต้นของ Supabase Auth (GoTrue) ตั้ง **Site URL** เป็น `http://localhost:3000` หากไม่เปลี่ยนเป็น `https://trick-wise.vercel.app` เมื่อผู้ใช้ล็อกอินด้วย **Google OAuth** หรือกดลิงก์ **ยืนยันอีเมล (Email Confirmation)** (รวมถึงกรณี fallback เมื่อ `redirectTo` ไม่ตรงรายการอนุญาต) Supabase GoTrue จะส่งผู้ใช้กลับไปที่ `http://localhost:3000/?code=...` ทำให้เบราว์เซอร์เกิดข้อผิดพลาด **`ERR_CONNECTION_REFUSED`** บนเครื่องผู้ใช้จริง
+
+- [ ] ตั้งค่า **Supabase Dashboard → Authentication → URL Configuration**:
+  - **Site URL** (ต้องเปลี่ยนจาก `http://localhost:3000`):
+    ```text
+    https://trick-wise.vercel.app
+    ```
+  - **Redirect URLs** (เพิ่มให้ครบทั้ง 4 รายการสำหรับ Production และ Local development):
+    - `https://trick-wise.vercel.app/**`
+    - `https://trick-wise.vercel.app/auth/callback`
+    - `http://127.0.0.1:3000/**`
+    - `http://localhost:3000/**`
 - [ ] เปิด Google Cloud Console → **APIs & Services → Credentials** → สร้าง **OAuth 2.0 Client ID** (ประเภท Web application)
 - [ ] เพิ่ม **Authorized redirect URI** ใน Google Cloud:
   ```text
   https://<project-ref>.supabase.co/auth/v1/callback
   ```
-- [ ] คัดลอก **Client ID** และ **Client Secret** ไปวางใน **Supabase Dashboard → Authentication → Providers → Google** และเปิดใช้งาน (Enable)
-- [ ] ตั้งค่า **Supabase Dashboard → Authentication → URL Configuration**:
-  - **Site URL:** `https://<your-production-domain>`
-  - **Redirect URLs:** เพิ่มทั้ง production และ local:
-    - `https://<your-production-domain>/auth/callback`
-    - `http://127.0.0.1:3000/auth/callback`
+- [ ] คัดลอก **Client ID** และ **Client Secret** ไปวางใน **Supabase Dashboard → Authentication → Providers → Google** และกด **Enable**
 - [ ] (แนะนำ) ตรวจสอบ **Confirm email** ใน Supabase Auth Settings เพื่อให้การ bootstrap `ADMIN_EMAILS` ทำงานอย่างปลอดภัย (`email_confirmed_at` ต้องไม่เป็นค่าว่างตาม [`../lib/auth.ts`](../lib/auth.ts))
+- [ ] หมายเหตุการทำงานฝั่งแอป: TrickWise รองรับการรับ callback ทั้งที่ [`/auth/callback`](../app/auth/callback/route.ts) และกรณีที่ Supabase ส่งพารามิเตอร์กลับมาที่หน้าแรก `/?code=...` หรือ `/?token_hash=...&type=...` โดยระบบจะส่งต่อไปแลกเซสชัน (PKCE `code` และ OTP `token_hash`) พร้อมสร้างโปรไฟล์อัตโนมัติอย่างปลอดภัย
 
 ---
 
@@ -105,7 +115,7 @@ Supabase Free Tier จำกัดจำนวนโปรเจกต์ที�
   - Secret: `<your-discord-webhook-url>`
 - [ ] *(ไม่บังคับ)* แท็บ **Variables** → **New repository variable**:
   - Name: `NEXT_PUBLIC_APP_URL`
-  - Value: `https://<your-production-domain>` (ใช้ตรวจ HTTP status และใส่ลิงก์เปิดหน้าเว็บใน Discord embed)
+  - Value: `https://trick-wise.vercel.app` (ใช้ตรวจ HTTP status และใส่ลิงก์เปิดหน้าเว็บใน Discord embed)
 - [ ] หมายเหตุ: หากยังไม่ตั้งค่า `DISCORD_WEBHOOK` สคริปต์ [`.github/scripts/notify-discord.mjs`](../.github/scripts/notify-discord.mjs) จะแสดงข้อความข้ามและ exit `0` เพื่อให้ CI ทำงานผ่าน cleanly
 - [ ] Push คอมมิตทดสอบ (หรือสั่ง Re-run workflow) และยืนยันว่าได้รับ Discord embed สถานะ `SUCCESS`
 
@@ -113,31 +123,39 @@ Supabase Free Tier จำกัดจำนวนโปรเจกต์ที�
 
 ## 6. การเข้าสู่ระบบ Admin ครั้งแรก & Verification Checklist
 
-### 6.1 Bootstrap Admin ครั้งแรก
-- [ ] เปิด `https://<your-production-domain>/auth/login` แล้วล็อกอินด้วยบัญชีอีเมล `<your-admin-email>` (ที่ตรงกับค่า `ADMIN_EMAILS` และยืนยันอีเมลแล้ว)
-- [ ] เปิด `/profile` และ `/admin` ยืนยันว่าได้ตรา/สิทธิ์ **`admin`** และมีรายการ `bootstrap_admin_promotion` ในแท็บ Audit Logs
+### 6.1 Bootstrap Admin & ตรวจสอบ OAuth / Email Callback
+- [ ] เปิด `https://trick-wise.vercel.app/auth/login` แล้วทดสอบล็อกอินด้วย Google OAuth และ/หรือบัญชีอีเมล `<your-admin-email>` (ที่ตรงกับค่า `ADMIN_EMAILS` และยืนยันอีเมลแล้ว)
+  - [ ] ยืนยันว่าหลังยืนยันตัวตน ระบบ redirect กลับมาที่ `https://trick-wise.vercel.app` (ไม่เด้งไป `http://localhost:3000/?code=...` หรือเกิด `ERR_CONNECTION_REFUSED`)
+  - [ ] ยืนยันว่าทั้งลิงก์ callback แบบ `/?code=...`, `/auth/callback?code=...` และลิงก์ยืนยันอีเมลแบบ `token_hash` สามารถสร้างเซสชันและซิงก์โปรไฟล์ได้สำเร็จ
+- [ ] เปิด [`/profile`](../app/profile/page.tsx) และ `/admin` ยืนยันว่าได้ตรา/สิทธิ์ **`admin`** และมีรายการ `bootstrap_admin_promotion` ในแท็บ Audit Logs
 
 ### 6.2 ตรวจสอบสิทธิ์แบบ Incognito (Unauthenticated / Guest)
 - [ ] เปิดหน้าต่าง **Incognito** เข้าหน้า `/`, `/topics`, `/experts`, `/posts/<id>`, `/privacy` → โหลดได้ปกติ
 - [ ] ตรวจสอบ API สาธารณะ (`/api/posts`, `/api/meta`, `/api/experts`) ว่า **ไม่มีฟิลด์ `email`** ของผู้ใช้ใดๆ
 - [ ] เรียก `/api/admin/overview`, `/api/admin/settings`, `/api/admin/audit-logs` และ `/api/profile` (คำสั่งแก้ไข/ลบ) ขณะไม่ล็อกอิน → ต้องได้ HTTP `401`
 
-### 6.3 ตรวจสอบสิทธิ์ระดับต่ำ (`user` และ `sub_admin`)
+### 6.3 ตรวจสอบสิทธิ์ระดับต่ำ (`user` และ `sub_admin`) และฟีเจอร์จัดการเนื้อหา
 - [ ] สร้างบัญชีทดสอบสิทธิ์ `user`:
-  - [ ] ลองเปิด `/api/admin/overview` และ `/api/admin/settings` → ต้องได้ HTTP `403`
+  - [ ] ลองเปิด `/api/admin/overview`, `/api/admin/settings` และยิง `DELETE /api/admin/reviews/<review-id>` → ต้องได้ HTTP `403`
   - [ ] ทดสอบโพสต์ทริกพร้อมอัปโหลดรูป (`post-images`) → ตรวจว่าไฟล์ที่ไม่ใช่รูปจริง (เช่น เปลี่ยนนามสกุล `.svg`/`.txt` เป็น `.png`) ถูกปฏิเสธด้วย magic-byte validation
+  - [ ] ทดสอบแก้ไขโพสต์ของตนเองที่หน้า `/posts/<id>/edit` (`PATCH /api/posts/<id>`) → แก้ไขหัวข้อ เนื้อหา รูปภาพ แท็ก และแหล่งอ้างอิงได้สำเร็จ และยืนยันว่าบัญชีอื่นที่ไม่ใช่ผู้เขียนไม่สามารถแก้ไขโพสต์นี้ได้ (`403`)
   - [ ] ทดสอบสมัครผู้เชี่ยวชาญพร้อมแนบไฟล์เข้า `expert-evidence` → ตรวจว่าไฟล์ไม่สามารถเปิดดูแบบ public URL ได้
+- [ ] ทดสอบสิทธิ์ผู้เชี่ยวชาญและการลบหมายเหตุ (`DELETE /api/expert-notes/<note-id>`):
+  - [ ] ผู้เชี่ยวชาญที่ได้รับอนุมัติในหมวดนั้นสามารถเพิ่มหมายเหตุ (`POST /api/posts/<id>/expert-notes`) และลบหมายเหตุของตนเอง (`DELETE /api/expert-notes/<note-id>`) ได้ ขณะที่สมาชิกทั่วไปคนอื่นลบไม่ได้ (`403`)
 - [ ] ใช้บัญชี `admin` ปรับบัญชีทดสอบอีกบัญชีเป็น **`sub_admin`** แล้วล็อกอินด้วยบัญชี `sub_admin`:
   - [ ] เปิด `/admin` → เห็นเฉพาะแท็บภาพรวม, รายงาน, หัวข้อ, โพสต์, สมาชิก (ไม่เห็นแท็บตั้งค่า/CMS, คำขอผู้เชี่ยวชาญ, หมวดหมู่/แท็ก write, และ Audit Logs)
+  - [ ] ทดสอบลบรีวิวที่ผิดกติกาด้วย `DELETE /api/admin/reviews/<review-id>` (และลบหมายเหตุผู้เชี่ยวชาญที่ถูกรายงานด้วย `DELETE /api/expert-notes/<note-id>`) → ดำเนินการได้ตามสิทธิ์ `requireStaff` พร้อมบันทึก Audit Log
   - [ ] ทดสอบยิง `GET /api/admin/settings`, `GET /api/admin/audit-logs`, `GET /api/admin/experts`, `GET /api/admin/experts/<app-id>/evidence` → ต้องได้ HTTP `403`
   - [ ] ทดสอบ `PATCH /api/admin/users` ด้วย `action: "set_role"` หรือสั่งระงับบัญชี `admin`/`sub_admin` อื่น → ต้องได้ HTTP `403`
   - [ ] ยืนยันใน `GET /api/admin/overview` ว่า `counts.pendingExperts` เป็น `null`
 - [ ] ใช้บัญชี `admin` เปิดไฟล์หลักฐานผู้เชี่ยวชาญ (`GET /api/admin/experts/<app-id>/evidence`):
   - [ ] ยืนยันว่าได้ Signed URL อายุ `60` วินาที และมีรายการ `view_expert_evidence` ถูกบันทึกในแท็บ Audit Logs
 
-### 6.4 ตรวจสอบ PDPA & การลบข้อมูล (Erasure Test)
+### 6.4 ตรวจสอบศูนย์รวมโปรไฟล์ (`/profile`), PDPA & การลบข้อมูล (Erasure Test)
 - [ ] เปิดหน้า [`/privacy`](../app/privacy/page.tsx) ยืนยันว่าเนื้อหา PDPA § 23, ผู้ประมวลผลข้อมูล § 28, คำแนะนำ EXIF/GPS และ § 26 แสดงครบถ้วน
-- [ ] ใช้ **บัญชีทดสอบ** (ห้ามใช้บัญชี Admin หลัก) ทดสอบแก้ `display_name` และ `bio` ในหน้า `/profile` (`PATCH /api/profile`)
+- [ ] ใช้ **บัญชีทดสอบ** (ห้ามใช้บัญชี Admin หลัก) เปิดหน้า [`/profile`](../app/profile/page.tsx) เพื่อตรวจศูนย์รวมกิจกรรมและข้อมูลส่วนตัว:
+  - [ ] ทดสอบอัปโหลด/เปลี่ยน/ลบรูปโปรไฟล์ (Avatar upload ผ่าน magic-byte validation) และแก้ไข `display_name` กับ `bio` (`PATCH /api/profile`)
+  - [ ] ยืนยันว่าแผงสรุปสถิติ KPI และรายการกิจกรรมของตนเองแสดงผลครบถ้วน: โพสต์ของฉัน (พร้อมลิงก์แก้ไข `/posts/<id>/edit`), รีวิวของฉัน, ความคิดเห็นของฉัน, หมายเหตุผู้เชี่ยวชาญของฉัน, หัวข้อที่เสนอ และประวัติคำขอสมัครผู้เชี่ยวชาญ
 - [ ] ใช้บัญชีทดสอบอัปโหลดไฟล์หลักฐานจำลอง (ไม่ใช้ข้อมูลจริงหรือเอกสารบัตรประชาชน) แล้วกดลบบัญชีถาวรที่หน้า `/profile` (พิมพ์ `DELETE` → `DELETE /api/profile`)
   - [ ] ยืนยันว่าบัญชีถูกออกจากระบบ และล็อกอินกลับด้วยบัญชีเดิมไม่ได้
   - [ ] ยืนยันใน Supabase Dashboard → Authentication / `profiles` / Storage (`expert-evidence`) ว่าข้อมูลผู้ใช้และไฟล์หลักฐานถูกลบออกแล้ว

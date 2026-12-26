@@ -67,6 +67,7 @@ export interface Topic {
   proposed_by: string | null;
   created_at: string;
   updated_at: string;
+  post_count?: number;
 }
 
 export interface NicheTag {
@@ -218,6 +219,86 @@ export interface ReportRecord {
   resolved_at: string | null;
   created_at: string;
   updated_at: string;
+  target_preview?: string | null;
+  post_id?: string | null;
+  reporter?: {
+    id: string;
+    display_name: string;
+    avatar_url?: string | null;
+    role: UserRole | (string & {});
+  } | null;
+}
+
+export interface ProfileActivityStats {
+  postsCount: number;
+  reviewsCount: number;
+  commentsCount: number;
+  expertNotesCount: number;
+  topicsCount: number;
+  applicationsCount: number;
+}
+
+export interface ProfilePostSummary {
+  id: string;
+  title: string;
+  summary: string;
+  status: PostStatus;
+  moderation_note: string | null;
+  categoryName: string;
+  topicTitle: string;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface ProfileReviewSummary {
+  id: string;
+  post_id: string;
+  postTitle: string;
+  practicality_score: number;
+  ease_score: number;
+  tried_and_worked: boolean;
+  comment: string;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface ProfileCommentSummary {
+  id: string;
+  post_id: string;
+  postTitle: string;
+  body: string;
+  status: CommentStatus;
+  created_at: string;
+}
+
+export interface ProfileExpertNoteSummary {
+  id: string;
+  post_id: string;
+  postTitle: string;
+  note_type: ExpertNoteType;
+  body: string;
+  created_at: string;
+}
+
+export interface ProfileDashboardData {
+  id: string;
+  display_name: string;
+  bio: string;
+  avatar_url: string | null;
+  role: UserRole;
+  is_banned: boolean;
+  suspended_until: string | null;
+  suspend_reason: string | null;
+  created_at: string;
+  updated_at: string;
+  expertCategoryIds: string[];
+  stats: ProfileActivityStats;
+  myPosts: ProfilePostSummary[];
+  myReviews: ProfileReviewSummary[];
+  myComments: ProfileCommentSummary[];
+  myExpertNotes: ProfileExpertNoteSummary[];
+  myTopics: Topic[];
+  myApplications: ExpertApplication[];
 }
 
 export interface SiteSettings {
@@ -303,6 +384,7 @@ export interface RankablePost {
   best_for: string;
   limitations: string;
   status: PostStatus;
+  moderation_note?: string | null;
   is_demo: boolean;
   created_at: string;
   updated_at: string;

@@ -132,7 +132,23 @@ function RankedPostCard({
           </div>
 
           {/* Author & Metadata */}
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs text-ink-muted">
+          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 text-xs text-ink-muted">
+            <span className="flex h-6 w-6 shrink-0 items-center justify-center overflow-hidden rounded-full bg-brand-soft text-[11px] font-bold text-brand-800 dark:text-brand-200">
+              {post.author?.avatar_url ? (
+                <SafeImage
+                  src={post.author.avatar_url}
+                  alt={post.author.display_name}
+                  className="h-full w-full object-cover"
+                  fallbackClassName="flex h-full w-full items-center justify-center text-brand"
+                />
+              ) : post.author?.display_name ? (
+                post.author.display_name.slice(0, 1).toUpperCase()
+              ) : post.is_demo ? (
+                "T"
+              ) : (
+                "?"
+              )}
+            </span>
             <span className="font-medium text-ink-secondary">
               {post.author?.display_name ??
                 (post.is_demo ? "ทีมตัวอย่าง TrickWise" : "สมาชิกที่ลบบัญชีแล้ว")}
@@ -311,7 +327,7 @@ export function ExploreBoard() {
   const [loadingMore, setLoadingMore] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
 
-  // Keep state aligned when clicking category/topic links inside cards
+  // Keep state aligned when navigating via URL query links (including Back button)
   useEffect(() => {
     setCategorySlug(searchParams.get("category") ?? "");
     setTopicSlug(searchParams.get("topic") ?? "");
@@ -319,6 +335,8 @@ export function ExploreBoard() {
     const paramSort = searchParams.get("sort");
     if (paramSort && SORT_TABS.includes(paramSort as PostSortMode)) {
       setSort(paramSort as PostSortMode);
+    } else {
+      setSort("majority");
     }
     setHasResearchOnly(searchParams.get("research") === "1");
     const q = searchParams.get("q") ?? "";
@@ -326,13 +344,61 @@ export function ExploreBoard() {
     setDebouncedQuery(q);
   }, [searchParams]);
 
-  // Debounce free-text search
+  const syncUrlParams = useCallback(
+    (overrides: {
+      category?: string;
+      topic?: string;
+      niche?: string;
+      sort?: PostSortMode;
+      research?: boolean;
+      q?: string;
+    }) => {
+      const nextCategory = overrides.category ?? categorySlug;
+      const nextTopic = overrides.topic ?? topicSlug;
+      const nextNiche = overrides.niche ?? nicheTagSlug;
+      const nextSort = overrides.sort ?? sort;
+      const nextResearch = overrides.research ?? hasResearchOnly;
+      const nextQ = overrides.q ?? debouncedQuery;
+
+      const params = new URLSearchParams();
+      if (nextSort !== "majority") params.set("sort", nextSort);
+      if (nextCategory) params.set("category", nextCategory);
+      if (nextTopic) params.set("topic", nextTopic);
+      if (nextNiche) params.set("niche", nextNiche);
+      if (nextResearch) params.set("research", "1");
+      if (nextQ) params.set("q", nextQ);
+
+      const qs = params.toString();
+      const target = qs ? `/?${qs}` : "/";
+      const currentQs = searchParams.toString();
+      const current = currentQs ? `/?${currentQs}` : "/";
+      if (target !== current) {
+        router.replace(target, { scroll: false });
+      }
+    },
+    [
+      categorySlug,
+      topicSlug,
+      nicheTagSlug,
+      sort,
+      hasResearchOnly,
+      debouncedQuery,
+      searchParams,
+      router,
+    ],
+  );
+
+  // Debounce free-text search and sync URL
   useEffect(() => {
     const handle = window.setTimeout(() => {
-      setDebouncedQuery(searchInput.trim());
+      const trimmed = searchInput.trim();
+      setDebouncedQuery(trimmed);
+      if (trimmed !== (searchParams.get("q") ?? "")) {
+        syncUrlParams({ q: trimmed });
+      }
     }, 280);
     return () => window.clearTimeout(handle);
-  }, [searchInput]);
+  }, [searchInput, searchParams, syncUrlParams]);
 
   const approvedTopics = useMemo(() => {
     const filtered = topics.filter((t) => t.status === "approved");
@@ -412,6 +478,7 @@ export function ExploreBoard() {
   const handleCategoryChange = (slug: string) => {
     setCategorySlug(slug);
     setTopicSlug("");
+    syncUrlParams({ category: slug, topic: "" });
   };
 
   const resetFilters = () => {
@@ -570,7 +637,11 @@ export function ExploreBoard() {
                 id="explore-topic-filter"
                 name="explore-topic-filter"
                 value={topicSlug}
-                onChange={(e) => setTopicSlug(e.target.value)}
+                onChange={(e) => {
+                  const next = e.target.value;
+                  setTopicSlug(next);
+                  syncUrlParams({ topic: next });
+                }}
                 aria-label="เลือกหัวข้อเปรียบเทียบ"
                 className="tw-input"
               >
@@ -587,7 +658,11 @@ export function ExploreBoard() {
               <button
                 type="button"
                 aria-pressed={hasResearchOnly}
-                onClick={() => setHasResearchOnly((prev) => !prev)}
+                onClick={() => {
+                  const next = !hasResearchOnly;
+                  setHasResearchOnly(next);
+                  syncUrlParams({ research: next });
+                }}
                 className={`inline-flex h-[42px] w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border px-3 text-sm font-medium transition-colors ${
                   hasResearchOnly
                     ? "border-sky-400 bg-sky-50 text-sky-900 dark:border-sky-500/50 dark:bg-sky-950/60 dark:text-sky-200"
@@ -612,7 +687,11 @@ export function ExploreBoard() {
                     key={tag.id}
                     type="button"
                     aria-pressed={active}
-                    onClick={() => setNicheTagSlug(active ? "" : tag.slug)}
+                    onClick={() => {
+                      const next = active ? "" : tag.slug;
+                      setNicheTagSlug(next);
+                      syncUrlParams({ niche: next });
+                    }}
                     className={`whitespace-nowrap rounded-full border px-2.5 py-1 text-xs font-medium transition-colors ${
                       active
                         ? "border-amber-400 bg-amber-100 text-amber-950 dark:border-amber-500/50 dark:bg-amber-900/40 dark:text-amber-200"
@@ -652,7 +731,10 @@ export function ExploreBoard() {
                   type="button"
                   role="tab"
                   aria-selected={active}
-                  onClick={() => setSort(mode)}
+                  onClick={() => {
+                    setSort(mode);
+                    syncUrlParams({ sort: mode });
+                  }}
                   className={`shrink-0 whitespace-nowrap rounded-xl px-3.5 py-2 text-sm font-medium transition-colors ${
                     active
                       ? "bg-brand text-white shadow-sm dark:bg-brand-light dark:text-slate-950"

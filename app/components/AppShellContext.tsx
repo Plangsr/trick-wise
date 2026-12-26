@@ -142,6 +142,30 @@ export function AppShellProvider({ children }: { children: ReactNode }) {
     void refreshUser();
   }, [refreshMeta, refreshUser]);
 
+  useEffect(() => {
+    const supabase = createBrowserSupabaseClient();
+    if (!supabase) return;
+
+    const {
+      data: { subscription },
+    } = supabase.auth.onAuthStateChange((event) => {
+      if (
+        event === "SIGNED_IN" ||
+        event === "TOKEN_REFRESHED" ||
+        event === "USER_UPDATED"
+      ) {
+        void refreshUser();
+      } else if (event === "SIGNED_OUT") {
+        setUser(null);
+        void refreshUser();
+      }
+    });
+
+    return () => {
+      subscription.unsubscribe();
+    };
+  }, [refreshUser]);
+
   const value = useMemo<AppShellContextValue>(
     () => ({
       theme,

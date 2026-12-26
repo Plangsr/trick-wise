@@ -67,22 +67,40 @@ export function isUserSuspendedOrBanned(
   return Number.isFinite(untilMs) && untilMs > Date.now();
 }
 
-function deriveSafeDisplayName(user: User): string {
-  const meta = user.user_metadata;
-  const fullName =
-    meta && typeof meta.full_name === "string" ? meta.full_name.trim() : "";
-  const name = meta && typeof meta.name === "string" ? meta.name.trim() : "";
-  const candidate = fullName || name || "สมาชิก TrickWise";
-  return candidate.slice(0, 80);
+const DEFAULT_DISPLAY_NAME = "สมาชิก TrickWise";
+
+function readMetaString(meta: Record<string, unknown>, key: string): string {
+  const val = meta[key];
+  return typeof val === "string" ? val.trim() : "";
 }
 
-function deriveSafeAvatarUrl(user: User): string | null {
-  const meta = user.user_metadata;
-  const raw =
-    meta && typeof meta.avatar_url === "string" ? meta.avatar_url.trim() : "";
-  if (!raw) return null;
-  const safe = sanitizeHttpUrl(raw);
-  return safe ? safe.slice(0, 500) : null;
+export function deriveSafeDisplayName(user: User): string {
+  const meta =
+    user.user_metadata && typeof user.user_metadata === "object"
+      ? (user.user_metadata as Record<string, unknown>)
+      : {};
+  const candidate =
+    readMetaString(meta, "display_name") ||
+    readMetaString(meta, "full_name") ||
+    readMetaString(meta, "name") ||
+    readMetaString(meta, "preferred_username") ||
+    DEFAULT_DISPLAY_NAME;
+  return candidate.slice(0, 80).trim() || DEFAULT_DISPLAY_NAME;
+}
+
+export function deriveSafeAvatarUrl(user: User): string | null {
+  const meta =
+    user.user_metadata && typeof user.user_metadata === "object"
+      ? (user.user_metadata as Record<string, unknown>)
+      : {};
+  for (const key of ["avatar_url", "picture"] as const) {
+    const raw = readMetaString(meta, key);
+    if (!raw) continue;
+    const safe = sanitizeHttpUrl(raw);
+    const httpsSafe = safe?.startsWith("https://") ? safe.slice(0, 500) : null;
+    if (httpsSafe) return httpsSafe;
+  }
+  return null;
 }
 
 function sanitizeAuditMetadata(value: unknown, depth = 0): unknown {
@@ -149,7 +167,7 @@ export async function writeAuditLog(
   return true;
 }
 
-async function ensureProfileAndBootstrapAdmin(authUser: User): Promise<PublicProfile> {
+export async function ensureProfileAndBootstrapAdmin(authUser: User): Promise<PublicProfile> {
   const admin = createAdminSupabaseClient();
 
   const { data: existing, error: fetchError } = await admin
@@ -191,6 +209,35 @@ async function ensureProfileAndBootstrapAdmin(authUser: User): Promise<PublicPro
     }
 
     profile = created as PublicProfile;
+  } else {
+    const backfillUpdates: { avatar_url?: string; display_name?: string } = {};
+
+    if (!profile.avatar_url) {
+      const derivedAvatar = deriveSafeAvatarUrl(authUser);
+      if (derivedAvatar) {
+        backfillUpdates.avatar_url = derivedAvatar;
+      }
+    }
+
+    if (profile.display_name === DEFAULT_DISPLAY_NAME) {
+      const derivedName = deriveSafeDisplayName(authUser);
+      if (derivedName && derivedName !== DEFAULT_DISPLAY_NAME) {
+        backfillUpdates.display_name = derivedName;
+      }
+    }
+
+    if (Object.keys(backfillUpdates).length > 0) {
+      const { data: backfilled, error: backfillError } = await admin
+        .from("profiles")
+        .update(backfillUpdates)
+        .eq("id", authUser.id)
+        .select(PROFILE_COLUMNS)
+        .maybeSingle();
+
+      if (!backfillError && backfilled) {
+        profile = backfilled as PublicProfile;
+      }
+    }
   }
 
   // Idempotent Admin Bootstrap:

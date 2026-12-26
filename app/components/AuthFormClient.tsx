@@ -1,15 +1,52 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { AlertCircle, CheckCircle2, Compass, Info, Lock, Mail, ShieldCheck, User } from "lucide-react";
+import {
+  AlertCircle,
+  CheckCircle2,
+  Compass,
+  Info,
+  Lock,
+  Mail,
+  RefreshCw,
+  ShieldCheck,
+  User,
+} from "lucide-react";
 import { useAppShell } from "@/app/components/AppShellContext";
 import { createBrowserSupabaseClient } from "@/lib/supabase/browser";
 import { sanitizeSafeRedirectPath } from "@/lib/url-safety";
 
 interface AuthFormClientProps {
   mode: "login" | "register";
+}
+
+function mapAuthCallbackError(err: string | null): string | null {
+  if (!err) return null;
+  if (err === "oauth_cancelled") {
+    return "คุณยกเลิกการเข้าสู่ระบบด้วย Google";
+  }
+  if (err === "oauth_failed") {
+    return "การเข้าสู่ระบบด้วย Google ไม่สำเร็จ กรุณาตรวจสอบการตั้งค่า URL Configuration ใน Supabase หรือทดลองใหม่";
+  }
+  if (err === "auth_failed") {
+    return "ยืนยันเซสชันไม่สำเร็จ (ลิงก์อาจหมดอายุหรือเปิดคนละเบราว์เซอร์) กรุณาลองเข้าสู่ระบบอีกครั้ง";
+  }
+  if (err === "missing_code") {
+    return "ไม่พบรหัสยืนยันการเข้าสู่ระบบ กรุณาลองใหม่อีกครั้ง";
+  }
+  if (err === "unconfigured") {
+    return "ระบบยืนยันตัวตนยังไม่ได้ตั้งค่า กรุณาติดต่อผู้ดูแลระบบ";
+  }
+  if (err === "session_expired") {
+    return "เซสชันหมดอายุ กรุณาเข้าสู่ระบบใหม่อีกครั้ง";
+  }
+  return "ไม่สามารถยืนยันตัวตนได้ กรุณาลองใหม่อีกครั้ง";
+}
+
+function persistOAuthNextCookie(safeNext: string): void {
+  document.cookie = `tw_oauth_next=${encodeURIComponent(safeNext)}; path=/; max-age=600; SameSite=Lax`;
 }
 
 export function AuthFormClient({ mode }: AuthFormClientProps) {
@@ -25,31 +62,70 @@ export function AuthFormClient({ mode }: AuthFormClientProps) {
   const [pdpaError, setPdpaError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [oauthLoading, setOauthLoading] = useState(false);
-  const [error, setError] = useState<string | null>(() => {
-    const err = searchParams.get("error");
-    if (err === "oauth_failed" || err === "auth_failed") {
-      return "การเข้าสู่ระบบด้วย Google ไม่สำเร็จ กรุณาลองใหม่อีกครั้ง";
-    }
-    if (err === "missing_code") {
-      return "ไม่พบรหัสยืนยันการเข้าสู่ระบบ กรุณาลองใหม่อีกครั้ง";
-    }
-    if (err === "unconfigured") {
-      return "ระบบยืนยันตัวตนยังไม่ได้ตั้งค่า กรุณาติดต่อผู้ดูแลระบบ";
-    }
-    if (err === "session_expired") {
-      return "เซสชันหมดอายุ กรุณาเข้าสู่ระบบใหม่อีกครั้ง";
-    }
-    return null;
-  });
+  const [needsEmailConfirm, setNeedsEmailConfirm] = useState(false);
+  const [resendingConfirm, setResendingConfirm] = useState(false);
+  const [error, setError] = useState<string | null>(() =>
+    mapAuthCallbackError(searchParams.get("error")),
+  );
   const [success, setSuccess] = useState<string | null>(null);
 
   const isRegister = mode === "register";
+
+  useEffect(() => {
+    const mapped = mapAuthCallbackError(searchParams.get("error"));
+    if (mapped) {
+      setError(mapped);
+    }
+  }, [searchParams]);
+
+  const handleResendConfirmation = async () => {
+    const trimmedEmail = email.trim();
+    if (!trimmedEmail) {
+      setError("กรุณากรอกอีเมลที่ต้องการส่งลิงก์ยืนยันอีกครั้ง");
+      return;
+    }
+
+    const supabase = createBrowserSupabaseClient();
+    if (!supabase) {
+      setError(
+        "ยังไม่สามารถส่งอีเมลยืนยันได้ในโหมดสาธิต UI กรุณาตั้งค่าตัวแปรสภาพแวดล้อม Supabase (.env.local) ก่อนใช้งาน",
+      );
+      return;
+    }
+
+    setResendingConfirm(true);
+    setSuccess(null);
+    try {
+      persistOAuthNextCookie(safeNext);
+      const { error: resendError } = await supabase.auth.resend({
+        type: "signup",
+        email: trimmedEmail,
+        options: {
+          emailRedirectTo: `${window.location.origin}/auth/callback`,
+        },
+      });
+      if (resendError) {
+        setError(resendError.message || "ไม่สามารถส่งอีเมลยืนยันได้ในขณะนี้ กรุณารอสักครู่แล้วลองใหม่");
+        return;
+      }
+      setError(null);
+      setNeedsEmailConfirm(false);
+      setSuccess(
+        "ส่งอีเมลยืนยันอีกครั้งเรียบร้อยแล้ว กรุณาเปิดลิงก์ในกล่องจดหมายของคุณ (รวมถึงโฟลเดอร์จดหมายขยะ)",
+      );
+    } catch {
+      setError("เกิดข้อผิดพลาดในการส่งอีเมลยืนยันอีกครั้ง");
+    } finally {
+      setResendingConfirm(false);
+    }
+  };
 
   const handleEmailAuth = async (e: FormEvent) => {
     e.preventDefault();
     setError(null);
     setPdpaError(null);
     setSuccess(null);
+    setNeedsEmailConfirm(false);
 
     const supabase = createBrowserSupabaseClient();
     if (!supabase) {
@@ -79,6 +155,7 @@ export function AuthFormClient({ mode }: AuthFormClientProps) {
     setSubmitting(true);
     try {
       if (isRegister) {
+        persistOAuthNextCookie(safeNext);
         const { data, error: signUpError } = await supabase.auth.signUp({
           email: email.trim(),
           password,
@@ -87,11 +164,22 @@ export function AuthFormClient({ mode }: AuthFormClientProps) {
               display_name: displayName.trim(),
               full_name: displayName.trim(),
             },
-            emailRedirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(safeNext)}`,
+            emailRedirectTo: `${window.location.origin}/auth/callback`,
           },
         });
         if (signUpError) {
           setError(signUpError.message || "ไม่สามารถสมัครสมาชิกได้");
+          setSubmitting(false);
+          return;
+        }
+        if (
+          data.user &&
+          Array.isArray(data.user.identities) &&
+          data.user.identities.length === 0
+        ) {
+          setError(
+            "อีเมลนี้มีบัญชีอยู่ในระบบแล้ว กรุณาเข้าสู่ระบบด้วยอีเมลหรือ Google แทน",
+          );
           setSubmitting(false);
           return;
         }
@@ -110,7 +198,15 @@ export function AuthFormClient({ mode }: AuthFormClientProps) {
           password,
         });
         if (signInError) {
-          setError("อีเมลหรือรหัสผ่านไม่ถูกต้อง กรุณาตรวจสอบอีกครั้ง");
+          const lowerMsg = (signInError.message ?? "").toLowerCase();
+          if (lowerMsg.includes("email not confirmed")) {
+            setNeedsEmailConfirm(true);
+            setError(
+              "อีเมลนี้ยังไม่ได้ยืนยัน กรุณาเปิดลิงก์ยืนยันในกล่องจดหมายของคุณ (รวมถึงโฟลเดอร์จดหมายขยะ) หรือกดส่งอีเมลยืนยันอีกครั้งด้านล่าง",
+            );
+          } else {
+            setError("อีเมลหรือรหัสผ่านไม่ถูกต้อง กรุณาตรวจสอบอีกครั้ง");
+          }
           setSubmitting(false);
           return;
         }
@@ -129,6 +225,9 @@ export function AuthFormClient({ mode }: AuthFormClientProps) {
   const handleGoogleLogin = async () => {
     setError(null);
     setPdpaError(null);
+    setSuccess(null);
+    setNeedsEmailConfirm(false);
+
     if (isRegister && !acceptedPdpa) {
       setPdpaError("กรุณายอมรับประกาศคุ้มครองข้อมูลส่วนบุคคล (PDPA) ก่อนสมัครสมาชิกด้วย Google");
       return;
@@ -141,10 +240,11 @@ export function AuthFormClient({ mode }: AuthFormClientProps) {
 
     setOauthLoading(true);
     try {
+      persistOAuthNextCookie(safeNext);
       const { error: oauthError } = await supabase.auth.signInWithOAuth({
         provider: "google",
         options: {
-          redirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(safeNext)}`,
+          redirectTo: `${window.location.origin}/auth/callback`,
           queryParams: {
             prompt: "select_account",
           },
@@ -242,7 +342,7 @@ export function AuthFormClient({ mode }: AuthFormClientProps) {
         <button
           type="button"
           onClick={handleGoogleLogin}
-          disabled={oauthLoading || submitting}
+          disabled={oauthLoading || submitting || resendingConfirm}
           className="tw-btn-secondary w-full py-2.5 font-semibold"
         >
           {oauthLoading ? "กำลังพาไปหน้า Google..." : "Continue with Google"}
@@ -325,9 +425,25 @@ export function AuthFormClient({ mode }: AuthFormClientProps) {
           </div>
 
           {error && (
-            <div className="flex items-start gap-2 rounded-xl border border-rose-300/80 bg-rose-50 px-3.5 py-2.5 text-xs text-rose-800 dark:border-rose-500/40 dark:bg-rose-950/60 dark:text-rose-200">
-              <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" strokeWidth={1.75} />
-              <span>{error}</span>
+            <div className="space-y-2.5 rounded-xl border border-rose-300/80 bg-rose-50 px-3.5 py-2.5 text-xs text-rose-800 dark:border-rose-500/40 dark:bg-rose-950/60 dark:text-rose-200">
+              <div className="flex items-start gap-2">
+                <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" strokeWidth={1.75} />
+                <span>{error}</span>
+              </div>
+              {needsEmailConfirm && (
+                <button
+                  type="button"
+                  disabled={resendingConfirm || submitting}
+                  onClick={() => void handleResendConfirmation()}
+                  className="tw-btn-secondary w-full py-2 text-xs font-semibold"
+                >
+                  <RefreshCw
+                    className={`h-3.5 w-3.5 ${resendingConfirm ? "animate-spin" : ""}`}
+                    strokeWidth={1.75}
+                  />
+                  {resendingConfirm ? "กำลังส่งอีเมลยืนยัน..." : "ส่งอีเมลยืนยันอีกครั้ง"}
+                </button>
+              )}
             </div>
           )}
 
@@ -338,7 +454,11 @@ export function AuthFormClient({ mode }: AuthFormClientProps) {
             </div>
           )}
 
-          <button type="submit" disabled={submitting || oauthLoading} className="tw-btn-primary w-full py-2.5">
+          <button
+            type="submit"
+            disabled={submitting || oauthLoading || resendingConfirm}
+            className="tw-btn-primary w-full py-2.5"
+          >
             {submitting
               ? "กำลังดำเนินการ..."
               : isRegister

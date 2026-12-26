@@ -1,44 +1,17 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Layers, Plus, Search } from "lucide-react";
-import { apiFetch } from "@/app/components/api";
 import { useAppShell } from "@/app/components/AppShellContext";
 import { CategoryIcon } from "@/app/components/CategoryIcon";
 import { ProposeTopicModal } from "@/app/components/ProposeTopicModal";
-import type { PostsListPayload } from "@/app/components/types";
-import type { RankedPostItem } from "@/types/domain";
 
 export function TopicsDirectoryClient() {
-  const { categories, topics, user, demoMode, refreshMeta } = useAppShell();
+  const { categories, topics, user, demoMode, refreshMeta, metaLoaded } = useAppShell();
   const [search, setSearch] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("");
   const [proposeOpen, setProposeOpen] = useState(false);
-  const [postCountsByTopic, setPostCountsByTopic] = useState<Map<string, number>>(new Map());
-  const [loadingCounts, setLoadingCounts] = useState(true);
-
-  useEffect(() => {
-    let active = true;
-    async function loadCounts() {
-      setLoadingCounts(true);
-      const res = await apiFetch<PostsListPayload | RankedPostItem[]>("/api/posts?limit=50");
-      if (!active) return;
-      const counts = new Map<string, number>();
-      if (res.ok && res.data) {
-        const items = Array.isArray(res.data) ? res.data : res.data.items ?? [];
-        for (const post of items) {
-          counts.set(post.topic_id, (counts.get(post.topic_id) ?? 0) + 1);
-        }
-      }
-      setPostCountsByTopic(counts);
-      setLoadingCounts(false);
-    }
-    void loadCounts();
-    return () => {
-      active = false;
-    };
-  }, []);
 
   const approvedTopics = useMemo(
     () => topics.filter((t) => t.status === "approved"),
@@ -184,7 +157,7 @@ export function TopicsDirectoryClient() {
 
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {catTopics.map((topic) => {
-                  const count = postCountsByTopic.get(topic.id) ?? topic.postCount ?? topic.post_count ?? 0;
+                  const count = topic.post_count ?? topic.postCount ?? 0;
                   return (
                     <Link
                       key={topic.id}
@@ -201,7 +174,7 @@ export function TopicsDirectoryClient() {
                       </div>
                       <div className="flex items-center justify-between border-t border-border pt-3 text-xs">
                         <span className="tabular-nums-mono font-medium text-ink-muted">
-                          {loadingCounts ? "..." : `${count} ทริก`}
+                          {!metaLoaded ? "..." : `${count} ทริก`}
                         </span>
                         <span className="inline-flex items-center gap-1 font-semibold text-brand dark:text-brand-light">
                           เปรียบเทียบอันดับ
@@ -221,6 +194,9 @@ export function TopicsDirectoryClient() {
         open={proposeOpen}
         onClose={() => setProposeOpen(false)}
         categories={categories}
+        defaultCategoryId={
+          categories.find((c) => c.slug === selectedCategory)?.id ?? categories[0]?.id
+        }
         onSuccess={() => void refreshMeta()}
       />
     </div>

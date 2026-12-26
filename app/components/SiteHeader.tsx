@@ -143,7 +143,12 @@ export function SiteHeader() {
               )}
             </button>
 
-            {authLoaded && user ? (
+            {!authLoaded ? (
+              <div
+                className="hidden h-9 w-28 animate-pulse rounded-xl bg-surface-muted lg:block"
+                aria-hidden="true"
+              />
+            ) : user ? (
               <div className="relative hidden lg:block" ref={menuRef}>
                 <button
                   type="button"
@@ -158,7 +163,8 @@ export function SiteHeader() {
                         src={user.avatarUrl}
                         alt={user.displayName}
                         className="h-full w-full object-cover"
-                        fallbackClassName="flex h-full w-full items-center justify-center text-brand"
+                        fallbackClassName="flex h-full w-full items-center justify-center text-brand-800 dark:text-brand-200"
+                        fallbackContent={(user.displayName || "U").slice(0, 1).toUpperCase()}
                       />
                     ) : (
                       (user.displayName || "U").slice(0, 1).toUpperCase()
@@ -213,9 +219,15 @@ export function SiteHeader() {
               <div className="hidden items-center gap-2 lg:flex">
                 <Link
                   href="/auth/login"
-                  className="inline-flex h-9 items-center whitespace-nowrap rounded-xl border border-border bg-surface px-3.5 text-sm font-medium text-ink transition-colors hover:border-border-strong hover:bg-surface-muted"
+                  className="tw-btn-secondary h-9 px-3.5 py-0 text-sm"
                 >
                   เข้าสู่ระบบ
+                </Link>
+                <Link
+                  href="/auth/register"
+                  className="tw-btn-primary h-9 px-3.5 py-0 text-sm"
+                >
+                  สมัครสมาชิก
                 </Link>
               </div>
             )}
@@ -258,11 +270,31 @@ export function SiteHeader() {
 
               <div className="my-2 border-t border-border" />
 
-              {user ? (
+              {!authLoaded ? (
+                <div
+                  className="h-10 animate-pulse rounded-xl bg-surface-muted"
+                  aria-hidden="true"
+                />
+              ) : user ? (
                 <>
-                  <div className="px-3.5 py-1.5">
-                    <p className="text-sm font-semibold text-ink">{user.displayName}</p>
-                    <p className="text-xs text-ink-muted">{USER_ROLE_LABELS[user.role]}</p>
+                  <div className="flex items-center gap-3 px-3.5 py-2">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full bg-brand-soft text-xs font-bold text-brand-800 dark:text-brand-200">
+                      {user.avatarUrl ? (
+                        <SafeImage
+                          src={user.avatarUrl}
+                          alt={user.displayName}
+                          className="h-full w-full object-cover"
+                          fallbackClassName="flex h-full w-full items-center justify-center text-brand-800 dark:text-brand-200"
+                          fallbackContent={(user.displayName || "U").slice(0, 1).toUpperCase()}
+                        />
+                      ) : (
+                        (user.displayName || "U").slice(0, 1).toUpperCase()
+                      )}
+                    </span>
+                    <div className="min-w-0">
+                      <p className="truncate text-sm font-semibold text-ink">{user.displayName}</p>
+                      <p className="truncate text-xs text-ink-muted">{USER_ROLE_LABELS[user.role]}</p>
+                    </div>
                   </div>
                   <Link
                     href="/profile"

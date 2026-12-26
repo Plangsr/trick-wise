@@ -27,6 +27,8 @@ export async function GET(req: Request) {
     const url = new URL(req.url);
     const statusParam = url.searchParams.get("status");
     const allowedStatuses = new Set(["published", "hidden", "removed"]);
+    const rawQ = url.searchParams.get("q")?.trim().slice(0, 120) ?? "";
+    const safeQ = rawQ.replace(/[\\%_]/g, (ch) => `\\${ch}`);
 
     const admin = createAdminSupabaseClient();
     let postQuery = admin
@@ -35,10 +37,14 @@ export async function GET(req: Request) {
         "id, topic_id, category_id, author_id, title, summary, status, moderation_note, is_demo, created_at, updated_at",
       )
       .order("created_at", { ascending: false })
-      .limit(150);
+      .limit(400);
 
     if (statusParam && allowedStatuses.has(statusParam)) {
       postQuery = postQuery.eq("status", statusParam);
+    }
+
+    if (safeQ.length > 0) {
+      postQuery = postQuery.ilike("title", `%${safeQ}%`);
     }
 
     const [postsRes, categoriesRes, topicsRes] = await Promise.all([

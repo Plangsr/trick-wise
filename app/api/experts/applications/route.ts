@@ -104,6 +104,26 @@ export async function POST(req: Request) {
       return jsonError("ไม่พบหมวดหมู่ที่เลือกหรือหมวดหมู่ถูกปิดใช้งาน", 400, "INVALID_CATEGORY");
     }
 
+    const { data: activeDomain, error: domainCheckError } = await admin
+      .from("expert_domains")
+      .select("category_id")
+      .eq("user_id", user.id)
+      .eq("category_id", payload.category_id)
+      .eq("is_active", true)
+      .maybeSingle();
+
+    if (domainCheckError) {
+      return jsonError("ไม่สามารถตรวจสอบสถานะผู้เชี่ยวชาญปัจจุบันได้", 500, "DB_ERROR");
+    }
+
+    if (activeDomain) {
+      return jsonError(
+        "คุณได้รับการรับรองเป็นผู้เชี่ยวชาญในหมวดหมู่นี้อยู่แล้ว",
+        409,
+        "ALREADY_VERIFIED_EXPERT",
+      );
+    }
+
     const { data: existingPending } = await admin
       .from("expert_applications")
       .select("id")
