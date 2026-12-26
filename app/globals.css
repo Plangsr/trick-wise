@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --tw-canvas: #F8FAFC;
+  --tw-surface: #FFFFFF;
+  --tw-surface-muted: #F1F5F9;
+  --tw-surface-elevated: #FFFFFF;
+  --tw-border: #E2E8F0;
+  --tw-border-strong: #CBD5E1;
+  --tw-ink: #0F172A;
+  --tw-ink-secondary: #475569;
+  --tw-ink-muted: #64748B;
+  --tw-brand-soft: #F0FDFA;
+  --tw-brand-border: #99F6E4;
+  --tw-gem-soft: #FFFBEB;
+  --tw-expert-soft: #F0F9FF;
+  --tw-citation-soft: #ECFDF5;
+  --tw-danger-soft: #FEF2F2;
+  color-scheme: light;
+}
+
+.dark {
+  --tw-canvas: #0B1120;
+  --tw-surface: #111827;
+  --tw-surface-muted: #1E293B;
+  --tw-surface-elevated: #172033;
+  --tw-border: #1E293B;
+  --tw-border-strong: #334155;
+  --tw-ink: #F1F5F9;
+  --tw-ink-secondary: #CBD5E1;
+  --tw-ink-muted: #94A3B8;
+  --tw-brand-soft: rgba(20, 184, 166, 0.14);
+  --tw-brand-border: rgba(20, 184, 166, 0.35);
+  --tw-gem-soft: rgba(217, 119, 6, 0.16);
+  --tw-expert-soft: rgba(2, 132, 199, 0.16);
+  --tw-citation-soft: rgba(5, 150, 105, 0.16);
+  --tw-danger-soft: rgba(220, 38, 38, 0.16);
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    background-color: var(--tw-canvas);
+    color: var(--tw-ink);
+    font-feature-settings: "kern" 1, "liga" 1;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--tw-canvas);
+    color: var(--tw-ink);
+    font-family: "IBM Plex Sans Thai", "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0D9488;
+    outline-offset: 2px;
+  }
+
+  .dark :focus-visible {
+    outline-color: #14B8A6;
+  }
+}
+
+@layer components {
+  .tw-card {
+    @apply rounded-2xl border border-border bg-surface shadow-card transition-colors duration-200;
+  }
+
+  .tw-card-interactive {
+    @apply rounded-2xl border border-border bg-surface shadow-card transition-all duration-200 hover:border-border-strong hover:shadow-card-hover;
+  }
+
+  .tw-input {
+    @apply w-full rounded-xl border border-border bg-surface px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-muted transition-colors focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20 dark:focus:border-brand-light dark:focus:ring-brand-light/20;
+  }
+
+  .tw-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-brand px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-hover disabled:cursor-not-allowed disabled:opacity-50 dark:bg-brand-light dark:text-slate-950 dark:hover:bg-brand-400;
+  }
+
+  .tw-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-border bg-surface px-4 py-2.5 text-sm font-medium text-ink transition-colors hover:border-border-strong hover:bg-surface-muted disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .tw-btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl px-3 py-2 text-sm font-medium text-ink-secondary transition-colors hover:bg-surface-muted hover:text-ink disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .tw-btn-danger {
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-rose-600 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-rose-700 disabled:cursor-not-allowed disabled:opacity-50 dark:bg-rose-500 dark:hover:bg-rose-600;
+  }
+
+  .tw-pill {
+    @apply inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-border bg-surface px-3 py-1 text-xs font-medium text-ink-secondary transition-colors;
+  }
+
+  .tw-label {
+    @apply mb-1.5 block text-sm font-medium text-ink;
+  }
+
+  .tw-helper {
+    @apply mt-1 text-xs text-ink-muted;
+  }
+
+  .tabular-nums-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle horizontal scrollbar for filter pill bars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
