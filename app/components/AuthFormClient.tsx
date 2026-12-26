@@ -27,8 +27,18 @@ export function AuthFormClient({ mode }: AuthFormClientProps) {
   const [oauthLoading, setOauthLoading] = useState(false);
   const [error, setError] = useState<string | null>(() => {
     const err = searchParams.get("error");
-    if (err === "oauth_failed") return "การเข้าสู่ระบบด้วย Google ไม่สำเร็จ กรุณาลองใหม่อีกครั้ง";
-    if (err === "session_expired") return "เซสชันหมดอายุ กรุณาเข้าสู่ระบบใหม่อีกครั้ง";
+    if (err === "oauth_failed" || err === "auth_failed") {
+      return "การเข้าสู่ระบบด้วย Google ไม่สำเร็จ กรุณาลองใหม่อีกครั้ง";
+    }
+    if (err === "missing_code") {
+      return "ไม่พบรหัสยืนยันการเข้าสู่ระบบ กรุณาลองใหม่อีกครั้ง";
+    }
+    if (err === "unconfigured") {
+      return "ระบบยืนยันตัวตนยังไม่ได้ตั้งค่า กรุณาติดต่อผู้ดูแลระบบ";
+    }
+    if (err === "session_expired") {
+      return "เซสชันหมดอายุ กรุณาเข้าสู่ระบบใหม่อีกครั้ง";
+    }
     return null;
   });
   const [success, setSuccess] = useState<string | null>(null);
@@ -135,10 +145,20 @@ export function AuthFormClient({ mode }: AuthFormClientProps) {
         provider: "google",
         options: {
           redirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(safeNext)}`,
+          queryParams: {
+            prompt: "select_account",
+          },
         },
       });
       if (oauthError) {
-        setError(oauthError.message || "ไม่สามารถเริ่มการเข้าสู่ระบบด้วย Google ได้");
+        const msg = oauthError.message?.toLowerCase() ?? "";
+        if (msg.includes("not enabled") || msg.includes("unsupported provider")) {
+          setError(
+            "Google OAuth ยังไม่ได้เปิดใช้งานใน Supabase Auth — กรุณาเปิดใช้ Provider 'Google' ใน Supabase Dashboard หรือเข้าสู่ระบบด้วยอีเมลและรหัสผ่านก่อนครับ",
+          );
+        } else {
+          setError(oauthError.message || "ไม่สามารถเริ่มการเข้าสู่ระบบด้วย Google ได้");
+        }
         setOauthLoading(false);
       }
     } catch {

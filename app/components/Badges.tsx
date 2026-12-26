@@ -14,8 +14,7 @@ import type { UserRole } from "@/types/domain";
 
 export function DemoPostBadge() {
   return (
-    <span className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-amber-300/80 bg-amber-50 px-2.5 py-0.5 text-[11px] font-medium text-amber-900 dark:border-amber-500/40 dark:bg-amber-950/60 dark:text-amber-200">
-      <Sparkles className="h-3 w-3 shrink-0" strokeWidth={1.75} />
+    <span className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-border bg-surface-muted px-2.5 py-0.5 text-[11px] font-medium text-ink-muted">
       {DEMO_POST_BADGE_LABEL}
     </span>
   );
