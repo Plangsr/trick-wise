@@ -45,7 +45,10 @@ const BINARY_EXTENSIONS = new Set([
 
 const CODE_EXTENSIONS = new Set([".ts", ".tsx", ".js", ".mjs", ".cjs", ".jsx"]);
 
-const SCANNABLE_EXTRA_NAMES = new Set([".env", ".env.example", ".env.local", ".gitignore"]);
+// Only scan tracked/template env files for hardcoded secret values.
+// Local gitignored `.env` / `.env.local` files are enforced as untracked by
+// checkGitTrackedSensitiveFiles() below.
+const SCANNABLE_EXTRA_NAMES = new Set([".env.example", ".gitignore"]);
 
 const SECRET_RULES = [
   {
@@ -203,7 +206,13 @@ function collectFiles(dir, out = []) {
     const rel = toPosixRelative(absPath);
     if (EXCLUDED_REL_PREFIXES.some((prefix) => rel.startsWith(prefix))) continue;
 
-    if (ext === "" && !SCANNABLE_EXTRA_NAMES.has(entry.name) && !entry.name.startsWith(".env")) {
+    // Skip local secret env files during content scan; git tracked check rejects
+    // any `.env*` file (other than `.env.example`) if ever staged/tracked.
+    if (entry.name === ".env" || (entry.name.startsWith(".env.") && entry.name !== ".env.example")) {
+      continue;
+    }
+
+    if (ext === "" && !SCANNABLE_EXTRA_NAMES.has(entry.name)) {
       continue;
     }
 
