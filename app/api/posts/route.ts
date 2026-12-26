@@ -30,6 +30,8 @@ export async function GET(req: Request) {
     const q = url.searchParams.get("q")?.slice(0, 120) ?? null;
     const limitRaw = url.searchParams.get("limit");
     const limit = limitRaw ? Number(limitRaw) : APP_LIMITS.MAX_PAGE_SIZE;
+    const offsetRaw = url.searchParams.get("offset");
+    const offset = offsetRaw ? Number(offsetRaw) : 0;
 
     const result = await listRankedPosts({
       sort,
@@ -39,6 +41,7 @@ export async function GET(req: Request) {
       hasResearch,
       q,
       limit: Number.isFinite(limit) ? limit : APP_LIMITS.MAX_PAGE_SIZE,
+      offset: Number.isFinite(offset) && offset >= 0 ? offset : 0,
     });
 
     return jsonOk(result);

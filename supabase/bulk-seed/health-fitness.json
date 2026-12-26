@@ -1,0 +1,2499 @@
+[
+  {
+    "id": "04000000-0000-4000-8000-000000000001",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "เดินเบา 10 นาทีหลังมื้ออาหาร ลดความง่วงและสะสมก้าวเดิน",
+    "summary": "ลุกเดินสบายๆ 10 นาทีหลังมื้อกลางวันหรือมื้อเย็น ช่วยให้ย่อยง่าย ลดอาการง่วงช่วงบ่าย และสะสมกิจกรรมทางกายโดยไม่เหนื่อยหอบ",
+    "steps_markdown": "1. หลังทานอาหารเสร็จรอสัก 5–10 นาทีหากรู้สึกอิ่มมาก แล้วค่อยสวมรองเท้าสบายๆ ออกเดิน\n2. เดินในจังหวะเบาที่ยังคุยเป็นประโยคได้สบาย เช่น รอบตึก ทางเดินในบ้าน หรือสวนใกล้บ้าน\n3. ตั้งเวลาในมือถือ 10 นาทีโดยไม่ต้องเร่งความเร็วหรือจับระยะทาง\n4. เลือกเริ่มจากมื้อที่สะดวกที่สุดก่อน เช่น มื้อกลางวันวันทำงาน แล้วค่อยขยายไปมื้อเย็น\n5. ดื่มน้ำเปล่าตามพอเหมาะหลังเดินเสร็จ",
+    "best_for": "พนักงานออฟฟิศ นักศึกษา หรือมือใหม่ที่นั่งนานทั้งวันและยังไม่พร้อมเข้ายิม",
+    "limitations": "หลีกเลี่ยงการเดินเร็วหรือวิ่งทันทีหลังมื้อใหญ่ หากมีอาการจุกเสียด หน้ามืด หรือเจ็บข้อ ให้หยุดพัก และผู้มีโรคประจำตัวควรปรึกษาแพทย์",
+    "niche_tag_slugs": [
+      "beginner",
+      "short-time",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.6,
+      "reviewCount": 46,
+      "workedCount": 41,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 22,
+          "workedCount": 20,
+          "avgPracticality": 4.7,
+          "avgEase": 4.7
+        },
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 18,
+          "workedCount": 16,
+          "avgPracticality": 4.6,
+          "avgEase": 4.5
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Outlive: The Science and Art of Longevity",
+        "authors": "Attia, P., & Gifford, B.",
+        "publication_year": 2023,
+        "source_name": "Harmony",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายบทบาทของการเคลื่อนไหวสม่ำเสมอระดับเบาในชีวิตประจำวันต่อสุขภาพเมแทบอลิซึม"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000002",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "ลุกนั่งข้างเก้าอี้ (Chair Squat) ฝึกกล้ามเนื้อขาอย่างปลอดภัย",
+    "summary": "ใช้เก้าอี้มั่นคงเป็นจุดกะระยะการย่อตัว ช่วยให้มือใหม่ฝึกท่า Squat ถูกแนวเข่าและสะโพกโดยไม่ต้องกังวลว่าจะเสียการทรงตัว",
+    "steps_markdown": "1. วางเก้าอี้ที่มั่นคงไม่เลื่อนชิดผนัง ยืนหันหลังให้เก้าอี้โดยกางเท้ากว้างประมาณช่วงไหล่\n2. ดันสะโพกไปด้านหลังพร้อมค่อยๆ ย่อตัวลงจนก้นแตะเบาะเบาๆ โดยไม่งอหลัง\n3. ลงน้ำหนักกระจายทั่วฝ่าเท้าแล้วดันตัวกลับขึ้นมายืนตรงอย่างช้าๆ\n4. เริ่มวันละ 2 เซต เซตละ 6–8 ครั้ง พักระหว่างเซต 60 วินาที",
+    "best_for": "ผู้เริ่มต้นออกกำลังกายที่บ้าน คนที่ยังไม่ถนัดทรงตัวท่า Squat อิสระ หรือผู้สูงอายุที่ยังแข็งแรงพอฝึกเองได้",
+    "limitations": "ห้ามใช้เก้าอี้มีล้อเลื่อน หากมีอาการเจ็บเข่าหรือปวดหลังแหลมให้หยุดทันที และผู้บาดเจ็บข้อต่อหรือตั้งครรภ์ควรปรึกษาแพทย์ก่อน",
+    "niche_tag_slugs": [
+      "beginner",
+      "hands-on",
+      "budget-friendly",
+      "solo-learner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.3,
+      "reviewCount": 38,
+      "workedCount": 33,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 19,
+          "workedCount": 17,
+          "avgPracticality": 4.7,
+          "avgEase": 4.4
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 14,
+          "workedCount": 12,
+          "avgPracticality": 4.5,
+          "avgEase": 4.3
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Built to Move",
+        "authors": "Starrett, K., & Starrett, J.",
+        "publication_year": 2023,
+        "source_name": "Knopf",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการฝึกท่าลุกนั่งพื้นฐานเพื่อรักษาความสามารถในการเคลื่อนไหวในชีวิตประจำวัน"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000003",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "วิดพื้นกับกำแพงแล้วค่อยไต่ระดับความชันทีละขั้น",
+    "summary": "เริ่มฝึกกำลังช่วงบนจากการดันกำแพงแทนการลงพื้นทันที ช่วยสร้างท่าทางลำตัวตรงและลดแรงกดข้อมือในมือใหม่",
+    "steps_markdown": "1. ยืนหันหน้าเข้ากำแพงห่างประมาณหนึ่งช่วงแขน วางฝ่ามือกว้างกว่าไหล่เล็กน้อยระดับหน้าอก\n2. เกร็งหน้าท้องให้ลำตัวตรงเป็นเส้นเดียวกัน แล้วค่อยๆ งอศอกลดอกเข้าใกล้กำแพง\n3. ดันตัวกลับสู่ท่าเริ่มต้นอย่างคุมจังหวะโดยไม่แอ่นหลัง\n4. เมื่อทำได้ 2 เซต เซตละ 12 ครั้งแบบไม่ล้า ค่อยเปลี่ยนไปทำกับขอบโต๊ะหรือเคาน์เตอร์ที่มั่นคงแทน",
+    "best_for": "มือใหม่ที่ยังวิดพื้นกับพื้นไม่ได้ คนที่เจ็บข้อมือเวลารับน้ำหนักเต็ม หรือผู้ต้องการฝึกกำลังช่วงบนที่บ้าน",
+    "limitations": "ต้องใช้พื้นผิวที่ไม่ลื่นและรับน้ำหนักได้มั่นคง หยุดทันทีหากเจ็บข้อมือหรือหัวไหล่แปลบ และผู้มีปัญหาหัวไหล่ควรปรึกษานักกายภาพบำบัด",
+    "niche_tag_slugs": [
+      "beginner",
+      "hands-on",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.5,
+      "reviewCount": 34,
+      "workedCount": 30,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 16,
+          "workedCount": 14,
+          "avgPracticality": 4.6,
+          "avgEase": 4.6
+        },
+        {
+          "nicheTagSlug": "hands-on",
+          "reviewCount": 11,
+          "workedCount": 10,
+          "avgPracticality": 4.5,
+          "avgEase": 4.3
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "บันทึกการปรับระดับท่าวิดพื้นจากกำแพงสู่เคาน์เตอร์สำหรับผู้เริ่มต้น",
+        "authors": "บันทึกประสบการณ์ผู้ใช้ TrickWise (ตัวอย่างเริ่มต้น)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "สรุปว่าการใช้พื้นผิวสูงช่วยให้รักษาแนวลำตัวตรงได้นานกว่าการฝืนวิดพื้นบนพื้น"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000004",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "ขยับตัวสั้น 3 นาทีระหว่างช่วงพักงานหรือประชุม",
+    "summary": "แทรกท่าง่ายๆ วันละ 2–3 รอบระหว่างรอยต่อการประชุม เพื่อลดอาการตึงจากการนั่งติดโต๊ะโดยไม่ต้องเปลี่ยนชุด",
+    "steps_markdown": "1. ตั้งเตือนหลังจบประชุมช่วงเช้าและบ่าย เพื่อลุกออกจากเก้าอี้ 3 นาที\n2. เดินย่ำอยู่กับที่สบายๆ 60 วินาที ตามด้วยหมุนหัวไหล่ไปด้านหลัง 10 รอบ\n3. ทำท่าลุกนั่งช้าๆ 8–10 ครั้ง หรือยืนเขย่งส้นเท้า 12 ครั้ง\n4. ปิดท้ายด้วยหายใจเข้าออกลึกๆ 3 รอบแล้วกลับมานั่งทำงาน",
+    "best_for": "คนทำงานประจำหรือเรียนออนไลน์ที่ตารางแน่นและไม่สามารถปลีกเวลาออกกำลังยาว 45 นาทีได้",
+    "limitations": "ไม่ควรฝืนทำในพื้นที่แคบที่มีของเกะกะหรือพื้นลื่น และไม่สามารถทดแทนการฝึกความแข็งแรงเต็มรูปแบบทั้งหมดได้ในระยะยาว",
+    "niche_tag_slugs": [
+      "short-time",
+      "frequent-switch",
+      "beginner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.1,
+      "avgEase": 4.2,
+      "reviewCount": 21,
+      "workedCount": 16,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 12,
+          "workedCount": 9,
+          "avgPracticality": 4.2,
+          "avgEase": 4.3
+        },
+        {
+          "nicheTagSlug": "frequent-switch",
+          "reviewCount": 8,
+          "workedCount": 6,
+          "avgPracticality": 4,
+          "avgEase": 4.1
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Tiny Habits: The Small Changes That Change Everything",
+        "authors": "Fogg, B. J.",
+        "publication_year": 2019,
+        "source_name": "Houghton Mifflin Harcourt",
+        "url": null,
+        "doi": null,
+        "notes": "นำหลักย่อพฤติกรรมให้เล็กพอทำได้ทันทีมาใช้ผูกกับการจบรอบประชุม"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000005",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "ใช้ Talk Test คุมความหนักคาร์ดิโอ Zone 2 แบบไม่ต้องมีนาฬิกา",
+    "summary": "เช็กความเหนื่อยง่ายๆ ด้วยการลองพูดประโยคสั้นๆ ระหว่างเดินเร็วหรือปั่นเบา ช่วยให้อยู่ในระดับพอดี ไม่หนักเกินจนเลิกกลางคัน",
+    "steps_markdown": "1. เริ่มเดินเร็ว ปั่นจักรยาน หรือขยับจังหวะเบาต่อเนื่อง 5 นาทีเพื่อวอร์มอัพ\n2. ลองพูดประโยคยาว 8–10 คำออกเสียงหนึ่งครั้ง หากพูดครบได้แต่ร้องเพลงไม่ไหว แปลว่าความหนักกำลังพอดี\n3. หากหอบจนพูดขาดท่อน ให้ผ่อนความเร็วลงเล็กน้อยจนกลับมาพูดเป็นประโยคได้\n4. คงจังหวะนั้นต่อเนื่อง 15–25 นาที สัปดาห์ละ 2–3 วันแล้วค่อยๆ เพิ่มเวลา",
+    "best_for": "มือใหม่ที่มักวิ่งหรือออกกำลังหนักเกินไปตั้งแต่สัปดาห์แรก และไม่อยากซื้อนาฬิกาวัดชีพจรราคาแพง",
+    "limitations": "ผู้มีโรคหัวใจ ความดันโลหิตสูง อาการแน่นหน้าอก หรือเวียนหัวขณะออกแรงต้องหยุดทันทีและปรึกษาแพทย์ก่อนกำหนดความหนัก",
+    "niche_tag_slugs": [
+      "beginner",
+      "budget-friendly",
+      "solo-learner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.2,
+      "reviewCount": 11,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 6,
+          "workedCount": 6,
+          "avgPracticality": 4.9,
+          "avgEase": 4.3
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 5,
+          "workedCount": 5,
+          "avgPracticality": 4.8,
+          "avgEase": 4.4
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Outlive: The Science and Art of Longevity",
+        "authors": "Attia, P., & Gifford, B.",
+        "publication_year": 2023,
+        "source_name": "Harmony",
+        "url": null,
+        "doi": null,
+        "notes": "กล่าวถึงการใช้ Talk Test เป็นตัววัดภาคสนามสำหรับฝึกความทนทานพื้นฐานระดับ Zone 2"
+      },
+      {
+        "ref_type": "book",
+        "title": "Spark: The Revolutionary New Science of Exercise and the Brain",
+        "authors": "Ratey, J. J., & Hagerman, E.",
+        "publication_year": 2008,
+        "source_name": "Little, Brown and Company",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายประโยชน์ของการออกกำลังกายแบบแอโรบิกสม่ำเสมอต่อพลังงานและสมาธิ"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000006",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "วอร์มอัพแบบเคลื่อนไหว 5 นาทีปลุกข้อต่อก่อนเริ่มออกกำลัง",
+    "summary": "แทนการยืดค้างตอนตัวเย็นด้วยการหมุนข้อต่อและขยับตามทิศทางที่จะใช้งานจริง ช่วยให้เคลื่อนไหวลื่นและลดความรู้สึกติดขัด",
+    "steps_markdown": "1. เดินย่ำอยู่กับที่พร้อมแกว่งแขนสบายๆ 1 นาทีเพื่อเพิ่มความอบอุ่นให้ร่างกาย\n2. หมุนหัวไหล่ สะโพก และข้อเท้าช้าๆ ด้านละ 8–10 รอบโดยไม่กระชาก\n3. ก้าวขาเปิดสะโพกเบาๆ และวาดแขนกางออกด้านข้าง 1 นาที\n4. ซ้อมท่าที่จะฝึกจริงแบบเบาลง เช่น ย่อตัวครึ่งระยะ 6 ครั้ง ก่อนเข้าสู่เซตแรก",
+    "best_for": "มือใหม่ที่มักรู้สึกฝืดหรือตึงข้อช่วงเริ่มฝึก 5 นาทีแรก รวมถึงผู้ที่ออกกำลังกายตอนเช้าหลังตื่นนอน",
+    "limitations": "หลีกเลี่ยงการกระชากข้อต่อแรงๆ หากรู้สึกเจ็บแปลบในข้อใดข้อหนึ่งให้ลดช่วงการเคลื่อนไหวหรือหยุดตรวจกับผู้เชี่ยวชาญ",
+    "niche_tag_slugs": [
+      "beginner",
+      "short-time",
+      "hands-on"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.4,
+      "reviewCount": 31,
+      "workedCount": 27,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 14,
+          "workedCount": 12,
+          "avgPracticality": 4.5,
+          "avgEase": 4.4
+        },
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 12,
+          "workedCount": 11,
+          "avgPracticality": 4.6,
+          "avgEase": 4.5
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Built to Move",
+        "authors": "Starrett, K., & Starrett, J.",
+        "publication_year": 2023,
+        "source_name": "Knopf",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการขยับข้อต่อแบบ Active Mobility เพื่อเตรียมร่างกายก่อนใช้งานจริง"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000007",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "เขย่งน่องเบาๆ ระหว่างแปรงฟันเช้าและเย็น",
+    "summary": "ผูกการฝึกน่องและข้อเท้าสั้นๆ เข้ากับเวลาแปรงฟันวันละ 2 นาที ช่วยเพิ่มการเคลื่อนไหวขาได้แทบไม่ต้องหาเวลาเพิ่ม",
+    "steps_markdown": "1. ยืนแยกเท้ากว้างช่วงสะโพกบนพื้นแห้งไม่ลื่น มืออีกข้างแตะขอบอ่างล้างหน้าไว้เพื่อความมั่นคง\n2. ค่อยๆ ยกส้นเท้าขึ้นช้าๆ ค้างไว้ 1 วินาทีแล้ววางลงเต็มเท้าอย่างนุ่มนวล\n3. ทำสบายๆ ประมาณ 10–15 ครั้งระหว่างแปรงฟัน หากเมื่อยให้หยุดยืนพักได้เลย\n4. สลับเป็นเขย่งข้างละ 5–6 ครั้งเมื่อรู้สึกทรงตัวมั่นคงขึ้น",
+    "best_for": "คนเวลาน้อยมากที่อยากเริ่มฝึกวินัยร่างกายระดับง่ายสุดโดยไม่เสียเวลาเพิ่มจากกิจวัตรเดิม",
+    "limitations": "ระวังพื้นห้องน้ำเปียกลื่นเด็ดขาด หยุดทันทีหากเป็นตะคริวหรือเจ็บเอ็นร้อยหวาย และผู้มีปัญหาการทรงตัวควรจับราวจับมั่นคง",
+    "niche_tag_slugs": [
+      "short-time",
+      "beginner",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 4.7,
+      "reviewCount": 19,
+      "workedCount": 15,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 10,
+          "workedCount": 8,
+          "avgPracticality": 4,
+          "avgEase": 4.8
+        },
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 7,
+          "workedCount": 6,
+          "avgPracticality": 3.9,
+          "avgEase": 4.6
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "เป็นตัวอย่าง Habit Stacking ที่ผูกการขยับตัวเล็กๆ เข้ากับกิจวัตรแปรงฟัน"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000008",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "ขึ้นบันไดแทนลิฟต์ครั้งละ 1–2 ชั้นในชีวิตประจำวัน",
+    "summary": "เปลี่ยนการขึ้นลิฟต์ระยะสั้นเป็นเดินขึ้นบันไดสบายๆ สะสมกำลังขาและความทนทานหัวใจทีละนิดตลอดสัปดาห์",
+    "steps_markdown": "1. กำหนดกติกาง่ายๆ ว่าถ้าขึ้นไม่เกิน 2 ชั้นจะเดินบันไดแทนลิฟต์ (หรือกดลิฟต์ลงต่ำกว่าจุดหมาย 1–2 ชั้น)\n2. เหยียบเต็มฝ่าเท้าบนขั้นบันไดและใช้ราวจับช่วยประคองได้เมื่อต้องเดินขึ้นหลายช่วง\n3. เดินด้วยจังหวะปกติไม่ต้องวิ่งหรือก้าวข้ามขั้น\n4. เมื่อรู้สึกเหนื่อยน้อยลงใน 2–3 สัปดาห์ค่อยขยับเป็น 3 ชั้นตามความพร้อม",
+    "best_for": "คนที่ทำงานหรือพักในอาคารที่มีบันไดปลอดภัยและอยากเพิ่มกิจกรรมทางกายโดยไม่จัดตารางออกกำลังเพิ่ม",
+    "limitations": "ผู้มีอาการปวดเข่า ข้อเสื่อม หรือปัญหาหัวใจควรหลีกเลี่ยงการเดินขึ้นบันไดชันและปรึกษาแพทย์ ระวังขั้นบันไดมืดหรือเปียก",
+    "niche_tag_slugs": [
+      "short-time",
+      "budget-friendly",
+      "beginner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.6,
+      "reviewCount": 41,
+      "workedCount": 36,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 20,
+          "workedCount": 18,
+          "avgPracticality": 4.5,
+          "avgEase": 4.7
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 17,
+          "workedCount": 15,
+          "avgPracticality": 4.4,
+          "avgEase": 4.6
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Exercised: Why Something We Never Evolved to Do Is Healthy and Rewarding",
+        "authors": "Lieberman, D. E.",
+        "publication_year": 2021,
+        "source_name": "Pantheon",
+        "url": null,
+        "doi": null,
+        "notes": "ชี้ให้เห็นว่ากิจกรรมทางกายแทรกซึมในชีวิตประจำวันเป็นวิธีที่ยั่งยืนสำหรับมนุษย์"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000009",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "ดึงยางยืดหน้าอก (Band Pull-Apart) แก้ไหล่ห่อสำหรับคนนั่งหน้าจอ",
+    "summary": "ใช้ยางยืดเส้นบางดึงเปิดสะบักวันละ 2 เซต ช่วยกระตุ้นกล้ามเนื้อหลังส่วนบนและลดความล้าจากการนั่งพิมพ์งาน",
+    "steps_markdown": "1. เลือกยางยืดแรงต้านเบา จับสายกว้างระดับไหล่และเหยียดแขนไปด้านหน้าระดับอก\n2. ผ่อนไหล่ลงไม่ยกบ่า แล้วค่อยๆ ดึงแขนแยกออกด้านข้างจนยางแตะอกเบาๆ\n3. บีบสะบักเข้าหากันค้าง 1 วินาทีแล้วผ่อนกลับท่าเริ่มต้นช้าๆ คุมจังหวะ\n4. ทำ 2 เซต เซตละ 10–12 ครั้ง ช่วงพักบ่ายหรือก่อนเริ่มออกกำลังกายช่วงบน",
+    "best_for": "คนทำงานหน้าจอที่เริ่มรู้สึกไหล่ห่องุ้ม หรือมือใหม่ที่อยากฝึกกล้ามเนื้อหลังบนที่บ้านด้วยอุปกรณ์ชิ้นเล็ก",
+    "limitations": "เช็กรอยฉีกขาดของยางยืดก่อนใช้ทุกครั้งเพื่อกันดีดโดนหน้า หยุดหากเจ็บข้อไหล่หรือชาลงแขน และอย่าเกร็งกลั้นหายใจ",
+    "niche_tag_slugs": [
+      "short-time",
+      "hands-on",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.3,
+      "reviewCount": 9,
+      "workedCount": 8,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 5,
+          "workedCount": 5,
+          "avgPracticality": 4.8,
+          "avgEase": 4.5
+        },
+        {
+          "nicheTagSlug": "hands-on",
+          "reviewCount": 4,
+          "workedCount": 4,
+          "avgPracticality": 4.7,
+          "avgEase": 4.2
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "แนวทางวางยางยืดแรงต้านเบาข้างโต๊ะเพื่อเตือนยืดหลังส่วนบน",
+        "authors": "บันทึกประสบการณ์ผู้ใช้ TrickWise (ตัวอย่างเริ่มต้น)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "การเลือกแรงต้านเบาช่วยให้คุมสะบักได้แม่นกว่าการใช้ยางแข็งที่ดึงจนบ่ายก"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000010",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "ท่า Dead Bug ฝึกความมั่นคงแกนกลางลำตัวแบบไม่ปวดหลัง",
+    "summary": "ฝึกกล้ามเนื้อหน้าท้องชั้นลึกด้วยการนอนหงายขยับแขนขาสลับข้าง ช่วยคุมหลังล่างไม่ให้แอ่นและลดแรงกดคอเมื่อเทียบกับซิตอัพ",
+    "steps_markdown": "1. นอนหงายบนเสื่อ ชันเข่าตั้งฉาก 90 องศาลอยขึ้นจากพื้น เหยียดแขนทั้งสองชี้ขึ้นเพดาน\n2. หายใจออกช้าๆ กดหลังล่างให้แนบเสื่อตลอดเวลาโดยไม่กลั้นหายใจ\n3. ค่อยๆ ลดแขนขวาและขาซ้ายลงใกล้พื้นในระยะที่หลังล่างยังไม่ลอยขึ้น แล้วดึงกลับท่าเริ่มต้น\n4. สลับข้างซ้ายขวา ทำช้าๆ ข้างละ 5–6 ครั้ง จำนวน 2 เซต",
+    "best_for": "มือใหม่ที่อยากฝึกแกนกลางลำตัวแบบปลอดภัย หรือคนที่ทำซิตอัพแล้วรู้สึกเกร็งคอและปวดหลังล่าง",
+    "limitations": "หากหลังล่างเริ่มแอ่นลอยจากพื้นให้ลดระยะการเหยียดขาลง ผู้ที่มีอาการหมอนรองกระดูกทับเส้นหรือตั้งครรภ์ควรปรึกษาแพทย์ก่อน",
+    "niche_tag_slugs": [
+      "beginner",
+      "solo-learner",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4,
+      "reviewCount": 8,
+      "workedCount": 7,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 5,
+          "workedCount": 4,
+          "avgPracticality": 4.6,
+          "avgEase": 4.1
+        },
+        {
+          "nicheTagSlug": "solo-learner",
+          "reviewCount": 4,
+          "workedCount": 4,
+          "avgPracticality": 4.8,
+          "avgEase": 4.2
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Built to Move",
+        "authors": "Starrett, K., & Starrett, J.",
+        "publication_year": 2023,
+        "source_name": "Knopf",
+        "url": null,
+        "doi": null,
+        "notes": "แนะนำการฝึกควบคุมลำตัวกลางในท่านอนก่อนเพิ่มภาระท่าฝึกขั้นสูง"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000011",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "ท่า Glute Bridge ปลุกกล้ามเนื้อสะโพกหลังนั่งทำงานทั้งวัน",
+    "summary": "นอนหงายยกสะโพกขึ้นอย่างคุมจังหวะ ช่วยกระตุ้นก้นและแฮมสตริงที่มักอ่อนแรงจากการนั่งนาน โดยแทบไม่กดทับเข่า",
+    "steps_markdown": "1. นอนหงายบนเสื่อ ชันเข่าเท้าวางราบบนพื้นห่างจากสะโพกประมาณหนึ่งคืบ แขนวางข้างลำตัว\n2. เกร็งก้นและหน้าท้องเบาๆ แล้วดันส้นเท้ายกสะโพกขึ้นจนหัวไหล่ สะโพก และเข่าอยู่แนวตรง\n3. ระวังไม่แอ่นหลังล่างเกินแนวตรง ค้างด้านบน 2 วินาทีแล้วค่อยๆ วางสะโพกลง\n4. ทำ 2 เซต เซตละ 10–12 ครั้ง หายใจออกตอนยกสะโพกขึ้น",
+    "best_for": "พนักงานออฟฟิศที่นั่งนานและมือใหม่ที่อยากเพิ่มความแข็งแรงช่วงสะโพกโดยไม่ต้องใช้อุปกรณ์",
+    "limitations": "หากรู้สึกตะคริวด้านหลังต้นขาหรือปวดหลังล่าง ให้ขยับส้นเท้าใกล้ก้นขึ้นและลดความสูงที่ยก ผู้บาดเจ็บหลังควรปรึกษานักกายภาพ",
+    "niche_tag_slugs": [
+      "beginner",
+      "solo-learner",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.1,
+      "reviewCount": 23,
+      "workedCount": 19,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 11,
+          "workedCount": 9,
+          "avgPracticality": 4.4,
+          "avgEase": 4.2
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 9,
+          "workedCount": 7,
+          "avgPracticality": 4.2,
+          "avgEase": 4.1
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "ข้อควรสังเกตระหว่างฝึก Glute Bridge เพื่อไม่ให้แอ่นหลังแทนการใช้ก้น",
+        "authors": "บันทึกประสบการณ์ผู้ใช้ TrickWise (ตัวอย่างเริ่มต้น)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "การโฟกัสดันส้นเท้าและหายใจออกตอนยกช่วยลดแรงเกร็งที่หลังล่างได้ชัด"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000012",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "เดินเร็วสลับเดินสบายเป็นช่วง (Brisk Walking Interval)",
+    "summary": "สลับเดินเร็ว 1 นาทีกับเดินผ่อน 2 นาที รวม 15–20 นาที ช่วยเพิ่มความฟิตได้ดีกว่าเดินเฉื่อยๆ แต่ยังปลอดภัยกับข้อต่อกว่าการวิ่ง",
+    "steps_markdown": "1. วอร์มอัพด้วยการเดินสบายๆ 3 นาทีเพื่อให้ข้อเท้าและกล้ามเนื้อขาพร้อม\n2. เร่งจังหวะเดินเร็ว 1 นาทีโดยแกว่งแขนกระชับขึ้นแต่ยังไม่ออกอาการหอบรุนแรง\n3. ผ่อนเป็นเดินสบาย 2 นาทีเพื่อลดชีพจรลง แล้วทำซ้ำชุดนี้ทั้งหมด 5 รอบ\n4. ปิดท้ายด้วยเดินช้าลง 2–3 นาทีเพื่อคูลดาวน์ก่อนหยุดนั่งพัก",
+    "best_for": "คนที่เบื่อการเดินความเร็วเดิมตลอดเวลา หรืออยากเตรียมพื้นฐานความทนทานก่อนหัดวิ่งจ็อกกิ้ง",
+    "limitations": "หลีกเลี่ยงพื้นต่างระดับหรืออากาศร้อนจัด หยุดพักทันทีหากเจ็บหน้าอก เวียนศีรษะ หรือเจ็บเข่า และพกน้ำดื่มติดตัวเสมอ",
+    "niche_tag_slugs": [
+      "beginner",
+      "frequent-switch",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.3,
+      "reviewCount": 36,
+      "workedCount": 31,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "frequent-switch",
+          "reviewCount": 14,
+          "workedCount": 12,
+          "avgPracticality": 4.7,
+          "avgEase": 4.4
+        },
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 15,
+          "workedCount": 13,
+          "avgPracticality": 4.5,
+          "avgEase": 4.2
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Exercised: Why Something We Never Evolved to Do Is Healthy and Rewarding",
+        "authors": "Lieberman, D. E.",
+        "publication_year": 2021,
+        "source_name": "Pantheon",
+        "url": null,
+        "doi": null,
+        "notes": "เปรียบเทียบความเหมาะสมและแรงกระแทกของการเดินเร็วกับการวิ่งสำหรับผู้เริ่มต้น"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000013",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "เตรียมชุดออกกำลังกายและรองเท้าวางไว้ตั้งแต่คืนก่อนหน้า",
+    "summary": "ลดการตัดสินใจตอนเช้าหรือหลังเลิกงานด้วยการวางชุด ถุงเท้า และขวดน้ำให้พร้อมหยิบ ช่วยตัดข้ออ้างตอนพลังใจต่ำ",
+    "steps_markdown": "1. ก่อนเข้านอน 2 นาที หยิบชุดออกกำลังกายครบชุดพร้อมถุงเท้ามาวางไว้ข้างเตียงหรือหน้าประตู\n2. เติมน้ำเปล่าใส่ขวดวางข้างรองเท้าเพื่อให้มองเห็นชัดเป็นสิ่งแรก\n3. ตั้งกฎกับตัวเองว่าวันไหนเหนื่อยมาก แค่เปลี่ยนชุดและออกมายืนรับลมหรือเดิน 5 นาทีถือว่าสำเร็จ\n4. เก็บเสื้อผ้าที่ใช้แล้วเข้าตะกร้าซักทันทีหลังเสร็จเพื่อไม่ให้กองรก",
+    "best_for": "คนที่ตั้งใจออกกำลังตอนเช้าแต่ชอบผลัดวันประกันพรุ่งเพราะขี้เกียจหาของหรือเปลี่ยนชุด",
+    "limitations": "การเตรียมชุดช่วยเรื่องความสม่ำเสมอ แต่ไม่สามารถแก้ปัญหาความเหนื่อยสะสมจากการนอนน้อยได้ ควรจัดเวลานอนควบคู่กัน",
+    "niche_tag_slugs": [
+      "beginner",
+      "visual-learner",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.8,
+      "reviewCount": 44,
+      "workedCount": 38,
+      "expertAvgPracticality": 4.2,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 21,
+          "workedCount": 19,
+          "avgPracticality": 4.5,
+          "avgEase": 4.9
+        },
+        {
+          "nicheTagSlug": "visual-learner",
+          "reviewCount": 13,
+          "workedCount": 11,
+          "avgPracticality": 4.4,
+          "avgEase": 4.7
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายหลักการจัดสภาพแวดล้อมเพื่อลดแรงเสียดทานของพฤติกรรมที่ดี"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000014",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "จดบันทึกการฝึกแค่ 3 ตัวเลขต่อครั้งกันลืมและไม่ท้อ",
+    "summary": "แทนที่จะใช้แอปซับซ้อน ให้จดเฉพาะ วันที่ ชื่อท่า/เวลา และระดับความรู้สึกเหนื่อย 1–5 เพื่อเห็นพัฒนาการชัดเจนโดยใช้เวลาไม่ถึงนาที",
+    "steps_markdown": "1. เปิดสมุดเล่มเล็กหรือโน้ตมือถือหนึ่งหน้าสำหรับบันทึกเฉพาะเดือนปัจจุบัน\n2. หลังจบแต่ละครั้งเขียนแค่ 3 อย่าง เช่น 1) ชื่อท่าหรือเดินกี่นาที 2) จำนวนเซต×ครั้ง 3) ความเหนื่อย 1–5\n3. เขียนหมายเหตุสั้นๆ ได้ 1 บรรทัดหากมีอาการตึงหรือเจ็บจุดไหนเพื่อปรับในรอบหน้า\n4. ย้อนดูทุกสิ้นสัปดาห์เพื่อชมความต่อเนื่องแทนการจับผิดเฉพาะน้ำหนักตัว",
+    "best_for": "สายเขียน/สรุป ที่เบื่อหน้าจอแอปออกกำลังซับซ้อน และอยากเก็บหลักฐานความก้าวหน้าด้วยตัวเอง",
+    "limitations": "การจดช่วยติดตามแนวโน้มเท่านั้น ไม่ควรเทียบตัวเลขกับคนอื่นหรือเร่งเพิ่มความหนักทั้งที่ร่างกายยังมีอาการปวดค้าง",
+    "niche_tag_slugs": [
+      "writer-notes",
+      "solo-learner",
+      "beginner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.5,
+      "reviewCount": 10,
+      "workedCount": 9,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "writer-notes",
+          "reviewCount": 6,
+          "workedCount": 6,
+          "avgPracticality": 4.8,
+          "avgEase": 4.7
+        },
+        {
+          "nicheTagSlug": "solo-learner",
+          "reviewCount": 4,
+          "workedCount": 4,
+          "avgPracticality": 4.6,
+          "avgEase": 4.5
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "ตัวอย่างแบบบันทึก 3 คอลัมน์ที่ทำให้มือใหม่กลับมาทบทวนได้ต่อเนื่อง",
+        "authors": "บันทึกประสบการณ์ผู้ใช้ TrickWise (ตัวอย่างเริ่มต้น)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "การลดจำนวนช่องที่ต้องกรอกช่วยลดการเลิกจดหลังผ่านสัปดาห์ที่สอง"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000015",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "กฎเพิ่มทีละ 1 ครั้งต่อเซต (1-Rep Rule) พัฒนาปลอดภัยไม่ฝืน",
+    "summary": "แทนการกระโดดเพิ่มน้ำหนักหรือเวลาทีละมากๆ ให้เพิ่มแค่ 1 ครั้งในท่าที่คุมฟอร์มนิ่งแล้ว ช่วยให้ข้อต่อและกล้ามเนื้อปรับตัวทัน",
+    "steps_markdown": "1. เลือกช่วงจำนวนครั้งเป้าหมาย เช่น ลุกนั่งเก้าอี้ 2 เซต เซตละ 6–10 ครั้ง\n2. รอบถัดไปที่รู้สึกสดชื่น ลองเพิ่มแค่ 1 ครั้งในเซตแรก เช่น จาก 6 เป็น 7 ครั้ง โดยคุมจังหวะช้าเท่าเดิม\n3. หากฟอร์มเริ่มเพี้ยน หลังงอ หรือเข่าแกว่ง ให้หยุดที่จำนวนเดิมไปก่อนจนกว่าจะนิ่ง\n4. เมื่อทำครบขอบบนได้สบาย 2 ครั้งติดกัน ค่อยขยับความท้าทายของท่าในสัปดาห์ถัดไป",
+    "best_for": "มือใหม่ที่ชอบใจร้อนเพิ่มความหนักเร็วจนปวดเมื่อยหนักหลายวัน หรือคนฝึกบอดี้เวตที่ไม่มีดัมเบลหลายขนาด",
+    "limitations": "ห้ามฝืนเพิ่มจำนวนครั้งหากยังรู้สึกปวดแหลม เจ็บข้อต่อ หรือนอนพักผ่อนไม่พอในวันนั้น การคงระดับเดิมถือว่าโอเค",
+    "niche_tag_slugs": [
+      "beginner",
+      "hands-on",
+      "solo-learner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.2,
+      "reviewCount": 7,
+      "workedCount": 6,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "hands-on",
+          "reviewCount": 4,
+          "workedCount": 4,
+          "avgPracticality": 4.9,
+          "avgEase": 4.3
+        },
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 4,
+          "workedCount": 3,
+          "avgPracticality": 4.7,
+          "avgEase": 4.1
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Outlive: The Science and Art of Longevity",
+        "authors": "Attia, P., & Gifford, B.",
+        "publication_year": 2023,
+        "source_name": "Harmony",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการสร้างความแข็งแรงแบบค่อยเป็นค่อยไปเพื่อหลีกเลี่ยงอาการบาดเจ็บจากการเร่งเกินกำลัง"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000016",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "ยืดเหยียดคูลดาวน์ 5 นาทีหลังออกกำลังคลายความตึงกล้ามเนื้อ",
+    "summary": "ปิดท้ายการฝึกด้วยการเดินช้าลงและยืดกล้ามเนื้อมัดหลักค้างเบาๆ 20–30 วินาที ช่วยให้ชีพจรลงนุ่มนวลและร่างกายผ่อนคลาย",
+    "steps_markdown": "1. ลดความเร็วหรือเดินช้าๆ 1–2 นาทีหลังจบชุดหลักเพื่อให้ลมหายใจกลับเป็นปกติ\n2. เลือกยืด 3–4 มัดหลักที่ใช้งานไป เช่น หน้าขา น่อง สะโพก และหน้าอก\n3. ค้างแต่ละท่าเพียงระดับรู้สึกตึงสบาย ไม่กระชาก และไม่กลั้นหายใจ นาน 20–30 วินาที\n4. ดื่มน้ำเปล่าพอเหมาะและบันทึกว่ารู้สึกสบายขึ้นไหมหลังยืด",
+    "best_for": "ผู้เริ่มต้นที่จบการฝึกแล้วชอบทิ้งตัวนั่งทันที หรือคนที่รู้สึกขาตึงหลังเดินเร็วและฝึกบอดี้เวต",
+    "limitations": "ห้ามยืดจนรู้สึกเจ็บแปลบหรือเสียวร้าว หากเพิ่งมีอาการกล้ามเนื้อฉีกขาดหรือบวมอักเสบให้หยุดยืดและปรึกษาแพทย์",
+    "niche_tag_slugs": [
+      "beginner",
+      "short-time",
+      "solo-learner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.1,
+      "reviewCount": 25,
+      "workedCount": 20,
+      "expertAvgPracticality": 4,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 13,
+          "workedCount": 10,
+          "avgPracticality": 4.3,
+          "avgEase": 4.2
+        },
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 9,
+          "workedCount": 7,
+          "avgPracticality": 4.1,
+          "avgEase": 4
+        }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000017",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "กฎขั้นต่ำ 5 นาที รักษาความสม่ำเสมอในวันที่เหนื่อยที่สุด",
+    "summary": "กำหนดเซสชันเวอร์ชันย่อ 5 นาทีไว้ใช้เฉพาะวันที่ขี้เกียจหรืองานล้น เพื่อรักษาสายโซ่นิสัยไม่ให้ขาดหายจนต้องเริ่มนับหนึ่งใหม่",
+    "steps_markdown": "1. เขียนแผนขั้นต่ำ 5 นาทีไว้ล่วงหน้า เช่น เดินรอบบ้าน 5 นาที หรือยืดเส้นบวกสควอท 1 เซต\n2. ในวันที่ตั้งใจจะงดเพราะเหนื่อย ให้ต่อรองกับตัวเองว่าจะลองทำแค่แผน 5 นาทีนี้เท่านั้น\n3. เมื่อครบ 5 นาที อนุญาตให้ตัวเองหยุดได้ทันทีแบบไม่รู้สึกผิด หรือทำต่อได้ถ้าเริ่มรู้สึกสดชื่นขึ้น\n4. นับวันนั้นเป็นวันที่รักษาความสม่ำเสมอได้สำเร็จลงในปฏิทิน",
+    "best_for": "คนที่ชอบเลิกออกกำลังกายแบบหักดิบเมื่อพลาดแผนใหญ่ 45 นาที และต้องการความต่อเนื่องระยะยาว",
+    "limitations": "หากมีอาการป่วย มีไข้ เวียนหัว หรือร่างกายบาดเจ็บ ควรเลือกพักผ่อนเต็มที่แทนการฝืนทำแม้แค่ 5 นาที",
+    "niche_tag_slugs": [
+      "short-time",
+      "beginner",
+      "frequent-switch"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.7,
+      "reviewCount": 52,
+      "workedCount": 46,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 24,
+          "workedCount": 22,
+          "avgPracticality": 4.7,
+          "avgEase": 4.8
+        },
+        {
+          "nicheTagSlug": "frequent-switch",
+          "reviewCount": 14,
+          "workedCount": 12,
+          "avgPracticality": 4.5,
+          "avgEase": 4.6
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Tiny Habits: The Small Changes That Change Everything",
+        "authors": "Fogg, B. J.",
+        "publication_year": 2019,
+        "source_name": "Houghton Mifflin Harcourt",
+        "url": null,
+        "doi": null,
+        "notes": "หลักการรักษาอัตลักษณ์นิสัยด้วยการย่อขนาดกิจกรรมให้ต่ำกว่าแรงต้านในวันแย่"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000018",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "นัดเพื่อนหรือคนในบ้านเดินคุยกันสัปดาห์ละ 2 วัน",
+    "summary": "เปลี่ยนการออกกำลังที่รู้สึกน่าเบื่อเป็นเวลานัดพบสบายๆ ใช้พลังสังคมช่วยดึงให้ลุกออกจากบ้านได้สม่ำเสมอขึ้น",
+    "steps_markdown": "1. ชวนเพื่อน เพื่อนร่วมงาน หรือคนในครอบครัว 1–2 คนที่พักหรือทำงานใกล้กัน\n2. ล็อกวันและเวลาแน่นอนสัปดาห์ละ 2 ครั้ง เช่น อังคารและพฤหัสบดี หลังเลิกงาน 20 นาที\n3. ตกลงจังหวะเดินที่ยังคุยกันได้สบาย และเลือกเส้นทางสวนสาธารณะที่มีไฟสว่างปลอดภัย\n4. หากคนหนึ่งติดธุระ อีกคนตกลงกันไว้ล่วงหน้าว่าจะเดินสั้นลง 10 นาทีแทนการยกเลิก",
+    "best_for": "คนที่ออกกำลังคนเดียวแล้วเบื่อง่าย และมีแรงจูงใจมากขึ้นเมื่อมีนัดกับผู้อื่น",
+    "limitations": "ต้องอาศัยตารางเวลาที่ตรงกันและอาจสะดุดได้ง่ายหากคู่เดินติดธุระบ่อย ไม่ควรเร่งจังหวะตามเพื่อนที่ฟิตกว่ามากเกินไป",
+    "niche_tag_slugs": [
+      "group-work",
+      "beginner",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4,
+      "avgEase": 3.4,
+      "reviewCount": 17,
+      "workedCount": 12,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "group-work",
+          "reviewCount": 12,
+          "workedCount": 9,
+          "avgPracticality": 4.2,
+          "avgEase": 3.5
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 7,
+          "workedCount": 5,
+          "avgPracticality": 3.9,
+          "avgEase": 3.6
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Power of Habit",
+        "authors": "Duhigg, C.",
+        "publication_year": 2012,
+        "source_name": "Random House",
+        "url": null,
+        "doi": null,
+        "notes": "กล่าวถึงบทบาทของแรงสนับสนุนทางสังคมในการคงพฤติกรรมใหม่ระยะยาว"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000019",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "ชุดขยับข้อต่อทั้งตัว 6 นาทีแบบไม่ใช้ลูกกลิ้งโฟม",
+    "summary": "เรียงลำดับท่าเคลื่อนไหวช้าๆ ตั้งแต่คอ ไหล่ หลัง สะโพก จนถึงข้อเท้าบนเสื่อผืนเดียว ช่วยคลายความติดขัดโดยไม่ต้องซื้ออุปกรณ์เสริม",
+    "steps_markdown": "1. เริ่มจากยืนหมุนคอเบาๆ ซ้ายขวา (ไม่แหงนกดแรง) และหมุนหัวไหล่ไปข้างหลัง 8 รอบ\n2. วางมือบนเก้าอี้หรือลงคลานสี่จุด ทำท่า Cat-Cow โค้งและผ่อนหลังช้าๆ ตามลมหายใจ 6 รอบ\n3. ก้าวขาไปด้านหน้าข้างหนึ่งเพื่อขยับเปิดสะโพกเบาๆ สลับซ้ายขวาข้างละ 5 ครั้ง\n4. ปิดท้ายด้วยหมุนข้อเท้าและยืนเหยียดตัวตรงหายใจยาว 3 ครั้ง",
+    "best_for": "ผู้ที่มีพื้นที่ห้องจำกัด ไม่อยากซื้อลูกกลิ้งโฟม หรืออยากคลายตัวหลังนั่งเรียนและทำงานทั้งวัน",
+    "limitations": "หลีกเลี่ยงการเคลื่อนไหวจนปวดข้อแหลม ผู้ที่มีอาการเวียนศีรษะง่ายเวลาเปลี่ยนท่า หรือบาดเจ็บกระดูกสันหลังควรปรึกษาแพทย์",
+    "niche_tag_slugs": [
+      "short-time",
+      "budget-friendly",
+      "solo-learner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.3,
+      "reviewCount": 6,
+      "workedCount": 6,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 4,
+          "workedCount": 4,
+          "avgPracticality": 4.8,
+          "avgEase": 4.4
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 3,
+          "workedCount": 3,
+          "avgPracticality": 4.7,
+          "avgEase": 4.5
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Built to Move",
+        "authors": "Starrett, K., & Starrett, J.",
+        "publication_year": 2023,
+        "source_name": "Knopf",
+        "url": null,
+        "doi": null,
+        "notes": "รวบรวมแนวทางขยับข้อต่อประจำวันเพื่อลดความแข็งตึงจากการนั่งนาน"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000020",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "ปูเสื่อออกกำลังมุมเล็กถาวรไว้ในห้องลดขั้นตอนการเริ่ม",
+    "summary": "กันพื้นที่ขนาดเท่าเสื่อหนึ่งผืนให้โล่งและปูเสื่อทิ้งไว้พร้อมใช้ ช่วยลดความลังเลที่ต้องคอยยกของเก็บแล้วคลี่เสื่อทุกครั้ง",
+    "steps_markdown": "1. เลือกมุมห้องที่มีแสงสว่างพอและไม่กีดขวางทางเดินหลักในบ้าน\n2. วางเสื่อออกกำลังกายที่ไม่ลื่นทิ้งไว้ พร้อมยางยืดเบาหรือขวดน้ำหนึ่งชิ้นข้างเสื่อ\n3. เคลียร์ของชิ้นเล็กที่อาจสะดุดหรือตกหล่นออกจากรอบเสื่ออย่างน้อยครึ่งเมตร\n4. เช็ดทำความสะอาดเสื่อสัปดาห์ละครั้งเพื่อให้ดูน่านอนและน่าลงมือฝึก",
+    "best_for": "คนทำงานที่บ้านหรืออยู่หอพักที่มีมุมว่างเล็กๆ และชอบหลุดแผนเพราะขี้เกียจกางอุปกรณ์",
+    "limitations": "ทำได้ยากในห้องขนาดเล็กมากหรือห้องที่มีสัตว์เลี้ยงข่วนเสื่อ และต้องคอยเก็บหากเป็นจุดเสี่ยงเดินสะดุดตอนกลางคืน",
+    "niche_tag_slugs": [
+      "visual-learner",
+      "beginner",
+      "solo-learner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.1,
+      "avgEase": 3.9,
+      "reviewCount": 18,
+      "workedCount": 14,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "visual-learner",
+          "reviewCount": 9,
+          "workedCount": 7,
+          "avgPracticality": 4.3,
+          "avgEase": 4
+        },
+        {
+          "nicheTagSlug": "solo-learner",
+          "reviewCount": 8,
+          "workedCount": 6,
+          "avgPracticality": 4,
+          "avgEase": 3.8
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายการจัดตัวกระตุ้นสายตาในพื้นที่อยู่อาศัยให้ลงมือง่ายขึ้น"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000021",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "เพิ่มเป้าก้าวเดินทีละ 1,000 ก้าวต่อสัปดาห์จากค่าฐานจริง",
+    "summary": "แทนการกระโดดไปตั้งเป้า 10,000 ก้าวตั้งแต่วันแรก ให้ดูค่าเฉลี่ยสัปดาห์ล่าสุดแล้วขยับขึ้นสัปดาห์ละ 1,000 ก้าวจนถึงระดับที่เหมาะกับชีวิตจริง",
+    "steps_markdown": "1. เปิดตัวนับก้าวในมือถือที่มีอยู่แล้ว ดูค่าเฉลี่ย 7 วันที่ผ่านมาโดยไม่ต้องเปลี่ยนพฤติกรรมก่อน\n2. บวกเพิ่มแค่ 1,000 ก้าว (ราว 10 นาที) เป็นเป้าหมายใหม่สำหรับสัปดาห์นี้\n3. แบ่งเก็บก้าวระหว่างวัน เช่น ลงป้ายรถเมล์เร็วขึ้น เดินซื้อของเอง หรือเดินคุยโทรศัพท์\n4. รักษาเป้านั้นให้นิ่งอย่างน้อย 5 จาก 7 วันก่อนค่อยขยับขึ้นอีก 1,000 ก้าวในสัปดาห์หน้า",
+    "best_for": "คนที่เคยท้อเพราะตั้งเป้าหมื่นก้าวแล้วไม่เคยทำถึง และอยากใช้วัดผลแบบเป็นขั้นบันได",
+    "limitations": "ตัวเลขก้าวเป็นเพียงเครื่องมือประมาณ ไม่ใช่นโยบายตายตัว หากมีอาการเจ็บฝ่าเท้าหรือรองช้ำควรพักและเปลี่ยนรองเท้าที่เหมาะสม",
+    "niche_tag_slugs": [
+      "beginner",
+      "budget-friendly",
+      "short-time"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4,
+      "reviewCount": 26,
+      "workedCount": 21,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 14,
+          "workedCount": 11,
+          "avgPracticality": 4.3,
+          "avgEase": 4.1
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 10,
+          "workedCount": 8,
+          "avgPracticality": 4.2,
+          "avgEase": 4.2
+        }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000022",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "พักสายตาและยืนรีเซ็ตท่าทางทุก 20 นาทีเมื่ออยู่หน้าจอ",
+    "summary": "ผสานการพักมองไกล 20 วินาทีเข้ากับการยืดตัวตรงและปล่อยไหล่สบาย ช่วยลดอาการคอบ่าล้าสะสมระหว่างเรียนหรือทำงานยาวๆ",
+    "steps_markdown": "1. ตั้งเตือนนุ่มๆ ทุก 20–30 นาทีระหว่างนั่งทำงานหรืออ่านหนังสือหน้าจอ\n2. ละสายตาไปมองวัตถุไกลประมาณ 6 เมตรนาน 20 วินาทีพร้อมกะพริบตาช้าๆ\n3. ปรับท่าทางโดยดึงคางเข้าเบาๆ ผ่อนบ่าลง และวางเท้าทั้งสองราบบนพื้น\n4. ถ้านั่งต่อเนื่องครบ 60 นาทีให้ลุกขึ้นยืนเดินยืดเส้นสัก 1 นาทีก่อนกลับมานั่ง",
+    "best_for": "นักเรียน นักศึกษา และคนทำงานหน้าคอมพิวเตอร์ที่มักก้มคอโดยไม่รู้ตัวจนตึงบ่าตอนเย็น",
+    "limitations": "อาจรบกวนจังหวะงานที่ใช้สมาธิลึกสูง หากจำเป็นให้ขยับเป็นรอบ 45–50 นาทีแทน และไม่ทดแทนการออกกำลังกายหลัก",
+    "niche_tag_slugs": [
+      "short-time",
+      "frequent-switch",
+      "beginner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 4.1,
+      "reviewCount": 22,
+      "workedCount": 16,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "frequent-switch",
+          "reviewCount": 11,
+          "workedCount": 8,
+          "avgPracticality": 4,
+          "avgEase": 4.2
+        },
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 9,
+          "workedCount": 7,
+          "avgPracticality": 3.9,
+          "avgEase": 4.1
+        }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000023",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "เริ่มต้นว่ายน้ำหรือเดินในน้ำตื้นเพื่อลดแรงกระแทกข้อต่อ",
+    "summary": "ใช้แรงพยุงของน้ำช่วยแบ่งเบาภาระเข่าและสะโพก เหมาะมากกับมือใหม่ที่น้ำหนักตัวมากหรือปวดข้อเวลาเดินเร็วบนพื้นแข็ง",
+    "steps_markdown": "1. เลือกสระน้ำตื้นระดับอกถึงเอวที่สะอาด มีเจ้าหน้าที่ดูแล และมีทางลงที่ปลอดภัย\n2. เริ่มจากการเดินในน้ำไปกลับช้าๆ 5–10 นาทีแทนการรีบว่ายระยะไกล\n3. หากว่ายน้ำเป็น ให้ว่ายสลับพักทีละ 25 เมตรโดยไม่เร่งกลั้นหายใจนาน\n4. ปิดท้ายด้วยการยืนผ่อนคลายและดื่มน้ำเปล่าหลังขึ้นจากสระแม้จะไม่รู้สึกเหงื่อออก",
+    "best_for": "ผู้ที่ต้องการออกกำลังกายแรงกระแทกต่ำ คนที่เจ็บข้อเข่าง่าย หรือผู้ที่ชอบบรรยากาศเย็นสบายในน้ำ",
+    "limitations": "มีค่าใช้จ่ายและต้องเดินทางไปสระ ห้ามฝึกคนเดียวในสระลึกหากว่ายไม่คล่อง ผู้มีโรคหัวใจ ลมชัก หรือแผลเปิดควรปรึกษาแพทย์ก่อน",
+    "niche_tag_slugs": [
+      "beginner",
+      "hands-on"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 2.9,
+      "reviewCount": 12,
+      "workedCount": 8,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "hands-on",
+          "reviewCount": 7,
+          "workedCount": 5,
+          "avgPracticality": 4.3,
+          "avgEase": 3
+        },
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 6,
+          "workedCount": 4,
+          "avgPracticality": 4.2,
+          "avgEase": 2.8
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "บันทึกการเริ่มเดินในน้ำตื้น 15 นาทีสำหรับผู้เริ่มต้นที่เข่ารับแรงกระแทกได้น้อย",
+        "authors": "บันทึกประสบการณ์ผู้ใช้ TrickWise (ตัวอย่างเริ่มต้น)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "แรงพยุงน้ำช่วยให้ขยับต่อเนื่องได้ง่าย แต่ต้องวางแผนเวลาเดินทางและตากชุด"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000024",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "ผ่อนจังหวะขาลงช้า 3 วินาที (Slow Eccentric) เพิ่มงานโดยไม่เพิ่มอุปกรณ์",
+    "summary": "ปรับท่าพื้นฐานอย่างสควอทเก้าอี้หรือวิดพื้นกำแพงให้นับ 1-2-3 ช่วงย่อหรือลดตัว ช่วยฝึกการคุมกล้ามเนื้อให้มั่นคงขึ้น",
+    "steps_markdown": "1. เลือกท่าบอดี้เวตที่ทำฟอร์มนิ่งได้แล้ว 1–2 ท่า เช่น Chair Squat หรือ Wall Push-Up\n2. ในจังหวะลดตัวลงให้นับในใจช้าๆ 3 วินาทีก่อนแตะจุดต่ำสุด\n3. จังหวะดันกลับขึ้นให้ใช้ความเร็วปกติอย่างมั่นคงและหายใจออกตามจังหวะ\n4. ลดจำนวนครั้งลงเล็กน้อยเหลือ 5–8 ครั้งต่อเซตเพื่อเน้นคุณภาพมากกว่าจำนวน",
+    "best_for": "มือใหม่ที่ฝึกท่าพื้นฐานคล่องแล้วและอยากเพิ่มความท้าทายที่บ้านโดยยังไม่ซื้อดัมเบล",
+    "limitations": "มักทำให้กล้ามเนื้อล้าหรือปวดระบม (DOMS) มากกว่าปกติใน 1–2 วันแรก ควรพัก 48 ชั่วโมงและหยุดทันทีหากเจ็บข้อแหลม",
+    "niche_tag_slugs": [
+      "hands-on",
+      "solo-learner",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 3.1,
+      "reviewCount": 9,
+      "workedCount": 6,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "hands-on",
+          "reviewCount": 5,
+          "workedCount": 4,
+          "avgPracticality": 4.4,
+          "avgEase": 3.2
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 4,
+          "workedCount": 3,
+          "avgPracticality": 4.2,
+          "avgEase": 3.1
+        }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000025",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "เปลี่ยนวันพักให้นุ่มนวลด้วยการเดินเล่นเปลี่ยนบรรยากาศ 15 นาที",
+    "summary": "แทนที่จะนอนนิ่งทั้งวันในวันพักฝึก ลองเดินช้าๆ รับอากาศสบายเพื่อช่วยกระตุ้นการไหลเวียนและรักษาความรู้สึกสดชื่น",
+    "steps_markdown": "1. กำหนดวันพักอย่างน้อย 2–3 วันต่อสัปดาห์โดยไม่รู้สึกผิดว่าขี้เกียจ\n2. ในวันพัก เลือกเดินสบายๆ นอกบ้านหรือเดินซื้อของ 15 นาทีในจังหวะช้ากว่าวันฝึก\n3. งดจับเวลา จับความเร็ว หรือนับเซตเพื่อให้สมองได้พักจากการวัดผล\n4. ดื่มน้ำให้พอและเข้านอนตรงเวลาเพื่อเปิดโอกาสให้ร่างกายฟื้นตัวเต็มที่",
+    "best_for": "มือใหม่ที่เพิ่งเริ่มออกกำลังกายและรู้สึกตัวตึงนิดๆ ในวันถัดมา หรือกลัวว่าวันพักจะทำให้หลุดวินัย",
+    "limitations": "หากมีอาการบาดเจ็บเฉียบพลัน บวม ร้อน หรือป่วยมีไข้ ให้พักผ่อนเต็มที่โดยไม่จำเป็นต้องฝืนออกไปเดิน",
+    "niche_tag_slugs": [
+      "beginner",
+      "short-time",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4,
+      "avgEase": 4.3,
+      "reviewCount": 20,
+      "workedCount": 16,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 11,
+          "workedCount": 9,
+          "avgPracticality": 4.1,
+          "avgEase": 4.4
+        },
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 8,
+          "workedCount": 6,
+          "avgPracticality": 4,
+          "avgEase": 4.3
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Rest: Why You Get More Done When You Work Less",
+        "authors": "Pang, A. S.-K.",
+        "publication_year": 2016,
+        "source_name": "Basic Books",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายแนวคิดการพักแบบเคลื่อนไหวเบา (Active Rest) ที่ช่วยฟื้นพลังกายและใจ"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000026",
+    "category_slug": "health-fitness",
+    "topic_slug": "beginner-workout",
+    "title": "ฝึกแรงบีบและถือของใช้ประจำวันให้หลังตรง (Carry Practice)",
+    "summary": "แบ่งน้ำหนักถุงของหรือขวดน้ำให้สมดุลสองมือแล้วเดินหลังตรงระยะสั้น ช่วยฝึกกำลังมือ แขน และแกนกลางที่ใช้งานได้จริงทุกวัน",
+    "steps_markdown": "1. เตรียมขวดน้ำขนาดพอเหมาะหรือถุงผ้าสองใบที่มีน้ำหนักใกล้เคียงกันไม่หนักเกินกำลัง\n2. ย่อเข่าหยิบของขึ้นโดยรักษาหลังตรง ไม่ก้มโค้งหลังล่างกระชาก\n3. เกร็งหน้าท้องเบาๆ ดึงหัวไหล่ลงสบายไม่ห่อ เดินช้าๆ 20–30 วินาทีบนทางเดินโล่ง\n4. วางของลงด้วยการย่อเข่าเช่นกัน พัก 45 วินาทีแล้วทำอีก 1–2 รอบ",
+    "best_for": "มือใหม่ที่อยากฝึกความแข็งแรงใช้งานได้จริงในชีวิตประจำวัน เช่น ยกของหรือเดินถือกระเป๋า",
+    "limitations": "ห้ามใช้น้ำหนักมากเกินจนลำตัวเอียงหรือต้องกลั้นหายใจ หยุดทันทีหากปวดหลังล่าง ไหล่ หรือข้อมือ และผู้บาดเจ็บควรปรึกษาแพทย์",
+    "niche_tag_slugs": [
+      "hands-on",
+      "budget-friendly",
+      "beginner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.8,
+      "avgEase": 3.6,
+      "reviewCount": 11,
+      "workedCount": 7,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "hands-on",
+          "reviewCount": 6,
+          "workedCount": 4,
+          "avgPracticality": 3.9,
+          "avgEase": 3.6
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 5,
+          "workedCount": 3,
+          "avgPracticality": 3.7,
+          "avgEase": 3.5
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Outlive: The Science and Art of Longevity",
+        "authors": "Attia, P., & Gifford, B.",
+        "publication_year": 2023,
+        "source_name": "Harmony",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นความสำคัญของกำลังการถือของและแรงบีบมือต่อความแข็งแรงระยะยาว"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000027",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "กำหนดเส้นตายงดคาเฟอีน 8–10 ชั่วโมงก่อนเวลานอน",
+    "summary": "คำนวณย้อนหลังจากเวลาหลับที่ตั้งใจแล้วหยุดกาแฟ ชาเข้ม น้ำอัดลมโคล่า และเครื่องดื่มชูกำลัง ช่วยลดการตาค้างโดยไม่ต้องเลิกกาแฟเช้า",
+    "steps_markdown": "1. ระบุเวลานอนที่ตั้งใจ เช่น 23:00 น. แล้วลบออกไป 8–10 ชั่วโมงจะได้เส้นตายราว 13:00–15:00 น.\n2. เตรียมเครื่องดื่มทางเลือกช่วงบ่าย เช่น น้ำเย็น น้ำโซดาไม่หวาน หรือชาสมุนไพรไม่มีคาเฟอีน\n3. เช็กแหล่งคาเฟอีนแฝงที่มักมองข้าม เช่น ชาเขียว มัทฉะ โกโก้ และช็อกโกแลตเข้ม\n4. สังเกตความง่ายในการหลับและอาการตื่นกลางดึกหลังทดลองต่อเนื่อง 7 วัน",
+    "best_for": "คนดื่มกาแฟหรือชาบ่ายเป็นประจำที่มักนอนพลิกตัวนานแม้จะรู้สึกง่วงและเหนื่อยแล้ว",
+    "limitations": "การตัดคาเฟอีนกะทันหันในคนที่ดื่มหนักอาจทำให้ปวดหัวหรือเพลียชั่วคราว ค่อยๆ ลดปริมาณทีละน้อย และผู้แพ้ง่ายควรเลื่อนเส้นตายให้เร็วขึ้น",
+    "niche_tag_slugs": [
+      "beginner",
+      "budget-friendly",
+      "short-time"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4,
+      "reviewCount": 54,
+      "workedCount": 46,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 24,
+          "workedCount": 21,
+          "avgPracticality": 4.7,
+          "avgEase": 4.1
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 19,
+          "workedCount": 16,
+          "avgPracticality": 4.6,
+          "avgEase": 4
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Why We Sleep: Unlocking the Power of Sleep and Dreams",
+        "authors": "Walker, M.",
+        "publication_year": 2017,
+        "source_name": "Scribner",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายครึ่งชีวิตของคาเฟอีนและการรบกวนแรงขับการนอนหลับแม้ดื่มตั้งแต่ช่วงบ่าย"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000028",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "เช็กสภาพห้องนอนให้เย็นสบาย มืด และเงียบก่อนเอนตัว",
+    "summary": "จัดสิ่งแวดล้อมห้องนอน 3 จุดหลักแบบง่ายๆ ก่อนปิดไฟ ช่วยให้ร่างกายลดความตื่นตัวและหลับต่อเนื่องดีขึ้นตลอดคืน",
+    "steps_markdown": "1. ปรับอุณหภูมิห้องให้เย็นสบายพอดี (ไม่ร้อนอับและไม่หนาวจนสะดุ้ง) พร้อมเลือกผ้าปูระบายอากาศได้ดี\n2. ปิดไฟดวงเล็กหรือไฟสถานะจากเครื่องใช้ไฟฟ้าด้วยเทปทึบ หรือดึงม่านให้สนิท\n3. เก็บของรกหรือเปิดระบายอากาศเล็กน้อยในช่วงหัวค่ำเพื่อให้อากาศไม่อึดอัด\n4. ปรับลดเสียงแจ้งเตือนในห้องนอนก่อนเข้านอน 15 นาที",
+    "best_for": "คนที่นอนหลับไม่สนิท ชอบตื่นกลางดึกเพราะร้อน เหงื่อออก หรือรำคาญแสงไฟอุปกรณ์ในห้อง",
+    "limitations": "ในห้องเช่าติดถนนใหญ่หรือไม่มีเครื่องปรับอากาศอาจควบคุมความเย็นและเสียงได้จำกัด ต้องใช้พัดลมหรือม่านช่วยเสริม",
+    "niche_tag_slugs": [
+      "beginner",
+      "visual-learner",
+      "solo-learner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.2,
+      "reviewCount": 48,
+      "workedCount": 41,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "visual-learner",
+          "reviewCount": 18,
+          "workedCount": 16,
+          "avgPracticality": 4.7,
+          "avgEase": 4.3
+        },
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 20,
+          "workedCount": 17,
+          "avgPracticality": 4.6,
+          "avgEase": 4.1
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Why We Sleep: Unlocking the Power of Sleep and Dreams",
+        "authors": "Walker, M.",
+        "publication_year": 2017,
+        "source_name": "Scribner",
+        "url": null,
+        "doi": null,
+        "notes": "สรุปความสำคัญของอุณหภูมิที่เย็นลงเล็กน้อยและความมืดต่อการเริ่มต้นและคงสภาพการหลับ"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000029",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "อาบน้ำอุ่นก่อนนอน 60–90 นาทีช่วยร่างกายคลายความร้อน",
+    "summary": "การอาบน้ำอุ่นสบายไม่ร้อนจัดก่อนเข้านอนราวชั่วโมงครึ่ง ช่วยให้ผิวหนังระบายความร้อนออกและลดอุณหภูมิแกนกลางลงพร้อมหลับ",
+    "steps_markdown": "1. กะเวลาอาบน้ำอุ่นให้อยู่ก่อนเวลานอนประมาณ 60–90 นาที ไม่ใช่อาบเสร็จแล้วกระโดดขึ้นเตียงทันที\n2. ใช้น้ำอุ่นพอสบายราว 5–10 นาที หลีกเลี่ยงน้ำร้อนลวกที่ทำให้หัวใจเต้นเร็วหรือผิวแห้ง\n3. หลังอาบน้ำซับตัวให้แห้งแล้วอยู่ในห้องแสงสลัวเย็นสบาย\n4. เปลี่ยนเป็นชุดนอนเนื้อบางระบายอากาศได้ดีและเตรียมผ่อนคลายเงียบๆ",
+    "best_for": "คนที่รู้สึกตัวร้อน ตื่นตัว หรือกล้ามเนื้อเกร็งตึงตอนหัวค่ำแล้วหลับยาก",
+    "limitations": "หลีกเลี่ยงน้ำร้อนจัดโดยเฉพาะผู้สูงอายุ ผู้มีภาวะความดันต่ำ หรือโรคหัวใจเพราะอาจหน้ามืดได้ ระวังพื้นห้องน้ำลื่น",
+    "niche_tag_slugs": [
+      "short-time",
+      "hands-on",
+      "beginner"
+    ],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.4,
+      "reviewCount": 12,
+      "workedCount": 11,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "hands-on",
+          "reviewCount": 7,
+          "workedCount": 6,
+          "avgPracticality": 4.8,
+          "avgEase": 4.5
+        },
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 6,
+          "workedCount": 6,
+          "avgPracticality": 4.7,
+          "avgEase": 4.4
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Why We Sleep: Unlocking the Power of Sleep and Dreams",
+        "authors": "Walker, M.",
+        "publication_year": 2017,
+        "source_name": "Scribner",
+        "url": null,
+        "doi": null,
+        "notes": "กล่าวถึงกลไก Thermal Drop หลังอาบน้ำอุ่นที่ช่วยส่งสัญญาณเข้าสู่การนอนหลับ"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000030",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "สมุดระบายเรื่องกังวล (Worry Dump) 5 นาทีก่อนเข้าเตียง",
+    "summary": "ย้ายรายการงานค้างและความคิดวนออกจากหัวลงกระดาษก่อนปิดไฟ เพื่อให้สมองมั่นใจว่าจะไม่ลืมในวันพรุ่งนี้",
+    "steps_markdown": "1. ก่อนขึ้นเตียง 30 นาที หยิบสมุดกับปากกาไปนั่งนอกเตียงในแสงสลัว\n2. แบ่งหน้าเป็น 2 ฝั่ง: เรื่องที่ต้องทำพรุ่งนี้ไม่เกิน 3 ข้อ และเรื่องที่ยังค้างคาใจ\n3. เขียนเป็นคำสั้นๆ ไม่ต้องเรียบเรียงสวย แล้วเติมคำว่า \"พรุ่งนี้ค่อยจัดการ\"\n4. ปิดสมุดวางไว้นอกเตียงแล้วค่อยเข้าสู่ขั้นตอนเตรียมนอน",
+    "best_for": "สายเขียน/สรุป คนทำงานหรือนักศึกษาที่พอหัวถึงหมอนแล้วชอบนึกถึงงานค้างหรือกังวลเรื่องพรุ่งนี้",
+    "limitations": "ห้ามทำบนมือถือเพราะแสงจอและแจ้งเตือนจะดึงความสนใจกลับไป หากมีภาวะวิตกกังวลรุนแรงหรือนอนไม่หลับเรื้อรังควรปรึกษาผู้เชี่ยวชาญ",
+    "niche_tag_slugs": [
+      "writer-notes",
+      "short-time",
+      "budget-friendly",
+      "exam-sprint"
+    ],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.4,
+      "reviewCount": 10,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "writer-notes",
+          "reviewCount": 6,
+          "workedCount": 6,
+          "avgPracticality": 4.8,
+          "avgEase": 4.6
+        },
+        {
+          "nicheTagSlug": "exam-sprint",
+          "reviewCount": 4,
+          "workedCount": 4,
+          "avgPracticality": 4.6,
+          "avgEase": 4.3
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Sleep Solution: Why Your Sleep Is Broken and How to Fix It",
+        "authors": "Winter, W. C.",
+        "publication_year": 2017,
+        "source_name": "Berkley",
+        "url": null,
+        "doi": null,
+        "notes": "แนะนำเทคนิคแยกช่วงเวลาคิดเรื่องกังวลออกจากเตียงนอนเพื่อลดความคิดฟุ้งซ่านตอนดึก"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000031",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "ฝึกหายใจจังหวะ 4-7-8 ผ่อนคลายก่อนปิดไฟนอน",
+    "summary": "ยืดจังหวะการหายใจออกให้ยาวกว่าหายใจเข้าอย่างนุ่มนวล ช่วยลดความเร่งของความคิดและพาเข้าสู่ความสงบก่อนหลับ",
+    "steps_markdown": "1. นอนหงายหรือนั่งพิงสบายบนเตียง วางลิ้นเบาๆ หลังฟันหน้าบนแล้วปล่อยลมหายใจออกหมด\n2. หายใจเข้าทางจมูกเงียบๆ นับ 4 วินาที\n3. กลั้นลมเบาๆ โดยไม่เกร็งคอหรืออกนับ 7 วินาที (หรือลดเหลือ 3–4 วินาทีถ้าอึดอัด)\n4. ค่อยๆ เป่าลมออกทางปากนับ 8 วินาที ทำซ้ำเพียง 4 รอบแล้วกลับมาหายใจตามธรรมชาติ",
+    "best_for": "คนที่หัวใจเต้นเร็วเล็กน้อยจากความเครียดช่วงค่ำ หรืออยากมีวิธีผ่อนคลายที่ไม่ต้องใช้อุปกรณ์",
+    "limitations": "หากการกลั้นหายใจทำให้เวียนหัว หายใจไม่ออก หรืออึดอัด ให้หยุดทันทีและเปลี่ยนเป็นหายใจเข้า 4 ออก 6 ตามธรรมชาติแทน",
+    "niche_tag_slugs": [
+      "short-time",
+      "beginner",
+      "budget-friendly"
+    ],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.5,
+      "reviewCount": 39,
+      "workedCount": 32,
+      "expertAvgPracticality": 4.2,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 18,
+          "workedCount": 15,
+          "avgPracticality": 4.4,
+          "avgEase": 4.6
+        },
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 16,
+          "workedCount": 13,
+          "avgPracticality": 4.3,
+          "avgEase": 4.5
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "ข้อควรปรับจังหวะการหายใจสำหรับมือใหม่ที่รู้สึกอึดอัดตอนกลั้นลม 7 วินาที",
+        "authors": "บันทึกประสบการณ์ผู้ใช้ TrickWise (ตัวอย่างเริ่มต้น)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "การเน้นหายใจออกช้าและยาวสำคัญกว่าการฝืนนับให้ครบวินาทีแบบตายตัว"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000032",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "หรี่ไฟเพดานช่วงค่ำและสลับไปใช้โคมไฟแสงอุ่นต่ำ",
+    "summary": "ปิดไฟนีออนสว่างจ้าเหนือศีรษะก่อนนอน 1 ชั่วโมง แล้วเปิดเฉพาะโคมไฟตั้งโต๊ะแสงอุ่นระดับต่ำเพื่อเลียนแบบบรรยากาศพระอาทิตย์ตก",
+    "steps_markdown": "1. ตั้งเวลาหลังอาหารค่ำหรือ 60 นาทีก่อนนอนให้ปิดไฟเพดานดวงหลักทั้งห้อง\n2. เปิดโคมไฟมุมห้องหรือไฟทางเดินสีอุ่นที่วางต่ำกว่าระดับสายตา\n3. ปรับให้สว่างเพียงพอเดินได้อย่างปลอดภัยไม่สะดุดของในห้อง\n4. ทำต่อเนื่องเป็นสัญญาณให้ร่างกายและคนในบ้านรู้ว่าเข้าสู่ช่วงพักผ่อนแล้ว",
+    "best_for": "คนที่เปิดไฟขาวจ้าทำงานจนนาทีสุดท้ายก่อนโดดขึ้นเตียงแล้วรู้สึกสมองยังตื่นอยู่",
+    "limitations": "ต้องรักษาความสว่างให้พอมองเห็นทางเดินและบันไดชัดเจนเพื่อป้องกันการหกล้ม โดยเฉพาะผู้สูงอายุที่ลุกเข้าห้องน้ำตอนดึก",
+    "niche_tag_slugs": [
+      "visual-learner",
+      "beginner",
+      "budget-friendly"
+    ],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.4,
+      "reviewCount": 33,
+      "workedCount": 28,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "visual-learner",
+          "reviewCount": 14,
+          "workedCount": 12,
+          "avgPracticality": 4.6,
+          "avgEase": 4.5
+        },
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 13,
+          "workedCount": 11,
+          "avgPracticality": 4.5,
+          "avgEase": 4.3
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Why We Sleep: Unlocking the Power of Sleep and Dreams",
+        "authors": "Walker, M.",
+        "publication_year": 2017,
+        "source_name": "Scribner",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายผลของแสงจ้าในเวลากลางคืนต่อการชะลอสัญญาณง่วงตามธรรมชาติ"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000033",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "ชาร์จมือถือไว้นอกระยะเอื้อมมือจากเตียงนอน",
+    "summary": "ย้ายที่ชาร์จไปมุมห้องหรือนอกห้องนอนแล้วใช้นาฬิกาปลุกธรรมดาแทน ช่วยตัดนิสัยไถฟีดก่อนหลับและหยุดกดเลื่อนปลุกตอนเช้า",
+    "steps_markdown": "1. ย้ายสายชาร์จออกจากหัวเตียงไปวางบนโต๊ะที่ต้องลุกเดินอย่างน้อย 3 ก้าว\n2. เปิดโหมดห้ามรบกวน โดยอนุญาตเฉพาะเบอร์ฉุกเฉินจากคนในครอบครัวให้โทรติดได้\n3. ใช้นาฬิกาปลุกตั้งโต๊ะราคาประหยัดแทนการวางมือถือข้างหมอน\n4. เริ่มทดลองติดต่อกัน 5 คืนวันทำงานเพื่อสัมผัสความต่างของเวลาหลับจริง",
+    "best_for": "คนที่ตั้งใจจะนอนเร็วแต่เผลอไถมือถือเพลินจนเลยเวลาไปอีก 1–2 ชั่วโมงแทบทุกคืน",
+    "limitations": "ผู้ที่ต้องรับสายฉุกเฉินหรือดูแลผู้ป่วย/เด็กเล็กควรตั้งข้อยกเว้นเบอร์ด่วนหรือวางในระยะที่ได้ยินเสียงเตือนชัดเจน",
+    "niche_tag_slugs": [
+      "beginner",
+      "frequent-switch",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 3.8,
+      "reviewCount": 49,
+      "workedCount": 40,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "frequent-switch",
+          "reviewCount": 19,
+          "workedCount": 15,
+          "avgPracticality": 4.8,
+          "avgEase": 3.6
+        },
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 21,
+          "workedCount": 18,
+          "avgPracticality": 4.7,
+          "avgEase": 3.9
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "เพิ่มแรงเสียดทานเล็กน้อยเพื่อให้พฤติกรรมไถมือถือบนเตียงเกิดขึ้นได้ยากขึ้น"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000034",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "ทดลองงดแอลกอฮอล์ช่วงค่ำ 7 วันเพื่อเทียบคุณภาพการหลับ",
+    "summary": "แม้แอลกอฮอล์จะชวนง่วงช่วงต้นคืนแต่มักทำให้ตื่นกลางดึกและหลับไม่ลึก ลองหยุด 7 วันเพื่อสังเกตความสดชื่นตอนเช้าด้วยตัวเอง",
+    "steps_markdown": "1. เลือกช่วงสัปดาห์ปกติที่ไม่มีงานสังสรรค์ใหญ่เป็นสัปดาห์ทดลองงดดื่มช่วงค่ำ\n2. เตรียมเครื่องดื่มเย็นไม่มีแอลกอฮอล์ เช่น โซดาผสมมะนาว ไว้ผ่อนคลายแทน\n3. จดคะแนนความสดชื่นตอนตื่น 1–5 สั้นๆ ทุกเช้าเปรียบเทียบกับคืนที่เคยดื่ม\n4. นำผลจริงที่ได้ไปตัดสินใจปรับความถี่ในชีวิตประจำวันให้เหมาะกับตัวเอง",
+    "best_for": "คนที่ชอบดื่มเล็กน้อยช่วงเย็นเพื่อช่วยหลับแต่ยังตื่นมาเพลียหรือสะดุ้งกลางดึกบ่อย",
+    "limitations": "ผู้ที่ดื่มแอลกอฮอล์ปริมาณมากเป็นประจำทุกวันไม่ควรหยุดหักดิบด้วยตัวเองเพราะเสี่ยงอาการถอน ควรปรึกษาแพทย์ก่อนเสมอ",
+    "niche_tag_slugs": [
+      "solo-learner",
+      "beginner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 3,
+      "reviewCount": 14,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "solo-learner",
+          "reviewCount": 7,
+          "workedCount": 5,
+          "avgPracticality": 4.4,
+          "avgEase": 3.1
+        },
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 6,
+          "workedCount": 4,
+          "avgPracticality": 4.2,
+          "avgEase": 3
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Why We Sleep: Unlocking the Power of Sleep and Dreams",
+        "authors": "Walker, M.",
+        "publication_year": 2017,
+        "source_name": "Scribner",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายว่าแอลกอฮอล์ออกฤทธิ์กดประสาทไม่ใช่การหลับธรรมชาติและรบกวนช่วงหลับฝัน"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000035",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "สร้างลำดับสัญญาณก่อนนอนเดิมซ้ำๆ 15 นาทีทุกคืน",
+    "summary": "เรียงกิจกรรมเบาๆ 3 ขั้นลำดับเดิมทุกคืน เช่น ล้างหน้า ทาครีม ปิดไฟอ่านหนังสือ เพื่อให้สมองจดจำสัญญาณพักผ่อนอัตโนมัติ",
+    "steps_markdown": "1. เลือกขั้นตอนที่ชอบและสั้นรวมกันไม่เกิน 15 นาที เช่น แปรงฟัน ปิดไฟเพดาน ดื่มน้ำจิบเล็ก อ่านกระดาษ\n2. เรียงลำดับเดิมทุกคืนแม้เป็นคืนวันศุกร์หรือช่วงที่นอนดึกกว่าปกติ\n3. งดกิจกรรมกระตุ้นสมองอย่างเปิดเมลงานหรือถกเถียงในแชตระหว่างช่วง 15 นาทีนี้\n4. ทำต่อเนื่อง 2 สัปดาห์จนรู้สึกผ่อนคลายลงอัตโนมัติเมื่อเริ่มขั้นตอนแรก",
+    "best_for": "คนที่มีตารางชีวิตวุ่นวายและมักขึ้นเตียงทันทีจากโหมดทำงานโดยไม่มีช่วงรอยต่อผ่อนคลาย",
+    "limitations": "ต้องอาศัยความสม่ำเสมอหลายวันจึงเห็นผลชัดเจน หากวันไหนดึกมากให้ย่อเหลือแค่ 5 นาทีแทนการข้ามทั้งหมด",
+    "niche_tag_slugs": [
+      "short-time",
+      "beginner",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.5,
+      "reviewCount": 9,
+      "workedCount": 8,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 5,
+          "workedCount": 5,
+          "avgPracticality": 4.7,
+          "avgEase": 4.6
+        },
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 4,
+          "workedCount": 4,
+          "avgPracticality": 4.6,
+          "avgEase": 4.5
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Power of Habit",
+        "authors": "Duhigg, C.",
+        "publication_year": 2012,
+        "source_name": "Random House",
+        "url": null,
+        "doi": null,
+        "notes": "หลักการวงจร Cue–Routine ที่ช่วยให้สมองเข้าสู่ภาวะผ่อนคลายได้ง่ายขึ้น"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000036",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "งีบสั้นกลางวัน 15–20 นาทีก่อนบ่ายสามฟื้นสมาธิโดยไม่มึน",
+    "summary": "ตั้งเวลางีบสั้นไม่เกิน 20 นาทีช่วงหลังเที่ยง ช่วยเติมความตื่นตัวให้บ่ายทำงานไหวโดยไม่รบกวนความง่วงตอนกลางคืน",
+    "steps_markdown": "1. เลือกช่วงเวลาก่อน 15:00 น. เพื่อให้มีช่องว่างอย่างน้อย 7–8 ชั่วโมงก่อนนอนคืนนั้น\n2. ตั้งนาฬิกาปลุกไว้ที่ 20–25 นาที (เผื่อเวลาเคลิ้มหลับ 5 นาที)\n3. หาที่เอนเงียบๆ แสงสลัว หลับตาพักผ่อนแม้ไม่หลับสนิทก็ยังช่วยลดความล้าได้\n4. เมื่อปลุกให้ลุกขึ้นล้างหน้าหรือเดินรับแสงสัก 2 นาทีเพื่อสลัดอาการงัวเงีย",
+    "best_for": "นักเรียน นักศึกษา หรือคนที่นอนน้อยเป็นบางคืนแล้วรู้สึกเบลอช่วงบ่ายต้นๆ",
+    "limitations": "ไม่แนะนำให้งีบยาวเกิน 30 นาทีหรืองีบหลังบ่ายสามเพราะอาจทำให้หลับยากตอนกลางคืน ผู้มีปัญหานอนไม่หลับเรื้อรังควรเลี่ยงการงีบชั่วคราว",
+    "niche_tag_slugs": [
+      "short-time",
+      "exam-sprint",
+      "budget-friendly"
+    ],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.1,
+      "avgEase": 3.9,
+      "reviewCount": 28,
+      "workedCount": 22,
+      "expertAvgPracticality": 4.2,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "exam-sprint",
+          "reviewCount": 12,
+          "workedCount": 9,
+          "avgPracticality": 4.2,
+          "avgEase": 4
+        },
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 11,
+          "workedCount": 9,
+          "avgPracticality": 4.1,
+          "avgEase": 3.9
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Rest: Why You Get More Done When You Work Less",
+        "authors": "Pang, A. S.-K.",
+        "publication_year": 2016,
+        "source_name": "Basic Books",
+        "url": null,
+        "doi": null,
+        "notes": "กล่าวถึงประโยชน์ของการงีบสั้นเป็นจังหวะต่อความสดชื่นและการเรียนรู้ช่วงบ่าย"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000037",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "เว้นมื้อหนักอย่างน้อย 3 ชั่วโมงก่อนนอนให้ท้องได้พัก",
+    "summary": "จัดเวลาจบมื้อเย็นหลักก่อนเอนตัวนอนอย่างน้อย 3 ชั่วโมง ช่วยลดอาการแน่นท้อง กรดไหลย้อน และทำให้ร่างกายคลายความร้อนได้ดีขึ้น",
+    "steps_markdown": "1. นับย้อนจากเวลานอน 3 ชั่วโมง เช่น นอน 23:00 น. ให้พยายามจบมื้อเย็นก่อน 20:00 น.\n2. เตรียมมื้อเย็นขนาดพอดี เน้นย่อยง่าย หลีกเลี่ยงของมันจัดหรือเผ็ดจัดช่วงดึก\n3. หากเลิกงานดึกแล้วหิวจริงๆ เลือกของว่างเบาๆ ปริมาณน้อยแทนมื้อใหญ่ เพื่อไม่ให้ปวดท้องตอนนอน\n4. ดื่มน้ำเปล่าพอเหมาะช่วงเย็นและจิบเล็กน้อยหากกระหายก่อนนอน",
+    "best_for": "คนที่ชอบกินมื้อดึกแล้วรู้สึกแน่นท้อง เรอ หรือนอนกระสับกระส่ายในชั่วโมงแรก",
+    "limitations": "ผู้ที่ต้องรับประทานยาพร้อมอาหารมื้อเย็น ผู้ป่วยเบาหวาน หรือมีภาวะน้ำตาลต่ำควรปรับเวลาอาหารตามคำแนะนำแพทย์เท่านั้น ไม่ควรอดจนแสบท้อง",
+    "niche_tag_slugs": [
+      "beginner",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 3.9,
+      "reviewCount": 42,
+      "workedCount": 34,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 19,
+          "workedCount": 16,
+          "avgPracticality": 4.5,
+          "avgEase": 3.9
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 15,
+          "workedCount": 12,
+          "avgPracticality": 4.4,
+          "avgEase": 4
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Sleep Solution: Why Your Sleep Is Broken and How to Fix It",
+        "authors": "Winter, W. C.",
+        "publication_year": 2017,
+        "source_name": "Berkley",
+        "url": null,
+        "doi": null,
+        "notes": "แนะนำการเว้นระยะมื้ออาหารหนักก่อนเข้านอนเพื่อลดอาการไม่สบายท้องตอนกลางคืน"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000038",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "ใช้เตียงเพื่อนอนเท่านั้น ลุกออกหากนอนไม่หลับเกิน 20 นาที",
+    "summary": "ฝึกให้สมองผูกเตียงกับความง่วงเท่านั้น ไม่ใช่ที่ทำงานหรือคิดฟุ้งซ่าน ถ้านอนพลิกตัวนานให้ลุกไปนั่งแสงสลัวแล้วค่อยกลับมานอนเมื่อง่วง",
+    "steps_markdown": "1. งดนำโน้ตบุ๊ก หนังสือสอบ หรืออาหารมากินบนเตียงในช่วงกลางวัน\n2. หากเข้านอนแล้วรู้ตัวว่ายังไม่หลับเกินราว 20 นาที (ไม่ต้องจ้องนาฬิกา) ให้ลุกจากเตียงช้าๆ\n3. ย้ายไปนั่งเก้าอี้มุมสลัว อ่านหนังสือกระดาษเบาๆ หรือฟังเสียงสงบเงียบโดยไม่จับมือถือ\n4. กลับขึ้นเตียงอีกครั้งเฉพาะเมื่อเริ่มรู้สึกหนังตาหนักหรือหาวง่วงจริงๆ",
+    "best_for": "คนที่นอนพลิกตัวไปมาบนเตียงนานๆ ทุกคืนจนเริ่มเครียดทุกครั้งที่เห็นเตียงนอน",
+    "limitations": "ต้องใช้ใจอดทนสูงในช่วงสัปดาห์แรกและอาจรู้สึกง่วงกลางวันชั่วคราว ผู้มีอาการนอนไม่หลับเรื้อรังควรพบแพทย์ด้านการนอน (เช่น CBT-I)",
+    "niche_tag_slugs": [
+      "solo-learner",
+      "beginner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 3.6,
+      "reviewCount": 11,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "solo-learner",
+          "reviewCount": 6,
+          "workedCount": 5,
+          "avgPracticality": 4.8,
+          "avgEase": 3.7
+        },
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 5,
+          "workedCount": 4,
+          "avgPracticality": 4.7,
+          "avgEase": 3.4
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Sleep Solution: Why Your Sleep Is Broken and How to Fix It",
+        "authors": "Winter, W. C.",
+        "publication_year": 2017,
+        "source_name": "Berkley",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายหลัก Stimulus Control เพื่อสร้างความเชื่อมโยงระหว่างเตียงกับการนอนหลับ"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000039",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "เปิดเสียงไวท์นอยส์หรือพิงก์นอยส์เบาๆ กลบเสียงรบกวนเป็นช่วง",
+    "summary": "ใช้เสียงพื้นหลังสม่ำเสมอระดับเบา เช่น เสียงพัดลมหรือพิงก์นอยส์ ช่วยลดการสะดุ้งตื่นจากเสียงรถ เสียงประตู หรือเพื่อนร่วมห้อง",
+    "steps_markdown": "1. เลือกแหล่งเสียงที่ไม่ติดโฆษณาคั่น เช่น พัดลมที่หันออกจากตัว หรือไฟล์เสียงไวท์/พิงก์นอยส์แบบออฟไลน์\n2. วางลำโพงหรือมือถือห่างจากเตียงพอสมควรและตั้งเสียงให้อยู่ระดับเบาเหมือนเสียงฝนปรอย\n3. ปรับระดับเสียงให้ไม่กลบเสียงนาฬิกาปลุกหรือสัญญาณเตือนภัยฉุกเฉินในบ้าน\n4. ปิดหน้าจอมือถือคว่ำลงเพื่อไม่ให้แสงมารบกวน",
+    "best_for": "คนอยู่หอพัก คอนโดติดถนน หรือคนที่สะดุ้งตื่นง่ายกับเสียงกระแทกเป็นพักๆ ตอนดึก",
+    "limitations": "ห้ามเปิดเสียงดังเกินไปหรือใส่หูฟังแนบแน่นนอนทั้งคืนเพราะอาจระคายเคืองและกระทบการได้ยินระยะยาว",
+    "niche_tag_slugs": [
+      "solo-learner",
+      "budget-friendly",
+      "beginner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4,
+      "avgEase": 4.2,
+      "reviewCount": 24,
+      "workedCount": 18,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 12,
+          "workedCount": 9,
+          "avgPracticality": 4.1,
+          "avgEase": 4.3
+        },
+        {
+          "nicheTagSlug": "solo-learner",
+          "reviewCount": 10,
+          "workedCount": 8,
+          "avgPracticality": 4,
+          "avgEase": 4.2
+        }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000040",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "ตั้งเวลาลดความสว่างหน้าจอและเปิดโหมดแสงอุ่นอัตโนมัติช่วงเย็น",
+    "summary": "ตั้งค่าระบบบนมือถือและคอมพิวเตอร์ให้ลดแสงจ้าและเปลี่ยนโทนจอให้อุ่นลงอัตโนมัติ ช่วยลดความแสบตาในคืนที่ยังต้องทำงานหน้าจอ",
+    "steps_markdown": "1. เปิดเมนู Night Shift, Night Light หรือโหมดสบายตาในมือถือและคอมพิวเตอร์ทุกเครื่องที่ใช้\n2. ตั้งเวลาเปิดอัตโนมัติตั้งแต่ 20:00 น. ไปจนถึงเช้าวันถัดไป\n3. ลดความสว่างจอลงด้วยมือให้ใกล้เคียงความสว่างรอบห้อง ไม่ปล่อยจอสว่างจ้าในห้องมืด\n4. ปิดฟีเจอร์เร่งความสดใสของวิดีโอหรือเกมก่อนนอน 1 ชั่วโมง",
+    "best_for": "นักเรียน นักศึกษา และคนทำงานออนไลน์ที่จำเป็นต้องเปิดคอมพิวเตอร์อ่านงานช่วงหัวค่ำ",
+    "limitations": "โหมดแสงอุ่นช่วยลดความจ้าได้บางส่วน แต่เนื้อหาที่น่าตื่นเต้นหรือเครียดยังคงทำให้สมองตื่นตัวจึงควรวางจอก่อนนอนอยู่ดี",
+    "niche_tag_slugs": [
+      "short-time",
+      "budget-friendly",
+      "beginner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 4.5,
+      "reviewCount": 29,
+      "workedCount": 22,
+      "expertAvgPracticality": 3.8,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 14,
+          "workedCount": 11,
+          "avgPracticality": 4,
+          "avgEase": 4.6
+        },
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 12,
+          "workedCount": 9,
+          "avgPracticality": 3.8,
+          "avgEase": 4.4
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "เปรียบเทียบการเปิดแค่โหมดแสงอุ่นกับการลดความสว่างจอควบคู่กัน",
+        "authors": "บันทึกประสบการณ์ผู้ใช้ TrickWise (ตัวอย่างเริ่มต้น)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "การลดความสว่างจอรวมและพักจากเนื้อหากระตุ้นให้ผลต่างชัดกว่าแค่ปรับสีจอเหลือง"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000041",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "ตั้งนาฬิกาปลุกเตือนเริ่มเตรียมตัวเข้านอนแทนเตือนตื่นอย่างเดียว",
+    "summary": "ตั้งปลุกเสียงนุ่มๆ ก่อนเวลานอนจริง 45 นาทีเป็นสัญญาณให้เซฟงาน ปิดจอ และอาบน้ำเตรียมพักผ่อนไม่ให้หลุดเวลา",
+    "steps_markdown": "1. กำหนดเวลาที่ต้องการหลับแล้วลบออกไป 45 นาที ตั้งเป็นปลุกเตรียมนอนด้วยเสียงที่อ่อนโยน\n2. เมื่อเสียงเตือนดังให้ปิดแท็บงานหรือหยุดดูคลิปทันทีที่จบประโยค ไม่เริ่มตอนใหม่\n3. เปลี่ยนชุด ล้างหน้า หรี่ไฟ และเข้าสู่ช่วงผ่อนคลายเงียบๆ 30 นาทีก่อนขึ้นเตียง\n4. ปรับเวลาปลุกให้เป็นไปได้จริงทีละ 15 นาทีหากปัจจุบันนอนดึกมาก",
+    "best_for": "คนที่ตั้งใจนอนก่อนเที่ยงคืนแต่เผลอทำงานหรือดูซีรีส์เพลินจนรู้ตัวอีกทีก็ตีหนึ่งแล้ว",
+    "limitations": "ต้องฝึกไม่กดปิดแจ้งเตือนเตรียมนอนทิ้งเหมือนกด snooze หากกดทิ้งซ้ำๆ ให้เปลี่ยนเสียงหรือให้คนในบ้านช่วยเตือน",
+    "niche_tag_slugs": [
+      "short-time",
+      "beginner",
+      "frequent-switch"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.6,
+      "reviewCount": 35,
+      "workedCount": 30,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 16,
+          "workedCount": 14,
+          "avgPracticality": 4.5,
+          "avgEase": 4.7
+        },
+        {
+          "nicheTagSlug": "frequent-switch",
+          "reviewCount": 11,
+          "workedCount": 9,
+          "avgPracticality": 4.3,
+          "avgEase": 4.5
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "สร้างตัวกระตุ้นชัดเจนเพื่อให้พฤติกรรมปิดวันเริ่มต้นได้ตรงเวลา"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000042",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "คลายกล้ามเนื้อคอและบ่าเบาๆ บนเตียง 4 นาทีก่อนปิดไฟ",
+    "summary": "ปล่อยความตึงที่สะสมจากการนั่งหน้าจอทั้งวันด้วยการยักไหล่แล้วปล่อยลงช้าๆ และการเอียงคอเบาๆ คู่ลมหายใจออก",
+    "steps_markdown": "1. นั่งสบายบนเตียงในแสงสลัว วางมือบนตักและหายใจเข้าออกปกติ 3 รอบ\n2. ยกบ่าขึ้นเข้าหาหูเบาๆ 3 วินาที แล้วปล่อยลงสุดพร้อมเป่าลมหายใจออกยาว ทำ 5 ครั้ง\n3. เอียงศีรษะไปทางขวาเบาๆ พอตึงสบาย ค้าง 15 วินาทีแล้วสลับซ้าย (ไม่ใช้มือดึงกด)\n4. นอนราบบนหมอนที่รองรับคอพอดี ปล่อยกรามและหน้าผากไม่ขมวดคิ้ว",
+    "best_for": "คนทำงานหรือนักศึกษาที่รู้สึกคอบ่าแข็งตึงจนนอนไม่สบายตัวในช่วง 10 นาทีแรก",
+    "limitations": "ห้ามหมุนคอกระชากหรือกดคอแรงเด็ดขาด หากมีอาการชา แขนอ่อนแรง ปวดร้าว หรือกระดูกคอเสื่อมควรหยุดและปรึกษาแพทย์",
+    "niche_tag_slugs": [
+      "short-time",
+      "beginner",
+      "hands-on"
+    ],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4,
+      "avgEase": 4.3,
+      "reviewCount": 19,
+      "workedCount": 15,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 10,
+          "workedCount": 8,
+          "avgPracticality": 4.1,
+          "avgEase": 4.4
+        },
+        {
+          "nicheTagSlug": "hands-on",
+          "reviewCount": 8,
+          "workedCount": 6,
+          "avgPracticality": 4,
+          "avgEase": 4.2
+        }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000043",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "จดบันทึกการนอน 7 วัน (Sleep Diary) เพื่อหาตัวการจริงที่ทำให้หลับยาก",
+    "summary": "จดข้อมูลพื้นฐานแค่ 4 บรรทัดทุกเช้าเป็นเวลา 1 สัปดาห์ ช่วยเห็นแพตเทิร์นคาเฟอีน เวลามื้อเย็น และความง่วงแทนการเดาเอาเอง",
+    "steps_markdown": "1. เตรียมกระดาษโน้ต 1 แผ่นไว้บนโต๊ะข้างเตียงพร้อมปากกา\n2. ตอนเช้าจดคร่าวๆ แค่เวลาเข้านอน เวลาตื่น คะแนนสดชื่น 1–5 และหมายเหตุ เช่น กาแฟบ่าย หรือมื้อดึก\n3. ไม่จำเป็นต้องจ้องนาฬิกาตอนดึกเพื่อหาเวลาหลับจริง ให้กะเวลาโดยประมาณพอ\n4. ครบ 7 วันย้อนดูว่าคืนที่หลับดีหรือแย่มีพฤติกรรมอะไรร่วมกัน แล้วปรับทีละอย่าง",
+    "best_for": "สายเขียน/สรุป ที่ลองเปลี่ยนหลายอย่างพร้อมกันแล้วไม่รู้ว่าข้อไหนได้ผลจริงกับตัวเอง",
+    "limitations": "หากการจดทำให้เครียดหรือหมกมุ่นเรื่องตัวเลขการนอนมากขึ้น ให้หยุดจดทันทีและปรึกษาแพทย์หากอาการหลับยากยืดเยื้อ",
+    "niche_tag_slugs": [
+      "writer-notes",
+      "solo-learner",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 3.2,
+      "reviewCount": 13,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "writer-notes",
+          "reviewCount": 7,
+          "workedCount": 5,
+          "avgPracticality": 4.3,
+          "avgEase": 3.4
+        },
+        {
+          "nicheTagSlug": "solo-learner",
+          "reviewCount": 6,
+          "workedCount": 4,
+          "avgPracticality": 4.2,
+          "avgEase": 3.1
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Sleep Solution: Why Your Sleep Is Broken and How to Fix It",
+        "authors": "Winter, W. C.",
+        "publication_year": 2017,
+        "source_name": "Berkley",
+        "url": null,
+        "doi": null,
+        "notes": "ระบุว่าบันทึกการนอนสั้นๆ มีประโยชน์มากในการประเมินพฤติกรรมจริงและใช้คุยกับแพทย์"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000044",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "คุมเวลาตื่นวันหยุดไม่ให้เลื่อนเกิน 60 นาที ลดอาการงัวเงียคืนวันอาทิตย์",
+    "summary": "ป้องกันอาการ Social Jetlag จากการตื่นสายจัดในเสาร์อาทิตย์ ทำให้คืนวันอาทิตย์ยังง่วงตามปกติและเช้าวันจันทร์ไม่ล้าหนัก",
+    "steps_markdown": "1. ตกลงเพดานเวลาตื่นวันหยุดให้ต่างจากวันทำงานไม่เกิน 60 นาที เช่น วันปกติตื่น 7:00 น. วันหยุดตื่นไม่เกิน 8:00 น.\n2. หากคืนวันศุกร์นอนดึกมากและยังเพลียอยู่ ให้เลือกงีบสั้น 15–20 นาทีช่วงบ่ายแทนการนอนตื่นเที่ยง\n3. เปิดโอกาสให้ตัวเองพักผ่อนช้าๆ ในช่วงเช้าวันหยุดหลังตื่น เช่น ดื่มน้ำสบายๆ ไม่รีบร้อน\n4. สังเกตความง่ายในการหลับคืนวันอาทิตย์หลังทำต่อเนื่อง 2 สัปดาห์",
+    "best_for": "คนทำงานหรือนักศึกษาที่ตื่นเช้าวันจันทร์แล้วรู้สึกเหมือนเดินทางข้ามโซนเวลาทุกสัปดาห์",
+    "limitations": "ทำได้ยากหากวันหยุดมีภารกิจดึกต่อเนื่องหรือทำงานเป็นกะ และไม่ควรบังคับตื่นน้อยจนอดนอนสะสมหนักหากร่างกายป่วย",
+    "niche_tag_slugs": [
+      "beginner",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 3.1,
+      "reviewCount": 22,
+      "workedCount": 14,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 11,
+          "workedCount": 7,
+          "avgPracticality": 4.2,
+          "avgEase": 3.2
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 9,
+          "workedCount": 6,
+          "avgPracticality": 4.1,
+          "avgEase": 3
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Why We Sleep: Unlocking the Power of Sleep and Dreams",
+        "authors": "Walker, M.",
+        "publication_year": 2017,
+        "source_name": "Scribner",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายผลกระทบของการนอนชดเชยตื่นสายจัดในวันหยุดต่อความสม่ำเสมอของนาฬิกาชีวภาพ"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000045",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "นับลมหายใจย้อนกลับ 100 ถึง 1 ดึงใจออกจากความคิดวน",
+    "summary": "ให้สมองโฟกัสงานง่ายๆ ที่ไม่กระตุ้นอารมณ์ด้วยการนับลมหายใจออกถอยหลัง ช่วยเบี่ยงความสนใจจากเรื่องเครียดก่อนหลับ",
+    "steps_markdown": "1. ปิดไฟนอนหงายสบาย ปล่อยลมหายใจตามจังหวะธรรมชาติไม่ต้องฝืนยาว\n2. ทุกครั้งที่หายใจออกให้นับถอยหลังในใจเริ่มจาก 100, 99, 98 ไปเรื่อยๆ\n3. หากเผลอคิดเรื่องอื่นจนหลุดลำดับ ให้กลับมาเริ่มนับใหม่จากเลขที่จำได้อย่างใจเย็นไม่หงุดหงิด\n4. ไม่ต้องตั้งเป้าให้นับถึง 1 เพียงปล่อยให้ใจค่อยๆ ง่วงซึมไปตามจังหวะ",
+    "best_for": "คนที่สมองชอบทบทวนบทสนทนาหรือคิดวางแผนซ้ำไปซ้ำมาเมื่อห้องเงียบสนิท",
+    "limitations": "บางคนอาจรู้สึกว่ายิ่งนับยิ่งเพ่งจนตื่นขึ้น หากลองแล้วไม่ผ่อนคลายให้สลับไปฟังเสียงสงบหรือลุกอ่านหนังสือเบาๆ แทน",
+    "niche_tag_slugs": [
+      "frequent-switch",
+      "solo-learner",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.8,
+      "avgEase": 4.2,
+      "reviewCount": 16,
+      "workedCount": 11,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "frequent-switch",
+          "reviewCount": 8,
+          "workedCount": 5,
+          "avgPracticality": 3.8,
+          "avgEase": 4.1
+        },
+        {
+          "nicheTagSlug": "solo-learner",
+          "reviewCount": 7,
+          "workedCount": 5,
+          "avgPracticality": 3.9,
+          "avgEase": 4.3
+        }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000046",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "ใช้ผ้าปิดตาหรือม่านทึบแสงกันแสงไฟถนนยามดึกและแสงเช้าเร็วเกินไป",
+    "summary": "ป้องกันแสงลอดจากหน้าต่างหรือแสงไฟทางเดินเข้าสู่เปลือกตา ช่วยคงความมืดต่อเนื่องโดยไม่ต้องรีโนเวตห้องใหม่ทั้งหมด",
+    "steps_markdown": "1. สังเกตช่องแสงที่ลอดเข้าห้องช่วงดึกและเช้ามืด เช่น ช่องม่าน ไฟริมถนน หรือหน้าต่างกระจกใส\n2. ถ้าติดม่านทึบแสงได้ให้เลือกขนาดกว้างกว่าขอบหน้าต่างเล็กน้อยเพื่อกันแสงลอดข้าง\n3. ในห้องเช่าหรือเวลาเดินทาง เลือกผ้าปิดตาเนื้อนุ่มที่ไม่รัดศีรษะและไม่กดทับเบ้าตา\n4. ซักผ้าปิดตาเป็นประจำสัปดาห์ละครั้งเพื่อสุขอนามัยผิวรอบดวงตา",
+    "best_for": "คนอยู่ห้องที่แสงไฟถนนส่องเข้าตลอดคืน หรือคนที่มักสะดุ้งตื่นตอนตีห้าเพราะแสงแยงตา",
+    "limitations": "ผ้าปิดตาบางแบบอาจร้อนหรือหลุดง่ายในคนนอนดิ้น ต้องระวังความสะอาดรอบดวงตาและไม่ควรรัดแน่นจนปวดศีรษะ",
+    "niche_tag_slugs": [
+      "visual-learner",
+      "budget-friendly",
+      "solo-learner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 3.8,
+      "reviewCount": 27,
+      "workedCount": 21,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "visual-learner",
+          "reviewCount": 12,
+          "workedCount": 10,
+          "avgPracticality": 4.5,
+          "avgEase": 4
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 11,
+          "workedCount": 8,
+          "avgPracticality": 4.2,
+          "avgEase": 3.8
+        }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000047",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "สลับเครื่องดื่มอุ่นช่วงค่ำเป็นชาสมุนไพรไม่มีคาเฟอีน",
+    "summary": "แทนการดื่มชานมหรือโกโก้ช่วงดึกด้วยเครื่องดื่มอุ่นปลอดคาเฟอีน ช่วยรักษาความรู้สึกสบายท้องโดยไม่กระตุ้นสมอง",
+    "steps_markdown": "1. อ่านฉลากข้างกล่องเพื่อเลือกชาหรือเครื่องดื่มสมุนไพรที่ระบุชัดว่าไม่มีคาเฟอีน เช่น คาโมมายล์ หรือน้ำขิงอ่อน\n2. ดื่มปริมาณพอเหมาะก่อนนอนราว 60–90 นาทีเพื่อไม่ให้ต้องลุกเข้าห้องน้ำกลางดึก\n3. หลีกเลี่ยงการใส่น้ำตาลหรือน้ำผึ้งปริมาณมากก่อนนอน\n4. ผูกเข้ากับช่วงอ่านหนังสือหรือปิดวันเพื่อให้รู้สึกผ่อนคลายตามกิจวัตร",
+    "best_for": "คนที่ติดความรู้สึกอยากจิบเครื่องดื่มอุ่นๆ ช่วงดึกแต่แพ้คาเฟอีนในชาปกติหรือช็อกโกแลต",
+    "limitations": "ผู้ที่แพ้พืชตระกูลเดซี หญิงตั้งครรภ์ หรือใช้ยาประจำตัวควรตรวจสอบความปลอดภัยของสมุนไพรกับแพทย์ และไม่คาดหวังฤทธิ์รักษาโรคนอนไม่หลับ",
+    "niche_tag_slugs": [
+      "beginner",
+      "short-time",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 4.2,
+      "reviewCount": 21,
+      "workedCount": 15,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 10,
+          "workedCount": 7,
+          "avgPracticality": 3.9,
+          "avgEase": 4.3
+        },
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 8,
+          "workedCount": 6,
+          "avgPracticality": 4,
+          "avgEase": 4.2
+        }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000048",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "สวมถุงเท้าผ้าโปร่งสบายในห้องแอร์ช่วยปลายเท้าอุ่นพร้อมหลับ",
+    "summary": "เมื่อเท้าเย็นจัดในห้องแอร์มักทำให้หลับช้าลง การสวมถุงเท้าหลวมระบายอากาศช่วยให้ร่างกายรู้สึกผ่อนคลายและปรับอุณหภูมิได้ดีขึ้น",
+    "steps_markdown": "1. เลือกถุงเท้าผ้าฝ้ายหรือผ้าใยธรรมชาติที่หลวมสบาย ไม่รัดข้อเท้าจนเป็นรอย\n2. สวมก่อนขึ้นเตียงประมาณ 15–20 นาทีเฉพาะในคืนที่เปิดแอร์เย็นหรืออากาศหนาว\n3. หากเริ่มรู้สึกร้อนหรืออึดอัดช่วงดึกให้ถอดออกได้ทันทีและวางปลายเท้าพ้นผ้าห่มเล็กน้อย\n4. เปลี่ยนคู่สะอาดทุกคืนเพื่อป้องกันความอับชื้น",
+    "best_for": "คนที่นอนห้องแอร์เย็นแล้วรู้สึกเท้าเย็นเฉียบจนนอนพลิกตัวนานกว่าจะเคลิ้มหลับ",
+    "limitations": "ไม่เหมาะกับผู้มีปัญหาการไหลเวียนเลือดส่วนปลาย แผลที่เท้า เบาหวาน หรือมีอาการชาเท้าซึ่งควรปรึกษาแพทย์ก่อนใช้ถุงเท้าเวลานอน",
+    "niche_tag_slugs": [
+      "budget-friendly",
+      "beginner",
+      "solo-learner"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.5,
+      "reviewCount": 7,
+      "workedCount": 6,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 4,
+          "workedCount": 4,
+          "avgPracticality": 4.7,
+          "avgEase": 4.7
+        },
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 4,
+          "workedCount": 3,
+          "avgPracticality": 4.5,
+          "avgEase": 4.4
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "ข้อสังเกตการใช้ถุงเท้าหลวมระบายอากาศในห้องแอร์เพื่อลดอาการเท้าเย็นก่อนนอน",
+        "authors": "บันทึกประสบการณ์ผู้ใช้ TrickWise (ตัวอย่างเริ่มต้น)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "ควรเลือกผ้าฝ้ายหลวมที่ไม่รัดข้อเท้าและหลีกเลี่ยงในคืนที่อากาศร้อนอบอ้าว"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000049",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "อ่านหนังสือกระดาษเนื้อหาเบาๆ 15 นาทีก่อนนอนแทนการไถฟีด",
+    "summary": "วางหน้าจอลงแล้วเปลี่ยนมาอ่านหนังสือเล่มเนื้อหาช้าๆ สบายใจ ช่วยผ่อนจังหวะสมองโดยไม่มีอัลกอริทึมดึงให้ไถต่อไม่รู้จบ",
+    "steps_markdown": "1. เลือกหนังสือกระดาษที่อ่านสบาย เช่น นิยายเบาๆ บทความท่องเที่ยว หรือความเรียง (เลี่ยงหนังสือสอบหรือข่าวเครียด)\n2. เปิดโคมไฟแสงอุ่นพออ่านสบายไม่เพ่งสายตา นั่งอ่านข้างเตียงหรือพิงหมอนสบายๆ\n3. ตั้งใจอ่านแค่ 10–15 นาทีหรือจนเริ่มหาวแล้วคั่นหน้าปิดไฟทันที\n4. วางหนังสือค้างไว้ตรงโต๊ะข้างเตียงเพื่อให้หยิบง่ายกว่ามือถือในคืนถัดไป",
+    "best_for": "คนที่ติดนิสัยต้องมีอะไรทำระหว่างรอเคลิ้มหลับ แต่อยากลดเวลาหน้าจอก่อนปิดไฟ",
+    "limitations": "หลีกเลี่ยงหนังสือแนวลุ้นระทึกหรือสารคดีงานที่ชวนอ่านโต้รุ่ง และควรใช้แสงไฟพอเหมาะไม่ให้ล้าตา",
+    "niche_tag_slugs": [
+      "solo-learner",
+      "budget-friendly",
+      "short-time"
+    ],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 3.7,
+      "reviewCount": 31,
+      "workedCount": 24,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "solo-learner",
+          "reviewCount": 14,
+          "workedCount": 11,
+          "avgPracticality": 4.4,
+          "avgEase": 3.9
+        },
+        {
+          "nicheTagSlug": "budget-friendly",
+          "reviewCount": 12,
+          "workedCount": 9,
+          "avgPracticality": 4.2,
+          "avgEase": 3.7
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Rest: Why You Get More Done When You Work Less",
+        "authors": "Pang, A. S.-K.",
+        "publication_year": 2016,
+        "source_name": "Basic Books",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการสร้างกิจกรรมผ่อนคลายที่แยกจากงานและหน้าจอก่อนจบวัน"
+      }
+    ]
+  },
+  {
+    "id": "04000000-0000-4000-8000-000000000050",
+    "category_slug": "health-fitness",
+    "topic_slug": "sleep-habits",
+    "title": "วางแก้วน้ำเปล่าข้างเตียงดื่มหลังตื่นแทนการคว้ามือถือเป็นสิ่งแรก",
+    "summary": "ปิดวงจรการนอนด้วยกิจวัตรเช้าที่นุ่มนวล ดื่มน้ำเปล่า 1 แก้วทันทีที่ลุกนั่งเพื่อปลุกร่างกายอย่างสบายก่อนเปิดแจ้งเตือน",
+    "steps_markdown": "1. ก่อนเข้านอนเทน้ำสะอาดใส่แก้วมีฝาปิดหรือขวดน้ำวางไว้ข้างเตียง\n2. เมื่อตื่นขึ้นให้นั่งพักตรงขอบเตียงสักครู่แล้วค่อยๆ ดื่มน้ำเปล่าพอประมาณ\n3. ให้เวลาตัวเอง 5–10 นาทีแรกยืดตัวและเปิดม่านก่อนหยิบมือถือมาอ่านข่าวหรืองาน\n4. เก็บแก้วไปล้างตอนเดินเข้าครัวเพื่อเตรียมสำหรับคืนต่อไป",
+    "best_for": "คนที่ตื่นมาแล้วรู้สึกคอแห้ง มึนหัว และชอบไถแชตทั้งที่ยังไม่ลุกออกจากผ้าห่ม",
+    "limitations": "ผู้มีข้อจำกัดปริมาณน้ำจากโรคไตหรือโรคหัวใจควรดื่มตามคำแนะนำแพทย์ และควรใช้ภาชนะปิดฝาป้องกันฝุ่นหรือหกเลอะปลั๊กไฟ",
+    "niche_tag_slugs": [
+      "beginner",
+      "short-time",
+      "budget-friendly"
+    ],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.5,
+      "avgEase": 4.8,
+      "reviewCount": 18,
+      "workedCount": 13,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        {
+          "nicheTagSlug": "beginner",
+          "reviewCount": 9,
+          "workedCount": 7,
+          "avgPracticality": 3.6,
+          "avgEase": 4.9
+        },
+        {
+          "nicheTagSlug": "short-time",
+          "reviewCount": 7,
+          "workedCount": 5,
+          "avgPracticality": 3.5,
+          "avgEase": 4.7
+        }
+      ]
+    },
+    "references": []
+  }
+]

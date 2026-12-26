@@ -1,0 +1,1788 @@
+[
+  {
+    "id": "03000000-0000-4000-8000-000000000001",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "Flowtime Technique หยุดพักเมื่อสมาธิหมดแทนตั้งนาฬิกาตัดบท",
+    "summary": "ทำงานตามจังหวะสมาธิธรรมชาติแล้วจดเวลาเริ่ม-หยุดจริง พร้อมพักตามสัดส่วนเวลาที่ทำได้ เหมาะกับคนที่ถูกเสียงปลุก 25 นาทีขัดจังหวะบ่อย",
+    "steps_markdown": "1. เลือกงานเดียวที่ชัดเจนแล้วเปิดตารางสั้นๆ จดเวลาเริ่มต้นจริงแทนการตั้งเวลานับถอยหลัง\n2. ทำงานต่อเนื่องไปจนกว่าจะเริ่มล้า ติดขัด หรือเผลอวอกแวกเกินหนึ่งครั้ง\n3. จดเวลาสิ้นสุด คำนวณนาทีที่โฟกัสได้ แล้วให้เวลาพักตามช่วง เช่น ทำไม่เกิน 25 นาทีพัก 5 นาที ทำ 26-50 นาทีพัก 8 นาที เกิน 50 นาทีพัก 10-15 นาที\n4. หลังครบ 3-4 รอบ ดูค่าเฉลี่ยช่วงเวลาที่ตัวเองโฟกัสได้เสถียรที่สุดเพื่อใช้วางแผนวันถัดไป",
+    "best_for": "งานสร้างสรรค์ เขียนโค้ด หรือเขียนรายงานที่ต้องใช้เวลาเข้าสมาธิลึกและไม่อยากถูกเสียงเตือนตัดตอน",
+    "limitations": "ต้องซื่อสัตย์กับตัวเองเมื่อสมาธิหลุด หากฝืนทำยาวเกินไปจะเหนื่อยสะสมเร็วกว่าการทำงานเป็นรอบสั้น",
+    "niche_tag_slugs": ["solo-learner", "hands-on", "frequent-switch"],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.2,
+      "reviewCount": 42,
+      "workedCount": 37,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 24, "workedCount": 22, "avgPracticality": 4.6, "avgEase": 4.3 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.4, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "บันทึกการปรับจังหวะโฟกัสตามพลังงานธรรมชาติสำหรับงานพัฒนาซอฟต์แวร์",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "บันทึกการทดลองใช้งาน",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยลดความหงุดหงิดเมื่อเสียงนาฬิกาดังระหว่างกำลังแก้ปัญหาซับซ้อน"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000002",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "จังหวะทำงาน 52/17 พักเต็มที่เพื่อรักษาระดับโฟกัสทั้งวัน",
+    "summary": "จัดรอบทำงานเข้มข้น 52 นาทีแล้วลุกออกจากหน้าจอพักจริง 17 นาที ช่วยให้พลังงานช่วงบ่ายไม่ตกลงเร็วเหมือนนั่งยาวติดกันหลายชั่วโมง",
+    "steps_markdown": "1. แบ่งช่วงงานเช้าและบ่ายเป็นบล็อกละประมาณ 70 นาที (ทำงาน 52 นาที พัก 17 นาที)\n2. ก่อนเริ่มบล็อก เลือกผลลัพธ์หลักเพียงข้อเดียวที่ต้องคืบหน้าให้เห็นชัดใน 52 นาทีนี้\n3. เมื่อครบ 52 นาที บันทึกจุดค้างไว้หนึ่งบรรทัดแล้วลุกจากเก้าอี้จริง ดื่มน้ำ เดิน หรือมองไกล\n4. หลีกเลี่ยงการไถโซเชียลหรือเช็กแชตงานช่วงพัก เพราะจะทำให้สมองไม่ได้ฟื้นตัวเต็มที่",
+    "best_for": "พนักงานออฟฟิศหรือสายทำงานเดี่ยวที่ตารางประชุมไม่ถี่มากและต้องการยืนระยะสมาธิได้ทั้งวัน",
+    "limitations": "ปรับใช้ยากในวันที่ประชุมต่อเนื่องทุกชั่วโมง และบางคนรู้สึกว่าพัก 17 นาทียาวเกินไปสำหรับงานย่อย",
+    "niche_tag_slugs": ["solo-learner", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.0,
+      "reviewCount": 48,
+      "workedCount": 40,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 26, "workedCount": 22, "avgPracticality": 4.4, "avgEase": 4.1 },
+        { "nicheTagSlug": "beginner", "reviewCount": 16, "workedCount": 13, "avgPracticality": 4.2, "avgEase": 3.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Deep Work: Rules for Focused Success in a Distracted World",
+        "authors": "Cal Newport",
+        "publication_year": 2016,
+        "source_name": "Grand Central Publishing",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายหลักการจัดรอบทำงานเชิงลึกสลับช่วงพักเพื่อให้สมองฟื้นฟูและลดความล้า"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000003",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "Monotasking Tab Zero ปิดแท็บให้เหลือหน้าเดียวก่อนลงมือทำ",
+    "summary": "ลดแรงดึงดูดสายตาและภาระสมองด้วยการปิดหรือเก็บแท็บเบราว์เซอร์ที่ยังไม่ใช้ให้เหลือเฉพาะหน้าที่ต้องทำในรอบนั้นเพียงหน้าต่างเดียว",
+    "steps_markdown": "1. ก่อนเริ่มงานหลัก กดบุ๊กมาร์กแท็บทั้งหมดเข้าโฟลเดอร์ชั่วคราวชื่อ To-Read แล้วกดปิดให้หมด\n2. เปิดกลับมาเฉพาะเว็บหรือเอกสารที่ใช้สำหรับงานตรงหน้า 1-2 แท็บเท่านั้น\n3. ปิดแถบบุ๊กมาร์กและขยายหน้าต่างให้เต็มจอเพื่อซ่อนตัวเลขแจ้งเตือนที่มุมหน้าต่าง\n4. หากนึกขึ้นได้ว่าต้องเปิดเว็บอื่น ให้จดไว้ข้างตัวแทนการเปิดแท็บใหม่ทันที",
+    "best_for": "คนที่ชอบเปิดเบราว์เซอร์ค้างไว้ 20-50 แท็บและมักเผลอกดสลับไปดูเรื่องอื่นทุกไม่กี่นาที",
+    "limitations": "งานวิจัยเปรียบเทียบข้อมูลหรือทดสอบระบบหลายหน้าต่างอาจต้องอนุญาตให้เปิดเฉพาะกลุ่มแท็บที่จำเป็นต่อกัน",
+    "niche_tag_slugs": ["beginner", "frequent-switch", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.6,
+      "reviewCount": 36,
+      "workedCount": 32,
+      "expertAvgPracticality": 4.2,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 20, "workedCount": 18, "avgPracticality": 4.5, "avgEase": 4.6 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 12, "workedCount": 11, "avgPracticality": 4.4, "avgEase": 4.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Organized Mind",
+        "authors": "Daniel J. Levitin",
+        "publication_year": 2014,
+        "source_name": "Dutton",
+        "url": null,
+        "doi": null,
+        "notes": "กล่าวถึงต้นทุนทางปัญญาจากการสลับความสนใจและสิ่งเร้าดิจิทัลหลายหน้าต่างพร้อมกัน"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000004",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "เปิดหน้าจอขาวดำ (Grayscale Mode) ลดความเย้ายวนของแอปและโซเชียล",
+    "summary": "ตั้งคีย์ลัดสลับหน้าจอมือถือและคอมพิวเตอร์เป็นสีขาวดำช่วงเวลาทำงาน ช่วยลดแรงกระตุ้นให้หยิบมาดูฟีดหรือกดไอคอนแจ้งเตือนสีแดง",
+    "steps_markdown": "1. เปิดโหมด Color Filters บน Windows หรือ Accessibility ในมือถือแล้วเลือก Grayscale\n2. ตั้งปุ่มลัดเปิด-ปิดเร็ว (เช่น กด Ctrl+Win+C บน Windows หรือคลิกปุ่มข้างเครื่องมือถือ 3 ครั้ง)\n3. กำหนดเปิดขาวดำอัตโนมัติในช่วงเวลาทำงานหรือก่อนเข้านอน 1 ชั่วโมง\n4. สลับกลับมาเป็นจอสีเฉพาะตอนตรวจงานออกแบบ ตัดต่อรูป หรือดูกราฟที่ต้องแยกสี",
+    "best_for": "คนที่เผลอหยิบมือถือเช็กฟีดอัตโนมัติและอยากลดเวลาหน้าจอโดยไม่ต้องลบแอปทิ้ง",
+    "limitations": "ไม่เหมาะกับงานกราฟิก ตรวจงานสี UI หรืออ่านแผนภูมิหลายสีที่ไม่มีป้ายข้อความกำกับ",
+    "niche_tag_slugs": ["frequent-switch", "budget-friendly", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.5,
+      "reviewCount": 11,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 7, "workedCount": 7, "avgPracticality": 4.7, "avgEase": 4.6 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Digital Minimalism",
+        "authors": "Cal Newport",
+        "publication_year": 2019,
+        "source_name": "Portfolio",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายการลดตัวกระตุ้นเชิงออกแบบในแอปพลิเคชันเพื่อให้ใช้เทคโนโลยีอย่างตั้งใจมากขึ้น"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000005",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "ตั้งตัวบล็อกเว็บช่วงโฟกัสบน Windows และเบราว์เซอร์แบบอัตโนมัติ",
+    "summary": "สร้างกำแพงเล็กๆ ด้วยส่วนขยายหรือแอปบล็อกเว็บไซต์ตามตารางเวลา เพื่อตัดนิสัยพิมพ์ URL เว็บบันเทิงเข้าเองโดยไม่รู้ตัว",
+    "steps_markdown": "1. จดรายชื่อ 5 เว็บไซต์หรือแพลตฟอร์มที่ตัวเองเผลอกดเข้าบ่อยที่สุดในช่วงทำงาน\n2. ตั้งกฎบล็อกเฉพาะช่วงเวลาหลัก เช่น 09:00-11:30 น. และ 13:30-15:30 น. บนส่วนขยายเบราว์เซอร์\n3. เปิดโหมดข้อความเตือนสั้นๆ แทนการเด้งหน้าเปล่า เพื่อให้ตระหนักก่อนกดปิดกฎ\n4. ทบทวนรายการทุกสัปดาห์และอนุญาตให้เปิดได้ตามปกติในเวลาพักเที่ยงหรือหลังเลิกงาน",
+    "best_for": "คนที่อาศัยแค่แรงใจไม่พอเวลาทำงานคนเดียวและมักเปิดเว็บข่าวหรือวิดีโอตามความเคยชิน",
+    "limitations": "หากจำเป็นต้องใช้แพลตฟอร์มนั้นทำงานด้วย เช่น โซเชียลสำหรับฝ่ายการตลาด ควรแยกบัญชีหรือบล็อกเฉพาะหน้าฟีดแทนทั้งโดเมน",
+    "niche_tag_slugs": ["solo-learner", "frequent-switch", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.1,
+      "reviewCount": 53,
+      "workedCount": 46,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 25, "workedCount": 22, "avgPracticality": 4.5, "avgEase": 4.2 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 18, "workedCount": 16, "avgPracticality": 4.5, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Indistractable: How to Control Your Attention and Choose Your Life",
+        "authors": "Nir Eyal",
+        "publication_year": 2019,
+        "source_name": "BenBella Books",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นแนวคิดการสร้างข้อตกลงล่วงหน้าและเพิ่มแรงเสียดทานกับสิ่งรบกวนแทนพึ่งแรงใจอย่างเดียว"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000006",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "Shutdown Ritual 10 นาทีปิดวันทำงานเพื่อตัดวงจรคิดเรื่องงานตอนค่ำ",
+    "summary": "จัดลำดับตรวจงานค้างสั้นๆ ก่อนปิดคอมพิวเตอร์แล้วพูดหรือจดคำสั่งปิดวัน ช่วยให้สมองยอมพักผ่อนและเริ่มเช้าวันถัดไปได้ทันที",
+    "steps_markdown": "1. ตั้งนาฬิกาเตือนก่อนเวลาเลิกงาน 10 นาที แล้วหยุดเปิดงานชิ้นใหม่ทันที\n2. เช็กอีเมลและแชตครั้งสุดท้ายเพื่อดูว่ามีเรื่องด่วนที่ต้องแจ้งกลับก่อนพรุ่งนี้หรือไม่\n3. เขียนงานสำคัญ 3 ข้อของพรุ่งนี้พร้อมจุดเริ่มต้นก้าวแรกสุดลงกระดาษหรือปฏิทิน\n4. ปิดโปรแกรมทำงานทั้งหมดแล้วเก็บโต๊ะให้เรียบร้อยเพื่อส่งสัญญาณว่าหมดเวลางานแล้ว",
+    "best_for": "คนทำงานที่บ้าน (WFH) หรือเจ้าของงานที่สมองยังวนคิดเรื่องงานค้างหลังเลิกงานและหลับยาก",
+    "limitations": "ในวันที่เกิดเหตุฉุกเฉินช่วงเย็นอาจทำได้แค่เวอร์ชันย่อ 2 นาทีคือจดงานค้างก่อนปิดเครื่อง",
+    "niche_tag_slugs": ["short-time", "beginner", "solo-learner"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.3,
+      "reviewCount": 44,
+      "workedCount": 39,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 21, "workedCount": 19, "avgPracticality": 4.6, "avgEase": 4.4 },
+        { "nicheTagSlug": "beginner", "reviewCount": 15, "workedCount": 13, "avgPracticality": 4.5, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Deep Work: Rules for Focused Success in a Distracted World",
+        "authors": "Cal Newport",
+        "publication_year": 2016,
+        "source_name": "Grand Central Publishing",
+        "url": null,
+        "doi": null,
+        "notes": "แนะนำพิธีปิดวันทำงานอย่างชัดเจนเพื่อลดอาการค้างคาในใจและฟื้นฟูสมาธิสำหรับวันถัดไป"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000007",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "ใช้ Brown Noise กลบเสียงพูดคุยรอบตัวในออฟฟิศหรือคาเฟ่",
+    "summary": "เสียงคลื่นความถี่ต่ำนุ่มๆ อย่าง Brown Noise ช่วยกลบจังหวะเสียงคนคุยหรือเสียงคีย์บอร์ดได้เนียนกว่าความเงียบหรือเพลงมีเนื้อร้อง",
+    "steps_markdown": "1. สวมหูฟังแล้วเปิดแทร็ก Brown Noise หรือเสียงฝนตกสม่ำเสมอแบบไม่มีทำนองเปลี่ยนแปลงกระชาก\n2. ปรับระดับเสียงให้พอดีแค่กลบเสียงสนทนาไกลๆ ได้โดยไม่ดังจนล้าหู\n3. ใช้คู่กับช่วงโฟกัสหลัก 45-60 นาที แล้วถอดหูฟังพักระหว่างเบรก\n4. หลีกเลี่ยงการใช้เพลงที่มีเนื้อร้องภาษาที่เข้าใจได้ระหว่างเขียนหรืออ่านเอกสารยากๆ",
+    "best_for": "คนที่ทำงานในพื้นที่เปิด คาเฟ่ หรือบ้านที่มีเสียงพูดคุยรบกวนสมาธิเป็นระยะ",
+    "limitations": "ไม่ควรเปิดเสียงดังเกินไปนานติดต่อกันและอาจพลาดเสียงเรียกจากเพื่อนร่วมงานในสถานการณ์เร่งด่วน",
+    "niche_tag_slugs": ["frequent-switch", "budget-friendly", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.7,
+      "reviewCount": 12,
+      "workedCount": 11,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.6, "avgEase": 4.8 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.5, "avgEase": 4.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การเปรียบเทียบเสียงกลบรบกวนระหว่างความเงียบ เพลงบรรเลง และ Brown Noise ในออฟฟิศเปิด",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "บันทึกการทดลองใช้งาน",
+        "url": null,
+        "doi": null,
+        "notes": "เหมาะกับงานอ่านเอกสารยาวและการเขียนโค้ดโดยไม่ดึงความสนใจไปที่เนื้อเพลง"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000008",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "รีเซ็ตโต๊ะทำงาน 2 นาทีก่อนเริ่มช่วง Deep Work",
+    "summary": "เคลียร์เฉพาะของที่ไม่ได้ใช้กับงานรอบนี้ลงกล่องด้านข้าง เหลือเพียงเครื่องมือที่จำเป็นและน้ำดื่มเพื่อลดสิ่งเร้าทางสายตา",
+    "steps_markdown": "1. เก็บเอกสารเก่า แก้วเปล่า และอุปกรณ์ไม่เกี่ยวข้องออกจากแนวสายตาด้านหน้าจอ\n2. วางไว้เฉพาะสมุดจดโน้ต ปากกา และน้ำดื่มหนึ่งแก้วก่อนเริ่มทำงาน\n3. ปรับแสงและองศาหน้าจอให้สบายตาในจังหวะเดียวกัน\n4. เริ่มลงมือทำงานทันทีที่โต๊ะโล่งเพื่อไม่ให้กลายเป็นการจัดห้องยาวแทนทำงาน",
+    "best_for": "สายภาพหรือคนที่รู้สึกอึดอัดและเริ่มงานไม่ลงเวลาเห็นของกองเต็มโต๊ะ",
+    "limitations": "ต้องตั้งเวลาไม่เกิน 2 นาที เพราะหลายคนเผลอใช้การจัดโต๊ะเป็นข้ออ้างผัดวันประกันพรุ่ง",
+    "niche_tag_slugs": ["visual-learner", "short-time", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 4.5,
+      "reviewCount": 26,
+      "workedCount": 21,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.1, "avgEase": 4.6 },
+        { "nicheTagSlug": "short-time", "reviewCount": 9, "workedCount": 7, "avgPracticality": 3.8, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "James Clear",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "หลักการออกแบบสภาพแวดล้อมให้สัญญาณเริ่มต้นทำงานชัดเจนและลดแรงเสียดทาน"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000009",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "เช็กแชตงานแบบ Batch วันละ 3 รอบแทนการเปิดค้างไว้ทั้งวัน",
+    "summary": "กำหนดช่วงเวลาตอบแชตและอีเมลเป็นรอบชัดเจน เช่น สาย เที่ยง เย็น แล้วปิดหน้าต่างแชตนอกรอบเพื่อลดการถูกหั่นเวลาเป็นชิ้นเล็ก",
+    "steps_markdown": "1. ตกลงเวลาตอบข้อความปกติในทีมเป็น 3 ช่วง เช่น 10:30 น. 13:30 น. และ 16:30 น.\n2. แจ้งช่องทางสำรองสำหรับเรื่องคอขาดบาดตายเท่านั้น เช่น โทรศัพท์หรือการแท็กเฉพาะกรณี\n3. ในแต่ละรอบ ตอบข้อความที่จบได้ไวทันทีและย้ายงานยาวลงรายการที่ต้องทำ\n4. ปิดหน้าต่างแชตออกจากหน้าจอหลักหลังจบรอบแล้วกลับเข้าสู่งานที่ใช้สมาธิสูง",
+    "best_for": "ทีมงานที่ใช้ Slack/LINE/Teams และรู้สึกว่าทั้งวันหมดไปกับการตอบข้อความแต่ไม่มีงานหลักเสร็จ",
+    "limitations": "ไม่เหมาะกับสายซัพพอร์ตลูกค้าแบบเรียลไทม์หรือบทบาทที่ต้องแก้ระบบล่มทันทีตลอดเวลา",
+    "niche_tag_slugs": ["group-work", "frequent-switch"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 3.8,
+      "reviewCount": 39,
+      "workedCount": 32,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 22, "workedCount": 18, "avgPracticality": 4.5, "avgEase": 3.7 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 15, "workedCount": 13, "avgPracticality": 4.6, "avgEase": 3.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "A World Without Email: Reimagining Work in an Age of Communication Overload",
+        "authors": "Cal Newport",
+        "publication_year": 2021,
+        "source_name": "Portfolio",
+        "url": null,
+        "doi": null,
+        "notes": "วิเคราะห์ความเสียหายของการทำงานแบบสลับเช็กกล่องข้อความตลอดเวลาและแนวทางลดจังหวะโต้ตอบ"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000010",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "ตั้งสถานะ DND พร้อมเวลาตอบกลับชัดเจนให้ทีมรู้จังหวะสื่อสาร",
+    "summary": "แทนที่จะเงียบหายเฉยๆ ให้ขึ้นสถานะกำลังโฟกัสพร้อมระบุเวลาที่จะกลับมาตอบ ช่วยลดความกังวลของคนทักและกันการทักซ้ำ",
+    "steps_markdown": "1. เปิดโหมด Do Not Disturb ในแอปแชตทีมพร้อมใส่ข้อความสั้นๆ เช่น กำลังโฟกัส ตอบกลับหลัง 11:30 น.\n2. ผูกสถานะเข้ากับปฏิทินทำงานเพื่อให้เปลี่ยนอัตโนมัติตามบล็อกเวลา\n3. กำหนดกติกาในทีมว่าห้ามทักทวงคำตอบซ้ำระหว่างที่เพื่อนยังอยู่ในช่วง DND ที่แจ้งไว้\n4. ปิดสถานะและเคลียร์ข้อความค้างตรงเวลาที่สัญญาไว้เสมอเพื่อสร้างความน่าเชื่อถือ",
+    "best_for": "ทีมไฮบริดหรือทีมทำงานออนไลน์ที่ต้องการความเกรงใจน้อยลงแต่ยังรักษาความไว้วางใจกัน",
+    "limitations": "ต้องอาศัยการตกลงร่วมกันระดับทีม หากมีคนเดียวใช้แต่วัฒนธรรมองค์กรคาดหวังตอบทันทีจะเกิดแรงต้าน",
+    "niche_tag_slugs": ["group-work", "short-time", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.1,
+      "reviewCount": 24,
+      "workedCount": 19,
+      "expertAvgPracticality": 4.0,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 18, "workedCount": 15, "avgPracticality": 4.3, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "ข้อตกลงการสื่อสารแบบอะซิงโครนัสภายในทีมพัฒนาและออกแบบ",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "การบอกเวลาตอบกลับช่วยลดข้อความทักตามและทำให้โฟกัสได้สบายใจขึ้น"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000011",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "โหมดหน้าจอเดียวชั่วคราว (Single-Monitor Focus) ลดแรงดึงดูดทางสายตา",
+    "summary": "ปิดจอที่สองหรือพับโน้ตบุ๊กชั่วคราวระหว่างทำงานที่ต้องคิดลึก เพื่อไม่ให้หางตาคอยเหลือบมองแชต อีเมล หรือคลิปที่เปิดค้างไว้",
+    "steps_markdown": "1. ก่อนเข้าช่วงทำงานสำคัญ กด Win+P เลือก PC screen only หรือปิดสวิตช์จอเสริมลงชั่วคราว\n2. ขยายโปรแกรมงานหลักให้เต็มหน้าจอเดียวที่อยู่ตรงกลางระดับสายตา\n3. ปิดเสียงการแจ้งเตือนป๊อปอัปเพื่อไม่ให้เกิดความต้องการกดเปิดจอที่สองกลับมา\n4. เปิดกลับมาใช้งานสองจอเฉพาะงานเปรียบเทียบเอกสาร ตรวจโค้ดคู่เอกสาร หรือประชุมแชร์จอ",
+    "best_for": "คนใช้สองจอหรือจออัลตราไวด์ที่รู้สึกว่าพื้นที่กว้างกลับทำให้เผลอเปิดแอปขวางสมาธิมากขึ้น",
+    "limitations": "ไม่เหมาะกับงานที่ต้องลากวางหรือเทียบตารางข้อมูลสองชุดพร้อมกันตลอดเวลา",
+    "niche_tag_slugs": ["visual-learner", "solo-learner", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.4,
+      "reviewCount": 9,
+      "workedCount": 8,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 1,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 4.5 },
+        { "nicheTagSlug": "visual-learner", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.6, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "ผลการทดลองลดสิ่งเร้าสายตาบนโต๊ะทำงานแบบสองจอในงานเขียนเอกสารเชิงวิเคราะห์",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "บันทึกการทดลองใช้งาน",
+        "url": null,
+        "doi": null,
+        "notes": "เหมาะมากช่วงเขียนร่างแรกหรืออ่านบทความยาวที่ไม่ต้องสลับอ้างอิงหลายหน้าต่าง"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000012",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "สลับยืนทำงานเป็นช่วงตามประเภทงานเพื่อปลุกความตื่นตัวช่วงบ่าย",
+    "summary": "ผูกการปรับโต๊ะยืนเข้ากับงานเบา เช่น ตอบอีเมล หรือประชุมสั้นๆ 20-30 นาที เพื่อช่วยแก้อาการง่วงและลดการนั่งติดเก้าอี้ทั้งวัน",
+    "steps_markdown": "1. เลือกงานที่ไม่ต้องใช้สมาธิลึกสุด เช่น เช็กกล่องข้อความ ประชุมยืนยันสถานะ หรือคัดกรองรายการงาน\n2. ปรับโต๊ะหรือวางแท่นโน้ตบุ๊กให้อยู่ระดับศอกสบายๆ พร้อมรองเท้าหรือแผ่นรองยืนที่นุ่มพอ\n3. ยืนครั้งละ 15-30 นาทีแล้วสลับกลับมานั่ง อย่าฝืนยืนต่อเนื่องหลายชั่วโมงในวันแรก\n4. ปรับระดับสายตาหน้าจอให้อยู่แนวตรงเพื่อไม่ให้ต้องก้มคอ",
+    "best_for": "คนที่ง่วงหลังมื้อกลางวันหรืออยากขยับร่างกายเพิ่มโดยไม่ต้องออกจากโต๊ะทำงาน",
+    "limitations": "ต้องมีโต๊ะปรับระดับหรือแท่นเสริม และหลายคนพบว่างานคิดลึกหรือพิมพ์ยาวทำได้คล่องน้อยกว่าตอนนั่ง",
+    "niche_tag_slugs": ["hands-on", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.2,
+      "avgEase": 2.7,
+      "reviewCount": 19,
+      "workedCount": 10,
+      "expertAvgPracticality": 3.4,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 11, "workedCount": 6, "avgPracticality": 3.3, "avgEase": 2.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "ข้อสังเกตจากการสลับท่านั่งและยืนตามระดับพลังงานในกะทำงานกลางวัน",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "ควรยืนช่วงสั้นๆ ร่วมกับการเดินพักเพื่อไม่ให้เมื่อยหลังส่วนล่างหรือฝ่าเท้า"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000013",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "Notification Triage คัดเหลือเฉพาะการแจ้งเตือนที่กระทบงานด่วนจริง",
+    "summary": "ปิดเสียงและป๊อปอัปจากแอปทั้งหมดก่อนแล้วค่อยเปิดคืนเฉพาะบุคคลหรือเหตุการณ์ที่จำเป็นจริงๆ ภายใน 15 นาที",
+    "steps_markdown": "1. เปิดหน้าตั้งค่า Notification ในมือถือและคอมพิวเตอร์ แล้วปิดแจ้งเตือนแอปช้อปปิ้ง ข่าว และโซเชียลทั้งหมด\n2. สำหรับแอปแชตงาน ปิดการแจ้งเตือนกลุ่มที่ไม่ใช่ทีมหลักและเปิดเฉพาะ Direct Message หรือการเมนชันชื่อ\n3. ปิด Badge ตัวเลขสีแดงบนหน้าโฮมของแอปที่ชอบดึงให้กดเข้าไปเช็กโดยไม่จำเป็น\n4. ทดสอบใช้หนึ่งสัปดาห์แล้วค่อยเปิดคืนเฉพาะรายการที่คุณพลาดไปแล้วเสียหายจริง",
+    "best_for": "ทุกคนที่มีเสียงเตือนดังเกินวันละ 20 ครั้งและรู้สึกสมาธิแตกเป็นเสี่ยงโดยไม่รู้ว่ามาจากแอปไหน",
+    "limitations": "ต้องใช้เวลาทบทวน 10-15 นาทีครั้งแรกรวมทั้งอาจต้องเช็กกล่องข้อความเองเป็นรอบเพื่อไม่ให้ตกข่าวกลุ่มรอง",
+    "niche_tag_slugs": ["beginner", "frequent-switch", "budget-friendly"],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.5,
+      "reviewCount": 58,
+      "workedCount": 53,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 29, "workedCount": 27, "avgPracticality": 4.7, "avgEase": 4.6 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 23, "workedCount": 21, "avgPracticality": 4.8, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Make Time: How to Focus on What Matters Every Day",
+        "authors": "Jake Knapp & John Zeratsky",
+        "publication_year": 2018,
+        "source_name": "Currency",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการปรับค่าเริ่มต้นของอุปกรณ์ให้ไร้เสียงรบกวนเพื่อคืนสิทธิ์ควบคุมเวลาให้เจ้าของเครื่อง"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000014",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "จด Context-Switch Log 3 วันเพื่อหาต้นตอการถูกขัดจังหวะ",
+    "summary": "วางกระดาษเล็กๆ ขีดรอยนับทุกครั้งที่หลุดจากงานหลักพร้อมสาเหตุสั้นๆ 2 คำ ช่วยให้แก้จุดเสียเวลาได้ตรงต้นตอจริง",
+    "steps_markdown": "1. ตีตาราง 3 คอลัมน์บนกระดาษข้างคีย์บอร์ด: เวลา / สิ่งที่แทรกเข้ามา / แหล่งที่มา (ตัวเอง หรือ คนอื่น)\n2. ทุกครั้งที่ละสายตาจากงานหลักไปทำเรื่องอื่น เกิน 30 วินาที ให้ขีดบันทึกสั้นๆ ทันที\n3. ทำต่อเนื่องเพียง 3 วันทำงานโดยยังไม่พยายามบังคับตัวเองมากเกินไป\n4. สรุปตัวการที่พบบ่อยที่สุด 2 อันดับแรกแล้วออกกฎกันเฉพาะจุดนั้นในสัปดาห์ถัดไป",
+    "best_for": "คนที่รู้สึกว่ายุ่งทั้งวันแต่งานไม่เดิน และยังเดาไม่ออกว่าเวลาหายไปกับเรื่องอะไรกันแน่",
+    "limitations": "ต้องอาศัยวินัยขีดจดช่วงสั้นๆ และอาจทำให้รู้สึกรำคาญตัวเองในวันแรกที่เห็นจำนวนการหลุดโฟกัสจริง",
+    "niche_tag_slugs": ["writer-notes", "frequent-switch", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.1,
+      "reviewCount": 8,
+      "workedCount": 7,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.8, "avgEase": 4.2 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.7, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Slow Productivity: The Lost Art of Accomplishment Without Burnout",
+        "authors": "Cal Newport",
+        "publication_year": 2024,
+        "source_name": "Portfolio",
+        "url": null,
+        "doi": null,
+        "notes": "ชี้ให้เห็นการวัดภาระงานที่เกิดขึ้นจริงเพื่อลดงานแทรกและจังหวะสลับบริบทที่เกินความจำเป็น"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000015",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "ตั้งนาฬิกาจับเวลาแบบมองเห็นแถบสี (Visual Timer) เพื่อให้รู้สึกถึงเวลาที่เดิน",
+    "summary": "ใช้นาฬิกาตั้งโต๊ะหรือหน้าต่างแอปที่แสดงเวลาเหลือเป็นแผ่นสีลดลงเรื่อยๆ ช่วยให้สมองกะจังหวะปิดงานได้ง่ายกว่าตัวเลขดิจิทัล",
+    "steps_markdown": "1. เลือกนาฬิกา Visual Timer แบบวางบนโต๊ะนอกจอหลัก หรือหน้าต่างเล็กมุมจอที่ไม่กะพริบ\n2. หมุนกำหนดกรอบเวลาเพียงหนึ่งรอบตามขนาดงาน เช่น 20 หรือ 40 นาที\n3. เหลือบมองสัดส่วนแถบสีเฉพาะตอนเริ่มลังเลหรือกำลังจมรายละเอียดปลีกย่อย\n4. เมื่อแถบสีใกล้หมด ให้เริ่มสรุปและปิดจุดค้างแทนการฝืนทำต่อไปเรื่อยๆ",
+    "best_for": "สายภาพหรือคนที่มักประเมินเวลาพลาด (Time Blindness) และเผลอทุ่มเวลาเกินจำเป็นกับงานย่อย",
+    "limitations": "บางคนรู้สึกกดดันเมื่อเห็นแถบสีหดลงเรื่อยๆ จนทำงานเร่งรีบหรือคุณภาพตกลง",
+    "niche_tag_slugs": ["visual-learner", "exam-sprint", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 4.2,
+      "reviewCount": 22,
+      "workedCount": 18,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 15, "workedCount": 13, "avgPracticality": 4.3, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การใช้นาฬิกาแถบสีช่วยควบคุมขอบเขตเวลาสำหรับงานร่างเอกสารและการเตรียมสอบ",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "เห็นภาพเวลาที่เหลือได้ทันทีโดยไม่ต้องอ่านหรือคำนวณตัวเลขซ้ำ"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000016",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "ทำ Pre-Work Runway 5 นาทีเขียนก้าวแรกสุดเล็กก่อนเริ่มงานยาก",
+    "summary": "แก้ปัญหาจ้องหน้าจอว่างไม่รู้จะเริ่มตรงไหนด้วยการเขียนก้าวแรกที่ง่ายจนปฏิเสธไม่ได้ลงกระดาษก่อนลงมือจริง",
+    "steps_markdown": "1. เมื่อเจอโปรเจกต์ใหญ่ที่ชวนผัดวันประกันพรุ่ง ห้ามตั้งเป้าว่าต้องทำให้เสร็จ\n2. เปิดเอกสารเปล่าแล้วเขียนก้าวแรกสุดเล็กที่ใช้เวลาไม่เกิน 5 นาที เช่น ตั้งชื่อไฟล์และพิมพ์หัวข้อ 3 ข้อ\n3. จับเวลา 5 นาทีลงมือทำเฉพาะก้าวแรกนั้นโดยไม่ต้องกังวลคุณภาพ\n4. พอครบ 5 นาที ประเมินว่าอยากทำต่ออีกหนึ่งรอบหรือไม่ ส่วนใหญ่มักไหลต่อไปได้เอง",
+    "best_for": "คนที่ชอบผัดวันประกันพรุ่งเวลาเจองานคลุมเครือหรือใหญ่เกินไปจนไม่กล้าเริ่มต้น",
+    "limitations": "หากงานยังไม่ชัดเจนด้านความต้องการจากหัวหน้าหรือลูกค้า ควรสละเวลาถามให้เคลียร์ก่อนตั้ง Runway",
+    "niche_tag_slugs": ["short-time", "beginner", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.4,
+      "reviewCount": 27,
+      "workedCount": 22,
+      "expertAvgPracticality": 4.1,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.3, "avgEase": 4.5 },
+        { "nicheTagSlug": "beginner", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.2, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "A Mind for Numbers",
+        "authors": "Barbara Oakley",
+        "publication_year": 2014,
+        "source_name": "TarcherPerigee",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายเหตุผลที่สมองหลีกเลี่ยงงานยากในช่วงแรกและวิธีลดแรงต้านด้วยการเริ่มต้นช่วงสั้น"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000017",
+    "category_slug": "work-tech",
+    "topic_slug": "deep-focus",
+    "title": "วางมือถือและของรบกวนนอกระยะเอื้อมมือด้วยกฎลุกขึ้นเดิน",
+    "summary": "แค่ย้ายมือถือจากข้างคีย์บอร์ดไปวางไว้ในกระเป๋าหรืออีกห้องหนึ่ง เพิ่มแรงเสียดทานเล็กน้อยที่ช่วยตัดการหยิบเช็กอัตโนมัติได้มาก",
+    "steps_markdown": "1. ก่อนเริ่มช่วงโฟกัส เปิดโหมดเงียบแล้วนำมือถือไปวางนอกระยะเอื้อมแขน เช่น ชั้นวางด้านหลังหรือในกระเป๋า\n2. หากกลัวพลาดสายด่วนจากครอบครัว ให้เปิดอนุญาตเฉพาะรายชื่อสำคัญโทรซ้ำได้\n3. ตั้งใจว่าจะเดินไปหยิบมือถือได้เฉพาะช่วงพักเท่านั้น\n4. สังเกตความรู้สึกมือเอื้อมไปหาจอว่างๆ ช่วงวันแรกๆ เพื่อรู้เท่าทันนิสัยเดิม",
+    "best_for": "สายติดมือถือก้มดูแทบทุก 10 นาทีแม้ไม่มีเสียงแจ้งเตือนดังขึ้นก็ตาม",
+    "limitations": "ต้องตั้งข้อยกเว้นสำหรับคนที่มีภาระดูแลฉุกเฉินหรือใช้งานยืนยันตัวตน (2FA) บ่อยๆ ระหว่างทำงาน",
+    "niche_tag_slugs": ["budget-friendly", "beginner", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.1,
+      "avgEase": 3.8,
+      "reviewCount": 23,
+      "workedCount": 18,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.3, "avgEase": 3.9 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.1, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "James Clear",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "หลักการเพิ่มแรงเสียดทานเพื่อทำให้นิสัยที่ต้องการเลิกทำเกิดขึ้นได้ยากขึ้นโดยไม่ต้องฝืนใจ"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000018",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "Zettelkasten Slip-Box เชื่อมโน้ตหนึ่งแนวคิดต่อหนึ่งใบด้วยลิงก์",
+    "summary": "แตกความรู้จากการอ่านเป็นโน้ตสั้นขนาดหนึ่งแนวคิดแล้วผูกเชื่อมโยงเข้าด้วยกัน ทำให้ต่อยอดเป็นบทความหรืองานวิจัยได้ง่ายขึ้น",
+    "steps_markdown": "1. แยกโน้ตชั่วคราว (Fleeting Note) กับโน้ตสรุปจากแหล่งอ่าน (Literature Note) ออกจากคลังถาวร\n2. คัดเฉพาะไอเดียที่อยากเก็บนานมาเขียนเป็นภาษาตัวเองให้จบหนึ่งแนวคิดต่อหนึ่งโน้ต\n3. ใส่ลิงก์เชื่อมไปยังโน้ตเดิมที่เกี่ยวข้อง 1-3 ใบ พร้อมระบุสั้นๆ ว่าเชื่อมกันอย่างไร\n4. ทบทวนเชื่อมโยงทุกสัปดาห์เพื่อสังเกตกลุ่มความคิดที่กำลังก่อตัวเป็นหัวข้อใหญ่",
+    "best_for": "นักเขียน นักวิจัย และผู้เรียนตลอดชีวิตที่ต้องการสะสมคลังความคิดข้ามโปรเจกต์หลายปี",
+    "limitations": "ช่วงเริ่มต้นใช้เวลาจัดระบบและเรียนรู้สูง ไม่คุ้มสำหรับงานบันทึกเตือนความจำหรือรายการซื้อของทั่วไป",
+    "niche_tag_slugs": ["writer-notes", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 2.8,
+      "reviewCount": 26,
+      "workedCount": 19,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 19, "workedCount": 15, "avgPracticality": 4.5, "avgEase": 3.0 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.2, "avgEase": 2.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "How to Take Smart Notes",
+        "authors": "Sönke Ahrens",
+        "publication_year": 2017,
+        "source_name": "Sönke Ahrens",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายระบบ Slip-Box ของ Niklas Luhmann สำหรับการเขียนและพัฒนาความคิดระยะยาว"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000019",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "ระบบจัดโฟลเดอร์ PARA แยกงานตามความเร่งด่วนในการลงมือทำ",
+    "summary": "แบ่งโน้ตและไฟล์ทั้งหมดแค่ 4 กล่องหลักคือ Projects, Areas, Resources และ Archives เพื่อให้เก็บ-หาไฟล์เจอเร็วไม่ต้องคิดชื่อหมวดซ้ำซ้อน",
+    "steps_markdown": "1. สร้างโฟลเดอร์หลัก 4 ชื่อในทุกเครื่องมือที่ใช้ (เช่น คอมพิวเตอร์ คลาวด์ และแอปโน้ต)\n2. ใส่เฉพาะงานที่มีกำหนดส่งชัดเจนลง Projects และงานดูแลต่อเนื่องไม่มีวันจบลง Areas\n3. เก็บข้อมูลอ้างอิงที่สนใจไว้ใน Resources แล้วโยนงานที่จบหรือไม่ได้แตะแล้วเข้า Archives\n4. ย้ายไฟล์ข้ามกล่องได้ทันทีเมื่อบทบาทของงานเปลี่ยน เช่น จบโปรเจกต์ก็ย้ายเข้า Archives",
+    "best_for": "คนที่ไฟล์กระจายอยู่หลายแอปและสับสนเวลาคิดไม่ออกว่าควรจัดโฟลเดอร์ตามหัวข้อหรือวิชาไหนดี",
+    "limitations": "ต้องคอยกวาดย้ายโปรเจกต์ที่เสร็จแล้วเข้า Archives ทุกเดือน มิฉะนั้นโฟลเดอร์ Projects จะรกเร็ว",
+    "niche_tag_slugs": ["beginner", "writer-notes", "solo-learner"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.5,
+      "reviewCount": 62,
+      "workedCount": 55,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 29, "workedCount": 26, "avgPracticality": 4.6, "avgEase": 4.6 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 22, "workedCount": 20, "avgPracticality": 4.7, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The PARA Method",
+        "authors": "Tiago Forte",
+        "publication_year": 2023,
+        "source_name": "Atria Books",
+        "url": null,
+        "doi": null,
+        "notes": "คู่มือจัดระเบียบไฟล์ดิจิทัลตามระดับความพร้อมใช้งานจริงมากกว่าการจำแนกตามสายวิชา"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000020",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "จัดหมวดไฟล์ด้วยรหัส Johnny.Decimal หาเอกสารเจอภายในไม่กี่วินาที",
+    "summary": "จำกัดจำนวนหมวดใหญ่และหมวดย่อยให้ไม่เกิน 10 กลุ่มพร้อมรหัสตัวเลขคงที่ เช่น 12.04 ทำให้ทีมอ้างถึงเอกสารเดียวกันได้แม่นยำ",
+    "steps_markdown": "1. แบ่งงานทั้งหมดเป็นกลุ่มใหญ่ไม่เกิน 10 ช่วง (เช่น 10-19 การเงิน, 20-29 โปรเจกต์ลูกค้า)\n2. ภายใต้แต่ละช่วง สร้างหมวดย่อยได้ไม่เกิน 10 โฟลเดอร์ เช่น 11 ใบแจ้งหนี้, 12 งบรายเดือน\n3. กำหนดรหัสเฉพาะให้เอกสารสำคัญเป็นรูปแบบ 12.04 และเก็บสารบัญรหัสไว้ที่ไฟล์ Index เดียว\n4. ห้ามสร้างโฟลเดอร์ซ้อนลึกเกิน 3 ชั้นเพื่อบังคับให้โครงสร้างชัดเจนอยู่เสมอ",
+    "best_for": "ฟรีแลนซ์ งานธุรการ บัญชี หรือทีมขนาดเล็กที่ต้องส่งลิงก์และอ้างอิงไฟล์สำคัญซ้ำบ่อยๆ",
+    "limitations": "ต้องใช้ความพยายามวางโครงช่วงแรกและจะยุ่งยากหากมีโปรเจกต์ใหม่ผุดขึ้นเกินร้อยรายการต่อปี",
+    "niche_tag_slugs": ["group-work", "writer-notes", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.0,
+      "reviewCount": 10,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.6, "avgEase": 4.0 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.7, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การประยุกต์ใช้รหัสตัวเลขแบบคงที่ร่วมกับโฟลเดอร์แชร์ของทีมเพื่อลดการถามหาไฟล์",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "บันทึกการทดลองใช้งาน",
+        "url": null,
+        "doi": null,
+        "notes": "เหมาะมากเมื่อทุกคนในทีมตกลงอ้างอิงรหัสไฟล์เดียวกันในแชตและเอกสารสรุป"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000021",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "Progressive Summarization ย่อโน้ต 4 ชั้นเพื่อให้ทบทวนย้อนหลังไวขึ้น",
+    "summary": "ค่อยๆ ทำตัวหนาและไฮไลต์เฉพาะใจความสำคัญเมื่อกลับมาใช้งานโน้ตเดิมจริง ทำให้สแกนเนื้อหายาวจบในไม่กี่วินาที",
+    "steps_markdown": "1. ชั้น 1 เก็บข้อความหรือสรุปต้นฉบับที่คัดมาจากบทความ ประชุม หรือหนังสือ\n2. ชั้น 2 เมื่อเปิดกลับมาอ่านซ้ำ ให้ทำตัวหนาเฉพาะประโยคที่สำคัญที่สุดประมาณ 10-20% ของหน้า\n3. ชั้น 3 ไฮไลต์เฉพาะคำสำคัญภายในประโยคตัวหนาที่ช่วยจับประเด็นได้ทันที\n4. ชั้น 4 เขียนสรุปผู้บริหาร 3 บรรทัดไว้บนสุดของโน้ตเฉพาะไฟล์ที่คุณใช้ซ้ำบ่อยๆ เท่านั้น",
+    "best_for": "สายจดบันทึกที่เก็บข้อมูลเยอะแต่เวลาต้องใช้จริงไม่เคยมีเวลามานั่งอ่านโน้ตยาวทั้งหมดใหม่",
+    "limitations": "ห้ามทำครบทุกชั้นตั้งแต่ตอนจดครั้งแรก เพราะจะเสียเวลากับโน้ตที่อาจไม่ได้กลับมาใช้เลย",
+    "niche_tag_slugs": ["writer-notes", "short-time", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.3,
+      "reviewCount": 27,
+      "workedCount": 23,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.5, "avgEase": 4.4 },
+        { "nicheTagSlug": "short-time", "reviewCount": 10, "workedCount": 9, "avgPracticality": 4.3, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Building a Second Brain",
+        "authors": "Tiago Forte",
+        "publication_year": 2022,
+        "source_name": "Atria Books",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายเทคนิคการกลั่นกรองโน้ตเป็นชั้นเฉพาะเมื่อมีงานจริงต้องดึงข้อมูลกลับมาใช้"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000022",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "Evergreen Notes เขียนโน้ตถาวรเป็นประโยคสรุปความคิดของตัวเอง",
+    "summary": "ตั้งชื่อโน้ตเป็นข้อสรุปที่เข้าใจได้ทันทีแทนคำนามกว้างๆ แล้วปรับปรุงเนื้อหาเดิมเมื่อได้ความรู้ใหม่เพิ่ม",
+    "steps_markdown": "1. แทนที่จะตั้งชื่อโน้ตว่า การบริหารเวลา ให้ตั้งเป็นประโยคชัด เช่น การจำกัดงานทำพร้อมกันช่วยลดงานค้างได้ดีกว่าเร่งเวลา\n2. เขียนเนื้อหาสั้นๆ 1-2 ย่อหน้าอธิบายเหตุผลและตัวอย่างด้วยภาษาของตัวเอง\n3. เมื่ออ่านเจอข้อมูลใหม่ที่สนับสนุนหรือแย้งกัน ให้กลับมาแก้ไขและอัปเดตโน้ตใบเดิม\n4. เก็บเชื่อมโยงไว้กับโน้ตอื่นที่สัมพันธ์กันเพื่อใช้ดึงเป็นโครงบทความหรืองานนำเสนอ",
+    "best_for": "ผู้เชี่ยวชาญ นักเขียน และนักศึกษาที่ต้องการสร้างคลังมุมมองที่เติบโตขึ้นเรื่อยๆ ไม่ใช่แค่อ่านแล้วลืม",
+    "limitations": "ต้องอาศัยการคิดสังเคราะห์มากกว่าการก๊อปวาง จึงจดช้ากว่าโน้ตประชุมหรืองานบันทึกด่วนทั่วไป",
+    "niche_tag_slugs": ["writer-notes", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 3.9,
+      "reviewCount": 7,
+      "workedCount": 6,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 3.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "How to Take Smart Notes",
+        "authors": "Sönke Ahrens",
+        "publication_year": 2017,
+        "source_name": "Sönke Ahrens",
+        "url": null,
+        "doi": null,
+        "notes": "สอดคล้องกับแนวคิดโน้ตถาวรที่มีความหมายครบในตัวเองและพัฒนาต่อยอดได้ต่อเนื่อง"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000023",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "Daily Log แบบ Bullet Journal ด้วยสัญลักษณ์ 4 ตัวจัดการงานรายวัน",
+    "summary": "ใช้กระดาษเปล่ากับสัญลักษณ์จุด วงกลม ขีด และลูกศร แยกงาน นัดหมาย และบันทึกสั้นในหน้าเดียวโดยไม่ต้องซื้อสมุดแพง",
+    "steps_markdown": "1. เขียนวันที่ไว้บนสุดของหน้าเปล่าแล้วจดทุกอย่างที่นึกได้แบบสั้นบรรทัดเดียว\n2. ใช้สัญลักษณ์กำกับหน้าบรรทัด: จุด = งานที่ต้องทำ, วงกลม = นัดหมาย, ขีด = ข้อมูลสั้น, ดอกจัน = สำคัญมาก\n3. เมื่องานเสร็จให้กากบาททับจุด หากเลื่อนไปวันอื่นให้เปลี่ยนจุดเป็นเครื่องหมาย > แล้วคัดลอกไปหน้าถัดไป\n4. สิ้นเดือนทบทวนงานที่เลื่อนซ้ำเกิน 3 ครั้งว่าควรทำจริง มอบหมายต่อ หรือตัดทิ้ง",
+    "best_for": "สายเขียนด้วยมือที่ไม่อยากจัดหน้าแอปซับซ้อนและอยากเห็นภาพรวมวันนั้นในพริบตาเดียว",
+    "limitations": "ค้นหาย้อนหลังและแชร์ร่วมกับทีมไม่สะดวกเท่าระบบดิจิทัลจึงควรใช้คู่กับตารางงานกลางของทีม",
+    "niche_tag_slugs": ["writer-notes", "budget-friendly", "beginner"],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.6,
+      "reviewCount": 46,
+      "workedCount": 41,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 24, "workedCount": 22, "avgPracticality": 4.6, "avgEase": 4.6 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 18, "workedCount": 16, "avgPracticality": 4.5, "avgEase": 4.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Bullet Journal Method",
+        "authors": "Ryder Carroll",
+        "publication_year": 2018,
+        "source_name": "Portfolio",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายระบบ Rapid Logging และขั้นตอนย้ายงานเพื่อทบทวนว่าสิ่งใดคุ้มค่าต่อการลงมือทำจริง"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000024",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "ตารางสรุปประชุมแบบ Decision–Action–Owner จบในหน้าเดียว",
+    "summary": "แทนการจดบันทึกคำพูดทุกประโยค ให้บันทึกเฉพาะข้อสรุปที่ตัดสินใจแล้ว งานที่ต้องทำต่อ ชื่อผู้รับผิดชอบ และวันกำหนดส่ง",
+    "steps_markdown": "1. เตรียมหัวข้อบนสุดแค่ 3 ช่อง: ข้อตัดสินใจหลัก (Decisions), รายการงาน (Actions), คำถามค้าง (Open Questions)\n2. ตีตารางรายการงานมี 3 คอลัมน์: งานที่ต้องทำ / เจ้าของงานคนเดียว / วันส่งมอบ\n3. อ่านทวนตารางนี้ 2 นาทีสุดท้ายก่อนเลิกประชุมเพื่อให้ทุกคนยืนยันตรงกัน\n4. ส่งสรุปเข้าแชตทีมภายใน 15 นาทีหลังจบประชุมเพื่อให้ตามงานได้โดยไม่ต้องเปิดอ่านไฟล์ยาว",
+    "best_for": "หัวหน้าทีม ผู้ประสานงาน และคนที่ประชุมวันละหลายรอบแล้วมักจำไม่ได้ว่าตกลงอะไรไว้",
+    "limitations": "กรณีประชุมที่ต้องตรวจสอบข้อกฎหมายหรือคำให้การละเอียดยังควรเก็บไฟล์บันทึกเสียงหรือเอกสารเต็มประกอบ",
+    "niche_tag_slugs": ["group-work", "short-time", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.5,
+      "reviewCount": 51,
+      "workedCount": 47,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 34, "workedCount": 32, "avgPracticality": 4.8, "avgEase": 4.5 },
+        { "nicheTagSlug": "short-time", "reviewCount": 18, "workedCount": 16, "avgPracticality": 4.6, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "รูปแบบบันทึกการประชุมสั้นเพื่อลดปัญหาไม่มีคนตามงานต่อหลังจบห้อง",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "การกำหนดเจ้าของงานเพียงคนเดียวต่อหนึ่งรายการช่วยป้องกันปัญหาตกหล่นได้ชัดที่สุด"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000025",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "ทบทวนไฮไลต์ที่เคยขีดเก็บไว้สัปดาห์ละ 10 นาทีแบบสุ่มวน",
+    "summary": "ตั้งนัดหมายสั้นๆ ทุกสัปดาห์เปิดสุ่มอ่านไฮไลต์เก่า 5-8 ข้อจากหนังสือหรือบทความ เพื่อเปลี่ยนข้อมูลที่เก็บค้างไว้ให้ถูกหยิบมาใช้จริง",
+    "steps_markdown": "1. รวบรวมข้อความไฮไลต์จากหนังสือหรืออีบุ๊กไว้ที่ไฟล์หรือแอปเดียวกัน\n2. กำหนดเวลา 10 นาทีทุกสุดสัปดาห์เปิดสุ่มดูรายการเก่าประมาณ 5-8 ข้อ\n3. คัดข้อที่ยังเชื่อมโยงกับงานปัจจุบันไปแปะไว้ในโน้ตโปรเจกต์หรืองานเขียน\n4. ลบหรือซ่อนไฮไลต์ที่ล้าสมัยแล้วออกเพื่อลดขยะข้อมูลในคลัง",
+    "best_for": "คนชอบอ่านและขีดเส้นใต้เยอะแต่รู้สึกว่าไม่ค่อยจำหรือนำกลับมาต่อยอดได้เลย",
+    "limitations": "ต้องใช้เวลาตั้งระบบรวมไฮไลต์ครั้งแรกและจะไม่คุ้มหากข้อความที่ไฮไลต์ไม่มีบริบทต้นทางกำกับ",
+    "niche_tag_slugs": ["short-time", "writer-notes", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.4,
+      "reviewCount": 9,
+      "workedCount": 8,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.6, "avgEase": 4.5 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Building a Second Brain",
+        "authors": "Tiago Forte",
+        "publication_year": 2022,
+        "source_name": "Atria Books",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการหมุนเวียนนำความรู้เก่ากลับมาใช้กับโปรเจกต์ปัจจุบันแทนการเก็บกองไว้เฉยๆ"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000026",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "จดโน้ตแบบ Outliner ซ้อนย่อหน้าเพื่อพับเก็บและจัดลำดับประเด็นไว",
+    "summary": "จัดข้อมูลทุกอย่างเป็นรายการ Bullet แบบย่อหน้าซ้อนชั้นและพับปิดหัวข้อได้ ช่วยโยกย้ายโครงสร้างและมองเห็นเฉพาะระดับที่ต้องการ",
+    "steps_markdown": "1. เขียนหัวข้อหลักเป็นระดับบนสุด 3-5 ข้อ แล้วกด Tab ซ้อนรายละเอียดลูกเข้าไปด้านใน\n2. หนึ่งหัวข้อย่อยควรสั้นไม่เกิน 1-2 บรรทัดเพื่อให้ลากสลับลำดับได้ง่าย\n3. พับปิดหัวข้อที่ยังไม่ได้ดูเพื่อโฟกัสเฉพาะประเด็นตรงหน้า\n4. ก่อนส่งให้คนอื่นอ่าน จึงแปลงโครงที่นิ่งแล้วเป็นย่อหน้าหรือสไลด์ตามรูปแบบที่เหมาะสม",
+    "best_for": "สายวางโครงสร้างบทความ เตรียมเนื้อหาบรรยาย หรือวิเคราะห์โจทย์ซับซ้อนที่เปลี่ยนลำดับบ่อย",
+    "limitations": "ไม่ถนัดแสดงภาพ ความสัมพันธ์แบบเครือข่าย หรือข้อมูลเปรียบเทียบหลายคอลัมน์เท่าตาราง",
+    "niche_tag_slugs": ["writer-notes", "frequent-switch"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 4.1,
+      "reviewCount": 21,
+      "workedCount": 17,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 13, "workedCount": 11, "avgPracticality": 4.2, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การใช้โครงสร้างย่อหน้าแบบพับได้ระหว่างวางเค้าโครงเอกสารเทคนิคและรายงานยาว",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยให้ขยับประเด็นทั้งก้อนได้ง่ายขึ้นโดยไม่หลุดบริบทย่อยที่แนบอยู่"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000027",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "ตั้งชื่อไฟล์ด้วยรูปแบบ YYYY-MM-DD พร้อมคำสำคัญสั้นที่ค้นหาง่าย",
+    "summary": "นำหน้าชื่อไฟล์และโน้ตด้วยวันที่มาตรฐานสากลตามด้วยหมวดและคำสำคัญ ช่วยเรียงลำดับอัตโนมัติและเลิกใช้คำว่า final-v2-ล่าสุด",
+    "steps_markdown": "1. ตกลงรูปแบบเดียวทั้งเครื่อง เช่น YYYY-MM-DD_หมวด_หัวข้อ_v1 (เช่น 2026-04-12_proposal_website_v1)\n2. เลี่ยงเว้นวรรคและอักขระพิเศษอย่างเครื่องหมายทับหรือคำว่า ล่าสุด/final\n3. อัปเดตหมายเลขเวอร์ชันเมื่อแก้ไขสำคัญแทนการสร้างชื่อซ้ำซ้อนหลายไฟล์\n4. แยกไฟล์ต้นฉบับที่ส่งลูกค้าออกไว้ในโฟลเดอร์ Sent เพื่อไม่ให้ปะปนกับร่างทำงาน",
+    "best_for": "ทุกคนที่ต้องค้นหาไฟล์เก่าจากหลายเดือนก่อนและทำงานส่งมอบเอกสารร่วมกับทีมหรือลูกค้า",
+    "limitations": "ต้องใช้เวลาเปลี่ยนนิสัยเล็กน้อย และกรณีไฟล์เดิมที่ตั้งชื่อไว้ก่อนแล้วอาจไม่คุ้มกลับไปแก้ทั้งหมด",
+    "niche_tag_slugs": ["beginner", "group-work", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.8,
+      "reviewCount": 64,
+      "workedCount": 60,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 31, "workedCount": 29, "avgPracticality": 4.6, "avgEase": 4.8 },
+        { "nicheTagSlug": "group-work", "reviewCount": 28, "workedCount": 27, "avgPracticality": 4.7, "avgEase": 4.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "มาตรฐานการตั้งชื่อไฟล์แบบ ISO 8601 เพื่อการเรียงลำดับที่ถูกต้องข้ามระบบปฏิบัติการ",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "รองรับทั้ง Windows และ macOS พร้อมช่วยให้คำสั่งค้นหาและสคริปต์ทำงานแม่นยำขึ้น"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000028",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "สร้างหน้า Map of Content (MOC) รวมลิงก์โน้ตเรื่องเดียวกันไว้จุดเดียว",
+    "summary": "สร้างหน้าสารบัญเฉพาะเรื่องเมื่อเริ่มมีโน้ตเกิน 8-10 ใบ แล้วจัดกลุ่มลิงก์พร้อมคำอธิบายหนึ่งบรรทัดแทนการย้ายไฟล์ข้ามโฟลเดอร์ไปมา",
+    "steps_markdown": "1. เมื่อเริ่มมีโน้ตหัวข้อเดียวกันกระจายหลายใบ ให้สร้างโน้ตหน้าใหม่ชื่อ MOC - ชื่อหัวข้อ\n2. แบ่งหัวข้อย่อยบนหน้านั้นตามมุมมอง เช่น พื้นฐาน / เทคนิค / ข้อควรระวัง / ตัวอย่าง\n3. วางลิงก์ไปยังโน้ตที่เกี่ยวข้องพร้อมสรุปสั้นๆ ด้านหลังว่าโน้ตใบนั้นตอบคำถามอะไร\n4. เติมลิงก์ใหม่เข้าไปเรื่อยๆ เพื่อให้โน้ตใบเดียวเชื่อมอยู่ได้หลาย MOC โดยไม่ต้องก๊อปไฟล์ซ้ำ",
+    "best_for": "ผู้ใช้แอปโน้ตแบบเชื่อมลิงก์ (เช่น Obsidian, Notion, Logseq) ที่ไม่อยากติดหล่มจัดโฟลเดอร์ตายตัว",
+    "limitations": "ยังไม่จำเป็นต้องสร้างตั้งแต่มีโน้ตแค่ 2-3 ใบ เพราะจะเพิ่มงานดูแลโดยเปล่าประโยชน์",
+    "niche_tag_slugs": ["writer-notes", "visual-learner", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.2,
+      "reviewCount": 11,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.7, "avgEase": 4.2 },
+        { "nicheTagSlug": "visual-learner", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.6, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การจัดการโน้ตหลายหมวดด้วยหน้าสารบัญเชื่อมโยงแทนการจัดชั้นโฟลเดอร์ลึก",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "บันทึกการทดลองใช้งาน",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยลดภาระการตัดสินใจเวลาโน้ตหนึ่งใบเกี่ยวข้องกับหลายโปรเจกต์พร้อมกัน"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000029",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "อัดเสียงสรุปไอเดียสั้นระหว่างเดินทางแล้วคัดเข้ากล่องข้อความโน้ตตอนเย็น",
+    "summary": "ใช้การบันทึกเสียงไม่เกิน 60 วินาทีจับความคิดที่ผุดขึ้นขณะเดินหรือขับรถ แทนการปล่อยให้ลืมหรือเสี่ยงพิมพ์หน้าจอ",
+    "steps_markdown": "1. ตั้งปุ่มลัดแอปบันทึกเสียงหรือถอดเสียงบนหน้าโฮมมือถือให้กดครั้งเดียวเริ่มอัดได้\n2. พูดสั้นๆ เริ่มด้วยคำสำคัญ เช่น ไอเดียบทความ เรื่อง... ตามด้วยประเด็น 2-3 ข้อ\n3. กำหนดเวลา 5 นาทีตอนเย็นหรือเช้าถัดไปเปิดฟังแล้วคัดลงรายการงานหรือกล่อง Inbox โน้ต\n4. ลบไฟล์เสียงเก่าที่จัดการเสร็จแล้วทันทีเพื่อไม่ให้คลังเสียงสะสมยาวจนไม่อยากเปิด",
+    "best_for": "คนที่มักคิดงานออกระหว่างเดิน ออกกำลังกาย หรือเดินทางและไม่สะดวกพิมพ์ยาวบนมือถือ",
+    "limitations": "ในที่เสียงดังถอดเสียงภาษาไทยอาจคลาดเคลื่อนบ้าง และต้องมีวินัยเคลียร์คลังเสียงทุกวัน",
+    "niche_tag_slugs": ["short-time", "frequent-switch"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.4,
+      "avgEase": 3.9,
+      "reviewCount": 20,
+      "workedCount": 12,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 12, "workedCount": 8, "avgPracticality": 3.5, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "เวิร์กโฟลว์การจับความคิดระหว่างเดินทางโดยไม่ค้างกองเป็นไฟล์เสียงที่ไม่ได้ฟัง",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "หัวใจสำคัญคือรอบเคลียร์ประจำวัน ไม่ใช่แค่ความเร็วตอนบันทึกเสียง"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000030",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "แปลงภาพสกรีนช็อตสไลด์หรือหน้าเว็บเป็นเช็กลิสต์ลงมือทำทันที",
+    "summary": "หยุดเก็บภาพหน้าจอทิ้งไว้ในอัลบั้มรูปด้วยการคัดเฉพาะประเด็นที่ใช้ได้จริงออกเป็นรายการทำต่อ 2-3 ข้อแล้วลบภาพที่ไม่จำเป็น",
+    "steps_markdown": "1. หลังจบคลาสเรียนหรือประชุมออนไลน์ เปิดดูภาพสกรีนช็อตที่ถ่ายไว้ภายในวันเดียวกัน\n2. แปลภาพแต่ละใบเป็นประโยค action หรือข้อสรุปสั้นๆ ลงโน้ตโปรเจกต์ที่เกี่ยวข้อง\n3. เก็บภาพต้นฉบับไว้เฉพาะไดอะแกรม ตาราง หรือสูตรที่เขียนข้อความแทนไม่ได้\n4. ลบภาพข้อความทั่วไปทิ้งทันทีเพื่อไม่ให้เปลืองพื้นที่และค้นหาไม่เจอ",
+    "best_for": "คนที่มือถือหรือโฟลเดอร์ Screenshots เต็มไปด้วยรูปสไลด์และโพสต์ความรู้แต่ไม่เคยเปิดดูซ้ำ",
+    "limitations": "ต้องใช้เวลาคัดแยกหลังจบงาน 5-10 นาที หากปล่อยค้างข้ามสัปดาห์จะกลับมาจัดยากมาก",
+    "niche_tag_slugs": ["visual-learner", "short-time", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 3.7,
+      "reviewCount": 18,
+      "workedCount": 13,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.0, "avgEase": 3.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การจัดระเบียบสกรีนช็อตความรู้ให้กลายเป็นรายการลงมือทำจริง",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "การแปลงเป็นข้อความช่วยให้ค้นหาเจอได้ด้วยคีย์เวิร์ดในอนาคต"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000031",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "สร้างคลัง Code Snippet และคำสั่งใช้บ่อยพร้อมตัวอย่างการใช้งาน",
+    "summary": "รวมคำสั่ง Terminal, SQL หรือบล็อกโค้ดที่ต้องคอยเปิดค้นซ้ำบ่อยๆ พร้อมคำอธิบายข้อควรระวังไว้ในคลังเดียวที่ค้นหาได้ทันที",
+    "steps_markdown": "1. กติกาเดียว: หากค้นหาคำสั่งหรือวิธีเดิมเกิน 2 ครั้งในเดือน ให้บันทึกลงคลังทันที\n2. แยกหัวข้อตามภาษาหรือเครื่องมือ เช่น git, sql, powershell พร้อมแท็กวัตถุประสงค์\n3. แนบตัวอย่างอินพุต/เอาต์พุตและหมายเหตุข้อผิดพลาดที่เคยเจอคู่กับตัวคำสั่งเสมอ\n4. ใช้คำสั่งตัวอย่างจริงโดยตัดรหัสผ่าน คีย์ลับ และข้อมูลลูกค้าออกก่อนบันทึกทุกครั้ง",
+    "best_for": "นักพัฒนา นักวิเคราะห์ข้อมูล และสายเทคนิคที่ต้องรันคำสั่งเดิมซ้ำข้ามหลายโปรเจกต์",
+    "limitations": "ต้องคอยอัปเดตเมื่อเครื่องมือเปลี่ยนเวอร์ชันและระวังห้ามคัดลอกความลับลงคลังโน้ตออนไลน์",
+    "niche_tag_slugs": ["hands-on", "solo-learner", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.1,
+      "reviewCount": 22,
+      "workedCount": 19,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.5, "avgEase": 4.2 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 10, "workedCount": 9, "avgPracticality": 4.4, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Pragmatic Programmer",
+        "authors": "David Thomas & Andrew Hunt",
+        "publication_year": 2019,
+        "source_name": "Addison-Wesley",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการสร้างสมุดบันทึกทางเทคนิคและการเก็บเครื่องมือที่ใช้ซ้ำได้เพื่อเพิ่มความแม่นยำ"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000032",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "แม่แบบ Post-Mortem สรุปบทเรียนหลังจบโปรเจกต์โดยไม่กล่าวโทษบุคคล",
+    "summary": "ใช้กรอบคำถาม 4 ช่องสรุปสิ่งที่เวิร์ก สิ่งที่พลาด สาเหตุเชิงระบบ และมาตรการป้องกัน เพื่อให้ทีมเก่งขึ้นหลังจบทุกงานหรือเหตุขัดข้อง",
+    "steps_markdown": "1. เปิดเอกสารใหม่ใช้ 4 หัวข้อ: เกิดอะไรขึ้น (Timeline) / สาเหตุรากเหง้า / สิ่งที่ได้ผล / การปรับปรุงรอบหน้า\n2. เขียนข้อเท็จจริงเชิงกระบวนการโดยไม่ชี้ชื่อตำหนิรายบุคคล เพื่อให้ทุกคนกล้าเปิดเผยปัญหา\n3. กำหนดมาตรการแก้ไขไม่เกิน 3 ข้อที่มีเจ้าของชัดเจนและทำได้จริงในรอบถัดไป\n4. เก็บลิงก์ไว้ในหน้า Index บทเรียนของทีมเพื่อเปิดอ่านก่อนเริ่มโปรเจกต์ลักษณะคล้ายกัน",
+    "best_for": "ทีมโปรเจกต์ ฝ่ายปฏิบัติการ และฟรีแลนซ์ที่ต้องการลดข้อผิดพลาดเดิมซ้ำซาก",
+    "limitations": "หากวัฒนธรรมทีมยังเน้นหาคนผิด เอกสารนี้จะถูกเขียนแบบเลี่ยงประเด็นจริงและใช้ประโยชน์ไม่ได้",
+    "niche_tag_slugs": ["group-work", "writer-notes"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 3.5,
+      "reviewCount": 25,
+      "workedCount": 20,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 19, "workedCount": 15, "avgPracticality": 4.3, "avgEase": 3.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Checklist Manifesto: How to Get Things Right",
+        "authors": "Atul Gawande",
+        "publication_year": 2009,
+        "source_name": "Metropolitan Books",
+        "url": null,
+        "doi": null,
+        "notes": "ชี้ให้เห็นการเปลี่ยนความผิดพลาดให้เป็นบทเรียนเชิงระบบและขั้นตอนตรวจสอบที่ใช้ซ้ำได้"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000033",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "สังเคราะห์โน้ตรายสัปดาห์ 20 นาทีรวมเศษโน้ตให้เป็นความรู้ใช้ต่อได้",
+    "summary": "ตั้งเวลารอบสั้นทุกวันศุกร์บ่ายคัดแยกเศษโน้ตที่จดกระจัดกระจายทั้งสัปดาห์ ย้ายเข้าโปรเจกต์ที่ตรงหรือลบทิ้งให้คลังโล่งก่อนเริ่มสัปดาห์ใหม่",
+    "steps_markdown": "1. เปิดปฏิทินเช็กงานทั้งสัปดาห์ที่ผ่านมาและกวาดเปิดโฟลเดอร์ Inbox ของโน้ต\n2. คัดแยกแต่ละใบเป็น 3 ทาง: ย้ายเข้าโปรเจกต์ปัจจุบัน / เปลี่ยนเป็นงานที่ต้องทำ / ลบหรือเก็บเข้า Archive\n3. เขียนสรุปสั้นๆ 5 บรรทัดว่าสัปดาห์นี้ได้เรียนรู้อะไรและอะไรควรปรับในสัปดาห์หน้า\n4. ปิดหน้าต่างด้วยรายการงานสำคัญ 3 ข้อแรกสำหรับเช้าวันจันทร์",
+    "best_for": "คนที่จดโน้ตทุกวันแต่พอผ่านไปหนึ่งเดือนกลับหาไม่เจอและไม่รู้ว่าบันทึกเรื่องอะไรไปบ้าง",
+    "limitations": "มักถูกยกเลิกเป็นรายการแรกในวันที่งานยุ่ง หากไม่มีนัดหมายล็อกในปฏิทินจริง",
+    "niche_tag_slugs": ["writer-notes", "solo-learner", "short-time"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 3.6,
+      "reviewCount": 24,
+      "workedCount": 19,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.5, "avgEase": 3.7 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.3, "avgEase": 3.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Getting Things Done: The Art of Stress-Free Productivity",
+        "authors": "David Allen",
+        "publication_year": 2015,
+        "source_name": "Penguin Books",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการทำ Weekly Review เพื่อรักษาความน่าเชื่อถือของระบบงานและโน้ตในระยะยาว"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000034",
+    "category_slug": "work-tech",
+    "topic_slug": "note-taking",
+    "title": "กฎ Inbox Zero สำหรับโน้ตด่วน แยกคลังเก็บถาวรออกจากพื้นที่ร่างไอเดีย",
+    "summary": "รวมที่จดด่วนทุกอย่างลงหน้าเดียวตลอดวัน แล้วเคลียร์ย้ายออกทั้งหมดให้ว่างก่อนสิ้นวันเพื่อไม่ให้โน้ตใหม่ปนกับข้อมูลถาวร",
+    "steps_markdown": "1. ตั้งหน้าโน้ตเดียวชื่อ Inbox เป็นจุดรับเศษไอเดีย ลิงก์ และข้อความเร่งด่วนทั้งหมด\n2. ระหว่างทำงานไม่ต้องเสียเวลาจัดหมวดหรือใส่แท็ก แค่โยนลง Inbox แล้วกลับไปทำงานหลัก\n3. กำหนดเวลา 5 นาทีก่อนเลิกงานไล่ย้ายทีละบรรทัดเข้าโฟลเดอร์โปรเจกต์หรืองานที่ต้องทำ\n4. จุดมุ่งหมายคือเหลือศูนย์รายการใน Inbox แต่ไม่จำเป็นต้องจบงานทั้งหมดในวันนั้น",
+    "best_for": "คนที่สร้างโน้ตชื่อ Untitled หรือ ร่าง1 ทิ้งเกลื่อนเต็มแอปจนเปิดมาแล้วตาลาย",
+    "limitations": "หากข้ามรอบเคลียร์เกิน 4-5 วัน รายการใน Inbox จะยาวเกินไปและกลายเป็นภาระน่าเบื่อ",
+    "niche_tag_slugs": ["frequent-switch", "beginner", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 3.8,
+      "reviewCount": 21,
+      "workedCount": 16,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 11, "workedCount": 9, "avgPracticality": 4.1, "avgEase": 3.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Getting Things Done: The Art of Stress-Free Productivity",
+        "authors": "David Allen",
+        "publication_year": 2015,
+        "source_name": "Penguin Books",
+        "url": null,
+        "doi": null,
+        "notes": "แยกขั้นตอน Capture ออกจากขั้นตอน Clarify และ Organize เพื่อไม่ให้สมาธิหลุดกลางคัน"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000035",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "โครงสร้างพรอมต์ Role–Context–Format ลดคำตอบกว้างและใช้งานไม่ได้จริง",
+    "summary": "กำหนดบทบาทผู้ตอบ บริบทและข้อจำกัดของงาน พร้อมรูปแบบเอาต์พุตที่ต้องการ ช่วยให้คำตอบจาก AI ใกล้เคียงใช้งานจริงตั้งแต่รอบแรก",
+    "steps_markdown": "1. ระบุ Role สั้นๆ ว่าอยากให้ AI สวมมุมมองไหน เช่น บรรณาธิการสายเทคนิค หรือผู้ช่วยจัดตารางประชุม\n2. ใส่ Context สำคัญ ได้แก่ กลุ่มเป้าหมาย เป้าหมาย ข้อจำกัดความยาว และน้ำเสียงภาษา (ตัดข้อมูลลับออกก่อนเสมอ)\n3. กำหนด Format ปลายทางชัดเจน เช่น ตาราง 3 คอลัมน์ เช็กลิสต์ 5 ข้อ หรือร่างอีเมลไม่เกิน 150 คำ\n4. ปิดท้ายด้วยเงื่อนไขตรวจสอบ เช่น หากข้อมูลไม่พอให้ถามกลับก่อนเริ่มตอบ",
+    "best_for": "คนที่ใช้ AI ทำงานเขียน สรุป และวางแผนแล้วเบื่อกับคำตอบกว้างๆ ที่ต้องสั่งแก้หลายรอบ",
+    "limitations": "ไม่ได้ช่วยยืนยันความถูกต้องของข้อเท็จจริงหรือตัวเลข จึงต้องตรวจข้อมูลสำคัญก่อนนำไปใช้งานจริงเสมอ",
+    "niche_tag_slugs": ["beginner", "short-time", "writer-notes"],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.6,
+      "reviewCount": 55,
+      "workedCount": 50,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 28, "workedCount": 26, "avgPracticality": 4.7, "avgEase": 4.7 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 19, "workedCount": 17, "avgPracticality": 4.7, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Co-Intelligence: Living and Working with AI",
+        "authors": "Ethan Mollick",
+        "publication_year": 2024,
+        "source_name": "Portfolio",
+        "url": null,
+        "doi": null,
+        "notes": "แนะนำการกำหนดบริบทและบทบาทชัดเจนในการทำงานร่วมกับโมเดลภาษาเพื่อยกระดับคุณภาพงานร่าง"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000036",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "Few-Shot Prompting แนบตัวอย่างผลลัพธ์ 2 ชุดให้ AI เขียนตรงสไตล์ทีม",
+    "summary": "แทนการบรรยายกฎยาวหลายย่อหน้า ให้แปะตัวอย่างอินพุตและเอาต์พุตที่ทีมชอบ 2-3 ชุดเพื่อให้ AI เลียนแบบจังหวะและโครงสร้างได้แม่นกว่า",
+    "steps_markdown": "1. เลือกตัวอย่างงานเก่าที่ทำเสร็จแล้วและมีคุณภาพดีที่สุด 2-3 ชิ้น (ลบข้อมูลลูกค้าและความลับออกก่อน)\n2. จัดวางให้ AI เห็นรูปแบบคู่ชัดเจน เช่น ตัวอย่างข้อมูลเข้า ตามด้วย ตัวอย่างคำตอบที่ต้องการ\n3. ปิดท้ายด้วยข้อมูลชุดใหม่ที่ต้องการให้ประมวลผลในโครงสร้างเดียวกัน\n4. เก็บพรอมต์ที่มีตัวอย่างครบนี้ไว้เป็นแม่แบบประจำทีมสำหรับงานซ้ำอย่างสรุปข่าวหรือเขียนสเปก",
+    "best_for": "สายคอนเทนต์ ซัพพอร์ต และนักวิเคราะห์ที่ต้องการรูปแบบคำตอบสม่ำเสมอไม่หลุดโทนเสียงของแบรนด์",
+    "limitations": "ต้องคอยระวังไม่แนบตัวอย่างที่มีข้อมูลส่วนบุคคล และถ้าตัวอย่างเก่ามีอคติ AI จะลอกรูปแบบนั้นตามมาด้วย",
+    "niche_tag_slugs": ["writer-notes", "hands-on", "group-work"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.3,
+      "reviewCount": 12,
+      "workedCount": 11,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 7, "workedCount": 7, "avgPracticality": 4.8, "avgEase": 4.4 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Co-Intelligence: Living and Working with AI",
+        "authors": "Ethan Mollick",
+        "publication_year": 2024,
+        "source_name": "Portfolio",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายแนวทางทำงานร่วมกับ AI ด้วยการให้ตัวอย่างอ้างอิงที่จับต้องได้แทนคำสั่งคลุมเครือ"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000037",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "ใช้ Keyboard Text Expander ย่อข้อความตอบลูกค้าและโค้ดที่พิมพ์ซ้ำบ่อย",
+    "summary": "ตั้งรหัสสั้นๆ เช่น ;addr หรือ ;reply แล้วให้ขยายเป็นประโยคยาว บล็อกคำสั่ง หรือวันที่ปัจจุบันอัตโนมัติ ช่วยลดพิมพ์ผิดและประหยัดเวลา",
+    "steps_markdown": "1. สังเกตประโยคหรือข้อมูลที่คุณพิมพ์ซ้ำเกินวันละ 3 ครั้ง เช่น คำลงท้ายอีเมล ขั้นตอนนัดหมาย หรือโครงตาราง Markdown\n2. กำหนดรหัสขึ้นต้นด้วยเครื่องหมายที่แทบไม่ใช้พิมพ์ปกติ เช่น ; หรือ // เพื่อกันการขยายโดยไม่ตั้งใจ\n3. ตั้งค่าเฉพาะข้อมูลสาธารณะหรือข้อความเทมเพลต ห้ามใส่รหัสผ่าน คีย์ หรือข้อมูลบัตรลงตัวขยายข้อความ\n4. เริ่มจาก 5 คำย่อที่ใช้บ่อยสุดก่อนแล้วค่อยเพิ่มทีละรายการเมื่อคุ้นมือ",
+    "best_for": "ฝ่ายบริการลูกค้า HR นักพัฒนา และคนที่ต้องพิมพ์รูปแบบอีเมลหรือโค้ดเดิมซ้ำทั้งวัน",
+    "limitations": "ต้องจำคีย์เวิร์ดย่อช่วงสัปดาห์แรกและอาจพิมพ์ชนกับคีย์ลัดบางโปรแกรมหากตั้งคำย่อสั้นเกินไป",
+    "niche_tag_slugs": ["short-time", "hands-on", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.2,
+      "reviewCount": 38,
+      "workedCount": 33,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 22, "workedCount": 19, "avgPracticality": 4.5, "avgEase": 4.3 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.4, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การใช้โปรแกรมขยายข้อความเพื่อลดเวลาตอบคำถามซ้ำและลดความผิดพลาดจากการพิมพ์เอง",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "ควรตรวจสอบซ้ำก่อนกดส่งทุกครั้งหากข้อความมีชื่อลูกค้าหรือวันที่ที่ต้องเปลี่ยนเฉพาะราย"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000038",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "แม่แบบตารางคำนวณด้วย XLOOKUP และ PivotTable ลดงานผสานข้อมูลมือ",
+    "summary": "เลิกคัดลอกจับคู่รหัสข้ามชีตด้วยตาเปล่า หันมาใช้สูตร XLOOKUP เชื่อมข้อมูลและให้ PivotTable สรุปยอดรายเดือนอัตโนมัติ",
+    "steps_markdown": "1. จัดตารางข้อมูลดิบให้มีหัวคอลัมน์บรรทัดเดียว ไม่มีเซลล์ผสาน (Merge Cells) และไม่มีแถวว่างคั่น\n2. แปลงช่วงข้อมูลเป็น Excel Table (Ctrl+T) เพื่อให้สูตรและสรุปผลขยายช่วงอัตโนมัติเมื่อเติมข้อมูลใหม่\n3. ใช้สูตร XLOOKUP ดึงชื่อหรือราคามาเชื่อมตามรหัสเฉพาะ พร้อมค่าสำรองเมื่อไม่พบข้อมูลแทน #N/A\n4. สร้าง PivotTable แยกไว้อีกชีตเพื่อดูยอดรวมตามหมวดหรือเดือนได้ในไม่กี่คลิกโดยไม่แตะข้อมูลดิบ",
+    "best_for": "งานบัญชี แอดมิน การตลาด และทุกคนที่ต้องทำรายงานรวมยอดจากหลายไฟล์ทุกสัปดาห์",
+    "limitations": "ต้องอาศัยความเข้าใจโครงสร้างตารางสะอาดช่วงแรก และโปรแกรมสเปรดชีตเวอร์ชันเก่ามากอาจไม่รองรับ XLOOKUP",
+    "niche_tag_slugs": ["hands-on", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 3.7,
+      "reviewCount": 49,
+      "workedCount": 42,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 31, "workedCount": 27, "avgPracticality": 4.7, "avgEase": 3.8 },
+        { "nicheTagSlug": "short-time", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.5, "avgEase": 3.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การแทนที่งาน VLOOKUP และคัดลอกข้อมูลมือด้วย Table + XLOOKUP + PivotTable",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "การแยกชีตข้อมูลดิบออกจากชีตรายงานช่วยลดโอกาสสูตรพังจากการเผลอลบข้อมูล"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000039",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "ตั้งกฎกรองอีเมลเข้าโฟลเดอร์อัตโนมัติสำหรับจดหมายข่าวและใบแจ้งเตือนระบบ",
+    "summary": "สร้างตัวกรองย้ายอีเมลข่าวสาร ใบเสร็จ และล็อกอัตโนมัติออกจากกล่องขาเข้าหลัก เพื่อให้ Inbox เหลือเฉพาะข้อความจากคนจริง",
+    "steps_markdown": "1. เปิดกล่องอีเมลแล้วพิมพ์ค้นหาคำว่า unsubscribe เพื่อรวมจดหมายข่าวที่เข้ามารบกวน\n2. ยกเลิกการรับข่าวสารที่ไม่อ่านจริง แล้วสร้างตัวกรองสำหรับฉบับที่ยังอยากเก็บไปไว้ในป้ายชื่อ Newsletters โดยข้าม Inbox\n3. สร้างตัวกรองแยกใบแจ้งเตือนระบบหรือใบเสร็จเข้าโฟลเดอร์ Records เพื่อค้นหาได้ง่ายเวลาทำบัญชี\n4. ตั้งเวลาเช็กโฟลเดอร์รองแค่สัปดาห์ละครั้งเพื่อให้กล่องขาเข้าหลักสะอาดอยู่เสมอ",
+    "best_for": "คนที่ได้รับอีเมลวันละหลายสิบฉบับและเคยพลาดอีเมลลูกค้าหรือหัวหน้าเพราะโดนจดหมายข่าวกลบ",
+    "limitations": "ต้องระวังตั้งเงื่อนไขตัวกรองไม่ให้กว้างเกินไป มิฉะนั้นอาจเผลอซ่อนอีเมลสำคัญไปโดยไม่รู้ตัว",
+    "niche_tag_slugs": ["beginner", "frequent-switch", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.3,
+      "reviewCount": 22,
+      "workedCount": 18,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.2, "avgEase": 4.4 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 9, "workedCount": 7, "avgPracticality": 4.3, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การจัดโครงสร้างตัวกรองอีเมลเพื่อลดการพลาดข้อความด่วนจากลูกค้าและเพื่อนร่วมทีม",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "ควรเช็กโฟลเดอร์ที่กรองไว้เป็นระยะช่วงสัปดาห์แรกเพื่อให้มั่นใจว่ากฎไม่จับอีเมลสำคัญผิด"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000040",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "แม่แบบวาระการประชุมใช้ซ้ำพร้อมช่องเวลาตัดสินใจของแต่ละหัวข้อ",
+    "summary": "กำหนดกรอบวาระล่วงหน้าพร้อมระบุเป้าหมาย เวลาที่ให้ต่อหัวข้อ และเอกสารที่ต้องอ่านก่อนเข้าห้อง ช่วยลดการประชุมยืดเยื้อไร้ข้อสรุป",
+    "steps_markdown": "1. สร้างแม่แบบ 4 ช่อง: เป้าหมายการประชุม / สิ่งที่ต้องอ่านมาก่อน / รายการหัวข้อพร้อมนาที / ข้อตกลงที่ต้องการ\n2. แนบลิงก์วาระเข้ากับคำเชิญปฏิทินอย่างน้อย 12 ชั่วโมงก่อนเริ่มประชุม\n3. เขียนกำกับแต่ละหัวข้อว่าเป็นการ แจ้งเพื่อทราบ, ระดมความเห็น หรือ ตัดสินใจ\n4. กฎตัดตอน: หากหัวข้อใดไม่มีเป้าหมายตัดสินใจชัด ให้ส่งสรุปทางข้อความแทนการเรียกเข้าห้อง",
+    "best_for": "ผู้จัดการทีมหรือผู้จัดประชุมที่มักเจอปัญหาพูดวนเรื่องเดิมจนหมดเวลาแล้วยังไม่ได้ข้อสรุป",
+    "limitations": "ไม่ได้ผลหากสมาชิกไม่อ่านเอกสารมาก่อนและผู้ดำเนินรายการไม่กล้าตัดบทหัวข้อที่ล้นเวลา",
+    "niche_tag_slugs": ["group-work", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 3.8,
+      "reviewCount": 23,
+      "workedCount": 19,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 17, "workedCount": 14, "avgPracticality": 4.4, "avgEase": 3.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Essentialism: The Disciplined Pursuit of Less",
+        "authors": "Greg McKeown",
+        "publication_year": 2014,
+        "source_name": "Crown Business",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการตั้งคำถามว่าผลลัพธ์สำคัญของแต่ละกิจกรรมคืออะไรและตัดส่วนที่ไม่จำเป็นออก"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000041",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "เช็กลิสต์ตรวจข้อเท็จจริง 4 ขั้นก่อนนำสรุปจาก AI ไปส่งต่อหรืออ้างอิง",
+    "summary": "ป้องกันความผิดพลาดจากการหลอนข้อมูล (Hallucination) ด้วยขั้นตอนสแกนตัวเลข แหล่งอ้างอิง เงื่อนไขเวลา และข้อยกเว้นก่อนกดส่งงาน",
+    "steps_markdown": "1. แยกตัวเลข วันที่ ชื่อบุคคล และคำอ้างอิงทางกฎหมายหรือการแพทย์ออกมาตรวจเทียบกับต้นฉบับจริงทุกจุด\n2. เปิดคลิกลิงก์หรือค้นหาชื่อหนังสือ/บทความที่ AI อ้างเองเสมอ ห้ามคัดลอก DOI หรือ URL ไปวางต่อโดยไม่เช็ก\n3. อ่านหาคำสรุปเกินจริง เช่น ทั้งหมด, เสมอ, ไม่มีข้อเสีย แล้วตรวจว่ามีข้อยกเว้นสำคัญที่ AI ตัดตกไปหรือไม่\n4. รับผิดชอบต่อข้อความสุดท้ายด้วยตนเองเสมอเหมือนเป็นคนร่างตั้งแต่บรรทัดแรก",
+    "best_for": "ทุกคนที่ใช้ AI สรุปรายงาน หาข้อมูลวิชาการ ร่างข้อเสนอ หรือเตรียมสไลด์ให้ผู้บริหารและลูกค้า",
+    "limitations": "เพิ่มเวลาตรวจ 3-10 นาทีต่อชิ้นงาน แต่คุ้มกว่าการเสียความน่าเชื่อถือจากข้อมูลผิดในภายหลัง",
+    "niche_tag_slugs": ["writer-notes", "group-work", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.4,
+      "reviewCount": 13,
+      "workedCount": 12,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 7, "workedCount": 7, "avgPracticality": 4.8, "avgEase": 4.4 },
+        { "nicheTagSlug": "group-work", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Checklist Manifesto: How to Get Things Right",
+        "authors": "Atul Gawande",
+        "publication_year": 2009,
+        "source_name": "Metropolitan Books",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายว่าเช็กลิสต์สั้นๆ ช่วยดักข้อผิดพลาดพื้นฐานได้แม้ในงานที่ผู้เชี่ยวชาญทำประจำ"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000042",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "แยก Browser Profile ระหว่างบัญชีงาน ส่วนตัว และบัญชีทดสอบระบบ",
+    "summary": "สร้างโปรไฟล์เบราว์เซอร์คนละหน้าต่างพร้อมธีมสีต่างกัน แยกบุ๊กมาร์ก คุกกี้ และประวัติเข้าสู่ระบบให้ขาดจากกัน ลดพลาดส่งไฟล์ผิดบัญชี",
+    "steps_markdown": "1. เปิดเมนูโปรไฟล์ใน Chrome หรือ Edge แล้วเพิ่มโปรไฟล์แยกตามบทบาท เช่น Work, Personal และ Test\n2. ตั้งสีขอบหน้าต่างคนละสีชัดเจน เช่น น้ำเงินเข้มสำหรับงาน เทาหรือเขียวอ่อนสำหรับส่วนตัว\n3. ปักหมุดเว็บสำคัญเฉพาะบทบาทนั้นไว้ในแต่ละโปรไฟล์ และแยกส่วนขยายเฉพาะงานที่จำเป็น\n4. ปิดหน้าต่างโปรไฟล์ส่วนตัวทิ้งระหว่างเวลางานเพื่อลดแท็บและแจ้งเตือนปะปน",
+    "best_for": "คนมีหลายบัญชีอีเมล ฟรีแลนซ์หลายลูกค้า หรือนักพัฒนาที่ต้องสลับบัญชีแอดมินกับบัญชีผู้ใช้ทดสอบ",
+    "limitations": "กินแรมเพิ่มเล็กน้อยหากเปิดหลายโปรไฟล์พร้อมกัน และต้องตั้งค่าส่วนขยายที่ต้องการใช้ซ้ำแยกแต่ละโปรไฟล์",
+    "niche_tag_slugs": ["beginner", "frequent-switch", "hands-on"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.4,
+      "reviewCount": 41,
+      "workedCount": 36,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 21, "workedCount": 19, "avgPracticality": 4.6, "avgEase": 4.5 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.5, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การแยกสภาพแวดล้อมคุกกี้และบุ๊กมาร์กด้วยโปรไฟล์เบราว์เซอร์สำหรับงานหลายบัญชี",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยลดปัญหาแชร์หน้าจอแล้วเผลอเห็นบุ๊กมาร์กหรือแจ้งเตือนบัญชีส่วนตัวระหว่างประชุม"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000043",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "เปลี่ยนชื่อไฟล์ชุดใหญ่พร้อมกันด้วยสคริปต์หรือเครื่องมือ Batch Rename",
+    "summary": "แทนการกด F2 แก้ทีละไฟล์นับร้อย ให้ใช้ PowerRename หรือคำสั่งสั้นๆ แทนที่ข้อความ เติมเลขลำดับ และดูตัวอย่างก่อนกดยืนยันจริง",
+    "steps_markdown": "1. สำรองโฟลเดอร์ชุดไฟล์สำคัญไว้ก่อนหนึ่งชุดเสมอหากเป็นไฟล์ลูกค้าหรือต้นฉบับ\n2. เปิดเครื่องมือ Batch Rename เช่น PowerToys PowerRename บน Windows หรือ Finder Rename บน macOS\n3. ตั้งกฎค้นหาและแทนที่คำ เติมวันที่นำหน้า หรือใส่เลขลำดับแบบมีศูนย์นำหน้า (01, 02, 03)\n4. ตรวจดูคอลัมน์ตัวอย่างผลลัพธ์ (Preview) ให้ครบทุกบรรทัดก่อนกด Rename จริง",
+    "best_for": "ช่างภาพ กราฟิก ธุรการ และนักวิเคราะห์ที่ต้องจัดรูปภาพ รายงาน หรือไฟล์ออกส่งจำนวนมาก",
+    "limitations": "หากตั้งเงื่อนไขแทนที่คำหรือ Regular Expression ผิดโดยไม่เช็กตัวอย่างอาจทำให้ชื่อไฟล์ชนกันหรือสูญเสียลำดับเดิม",
+    "niche_tag_slugs": ["hands-on", "short-time", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.2,
+      "reviewCount": 8,
+      "workedCount": 7,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "ขั้นตอนเปลี่ยนชื่อไฟล์จำนวนมากอย่างปลอดภัยด้วยการตรวจ Preview และสำรองข้อมูล",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "บันทึกการทดลองใช้งาน",
+        "url": null,
+        "doi": null,
+        "notes": "ลดเวลาจัดไฟล์หลักร้อยรายการจากหลายสิบนาทีให้เหลือไม่ถึงหนึ่งนาที"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000044",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "เปิดใช้ Clipboard History Manager เรียกดูข้อความและลิงก์ที่คัดลอกย้อนหลัง",
+    "summary": "กด Win+V เพื่อเปิดประวัติสิ่งที่คัดลอกไว้ล่าสุดหลายรายการและปักหมุดข้อความใช้บ่อย เลิกเสียเวลาสลับหน้าต่างก๊อปวางทีละช่อง",
+    "steps_markdown": "1. เปิด Settings ระบบปฏิบัติการแล้วเปิดฟีเจอร์ Clipboard History (บน Windows กด Win+V ครั้งแรกเพื่อเปิดใช้)\n2. คัดลอกข้อมูลหลายรายการจากต้นทางต่อเนื่องกันรวดเดียวโดยไม่ต้องสลับหน้าต่างไปวางทีละรอบ\n3. ไปที่ฟอร์มหรือเอกสารปลายทาง แล้วกด Win+V เพื่อเลือกวางแต่ละรายการลงช่องที่ตรงกัน\n4. ปักหมุดข้อความใช้ซ้ำที่ไม่มีข้อมูลอ่อนไหว เช่น ลิงก์นัดหมาย หรือรูปแบบตาราง แล้วกดล้างประวัติเมื่อคัดลอกข้อมูลสำคัญเสร็จ",
+    "best_for": "งานกรอกฟอร์ม เตรียมเอกสาร ย้ายข้อมูลระหว่างเว็บ และคนใช้โน้ตบุ๊กจอเดียว",
+    "limitations": "ต้องระวังไม่คัดลอกรหัสผ่าน คีย์ลับ หรือเปิดซิงก์ประวัติข้ามอุปกรณ์บนเครื่องส่วนรวม",
+    "niche_tag_slugs": ["beginner", "short-time", "frequent-switch"],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.7,
+      "reviewCount": 27,
+      "workedCount": 24,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 14, "workedCount": 13, "avgPracticality": 4.4, "avgEase": 4.8 },
+        { "nicheTagSlug": "short-time", "reviewCount": 10, "workedCount": 9, "avgPracticality": 4.3, "avgEase": 4.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การลดการสลับหน้าต่างซ้ำซ้อนด้วยประวัติคลิปบอร์ดในตัวระบบปฏิบัติการ",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "ควรปิดการซิงก์คลาวด์และล้างประวัติทันทีหากเผลอคัดลอกโทเคนหรือข้อมูลส่วนตัว"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000045",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "เขียนคู่มือขั้นตอนทำงาน (SOP) แบบ Markdown สั้นกระชับสำหรับงานทำซ้ำ",
+    "summary": "จดขั้นตอนงานที่ทำประจำไม่เกินหนึ่งหน้ากระดาษในไฟล์ข้อความธรรมดา ช่วยให้งานส่งมอบต่อได้ทันทีและลดการลืมขั้นตอนจุกจิก",
+    "steps_markdown": "1. เลือกงานที่คุณต้องทำซ้ำเกินเดือนละครั้งหรือกำลังจะส่งต่อให้เพื่อนร่วมงานช่วยทำ\n2. เปิดไฟล์ Markdown แล้วใส่ 4 ส่วนสั้นๆ: เป้าหมาย / ข้อมูลที่ต้องเตรียม / ขั้นตอนข้อละหนึ่งบรรทัด / วิธีเช็กว่าเสร็จถูกต้อง\n3. ลงมือทำจริงตามที่เขียนแล้วให้คนที่ไม่เคยทำลองทำตามหนึ่งรอบเพื่อจับจุดที่อธิบายตกหล่น\n4. เก็บไว้ในโฟลเดอร์กลางที่ทีมค้นหาเจอและอัปเดตทุกครั้งที่เปลี่ยนเครื่องมือ",
+    "best_for": "เจ้าของงานเล็ก หัวหน้าทีม และสายปฏิบัติการที่เบื่อต้องคอยสอนขั้นตอนเดิมซ้ำทุกเดือน",
+    "limitations": "ต้องใช้เวลาจดคู่กับตอนลงมือทำครั้งแรกและจะล้าสมัยเร็วหากไม่มีเจ้าของคอยอัปเดต",
+    "niche_tag_slugs": ["writer-notes", "group-work"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 3.4,
+      "reviewCount": 20,
+      "workedCount": 16,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 13, "workedCount": 11, "avgPracticality": 4.4, "avgEase": 3.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Work the System",
+        "authors": "Sam Carpenter",
+        "publication_year": 2008,
+        "source_name": "Greenleaf Book Group",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายการจัดทำขั้นตอนปฏิบัติงานมาตรฐานเพื่อให้งานทำซ้ำมีคุณภาพคงที่โดยไม่ต้องพึ่งคนเดียว"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000046",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "ออกแบบ Workflow อัตโนมัติแบบ Trigger–Action ลดการคัดลอกข้อมูลข้ามแอป",
+    "summary": "เชื่อมเหตุการณ์ต้นทาง (เช่น มีคนส่งฟอร์ม) เข้ากับการทำงานปลายทาง (เช่น เพิ่มแถวตารางและแจ้งเตือนแชต) โดยเริ่มจากขั้นตอนง่ายสุดหนึ่งเส้นก่อน",
+    "steps_markdown": "1. วาดแผนภาพสั้นๆ 3 ช่อง: จุดเริ่มต้น (Trigger) / เงื่อนไขกรอง / การกระทำปลายทาง (Action)\n2. เลือกงานซ้ำที่ไม่ซับซ้อนมาเริ่มเพียง 1 เส้น เช่น ฟอร์มลงทะเบียนเข้าตารางแล้วแจ้งเข้าห้องทีม\n3. ทดสอบด้วยข้อมูลสมมติให้ครบกรณีปกติและกรณีกรอกไม่ครบก่อนเปิดใช้งานจริง\n4. ตั้งการแจ้งเตือนเมื่อรันล้มเหลวและตรวจสิทธิ์การเข้าถึงแอปให้แคบที่สุดเท่าที่จำเป็น",
+    "best_for": "ทีมงานขนาดเล็ก นักการตลาด และคนดูแลข้อมูลที่ต้องย้ายข้อมูลซ้ำข้ามฟอร์ม ชีต และแชตทุกวัน",
+    "limitations": "หากกระบวนการต้นทางยังไม่นิ่งหรือผูกขั้นตอนต่อกันมากเกินไป ระบบอัตโนมัติอาจสร้างความผิดพลาดแบบกระจายไว",
+    "niche_tag_slugs": ["hands-on", "group-work"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 3.1,
+      "reviewCount": 24,
+      "workedCount": 18,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 16, "workedCount": 12, "avgPracticality": 4.4, "avgEase": 3.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "แนวคิดเริ่มต้นสร้างงานอัตโนมัติเส้นเดี่ยวพร้อมการตรวจสอบกรณีข้อมูลผิดรูปแบบ",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "ควรทำให้ขั้นตอนมือเสถียรก่อนนำมาต่อเป็นงานอัตโนมัติเสมอ"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000047",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "ทำเช็กลิสต์มาตรฐานก่อนมอบหมายงานเพื่อลดการถามกลับและงานแก้วน",
+    "summary": "แนบข้อมูลครบ 5 ข้อทุกครั้งที่ส่งงานต่อ ได้แก่ เป้าหมาย หน้าตาผลลัพธ์เสร็จสมบูรณ์ ไฟล์อ้างอิง ข้อห้าม และวันส่งมอบ",
+    "steps_markdown": "1. เขียนประโยคสรุปเป้าหมาย 1 บรรทัดว่างานนี้ทำไปเพื่อช่วยใครหรือแก้ปัญหาอะไร\n2. ระบุนิยามคำว่าเสร็จ (Definition of Done) เช่น ฟอร์แมตไฟล์ ขนาด จำนวน หรือเกณฑ์ตรวจรับ\n3. แนบตัวอย่างงานเก่าหรือไฟล์อ้างอิงที่จำเป็นครบในข้อความเดียว\n4. ปิดท้ายด้วยวันส่งจริงและรอบตรวจร่างแรก เพื่อให้แก้ทิศทางได้ไวก่อนทำเสร็จทั้งหมด",
+    "best_for": "หัวหน้าทีม รุ่นพี่ที่ดูแลน้องฝึกงาน หรือลูกค้าที่จ้างงานฟรีแลนซ์แล้วมักได้งานไม่ตรงใจ",
+    "limitations": "ต้องสละเวลาคิดให้ชัดเพิ่ม 5 นาทีก่อนสั่งงาน ซึ่งอาจรู้สึกช้ากว่าพิมพ์สั่งสั้นๆ ตอนรีบ",
+    "niche_tag_slugs": ["group-work", "writer-notes"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 3.9,
+      "reviewCount": 22,
+      "workedCount": 18,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 17, "workedCount": 14, "avgPracticality": 4.4, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Checklist Manifesto: How to Get Things Right",
+        "authors": "Atul Gawande",
+        "publication_year": 2009,
+        "source_name": "Metropolitan Books",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการสื่อสารรายการตรวจสอบที่ชัดเจนก่อนลงมือทำงานที่มีหลายคนเกี่ยวข้อง"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000048",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "ใช้ AI ช่วยวิจารณ์จุดอ่อนในร่างงานแรกแบบ Reverse Critique",
+    "summary": "แทนการให้ AI เขียนให้ทั้งหมด ให้คุณร่างโครงเองก่อนแล้วสั่งให้สวมบทคนวิจารณ์จับช่องโหว่ ข้อโต้แย้ง และประเด็นที่ขาดหาย",
+    "steps_markdown": "1. เขียนร่างข้อเสนอ รายงาน หรือสไลด์เวอร์ชันแรกจากความคิดของตัวเอง (ตัดข้อมูลลับออกก่อนส่ง)\n2. ส่งร่างให้ AI พร้อมคำสั่งให้สวมบทผู้อ่านสายสงสัยหรือผู้ตัดสินใจที่มีเวลาน้อย\n3. ถามหาเฉพาะจุดอ่อน 3 ข้อ คำถามที่อาจถูกซักกลับ และประโยคที่ยังกำกวมเกินไป\n4. เลือกแก้เฉพาะข้อที่สมเหตุสมผลและยังคงน้ำเสียงกับข้อเท็จจริงที่คุณตรวจสอบเองได้",
+    "best_for": "ผู้เตรียมนำเสนองาน เขียนบทความวิชาการ หรือส่งข้อเสนอสำคัญที่อยากเห็นมุมมองแย้งก่อนส่งจริง",
+    "limitations": "AI บางครั้งชื่นชมเกินจริงหรือตั้งข้อสังเกตปลีกย่อย จึงต้องสั่งให้เน้นจุดอ่อนสำคัญและใช้ดุลยพินิจคัดกรอง",
+    "niche_tag_slugs": ["writer-notes", "solo-learner", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.1,
+      "reviewCount": 26,
+      "workedCount": 21,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.4, "avgEase": 4.2 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.1, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Co-Intelligence: Living and Working with AI",
+        "authors": "Ethan Mollick",
+        "publication_year": 2024,
+        "source_name": "Portfolio",
+        "url": null,
+        "doi": null,
+        "notes": "นำเสนอการใช้ AI เป็นคู่คิดวิพากษ์งานร่างเพื่อเสริมมุมมองมากกว่ายกงานทั้งชิ้นให้ทำแทน"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000049",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "ฝึกคีย์ลัด 3 ปุ่มต่อสัปดาห์แทนการจำ Cheat Sheet ทั้งแผ่นในวันเดียว",
+    "summary": "เลือกคีย์ลัดเฉพาะการกระทำที่คุณใช้เมาส์คลิกบ่อยที่สุดแค่ 3 ปุ่มมาเขียนแปะขอบจอ ฝึกจนติดนิ้วแล้วค่อยเปลี่ยนชุดใหม่สัปดาห์ถัดไป",
+    "steps_markdown": "1. สังเกตการทำงานหนึ่งชั่วโมงว่าคุณเลื่อนเมาส์ไปคลิกคำสั่งเดิมๆ ข้อไหนบ่อยที่สุด 3 อันดับแรก\n2. เขียนคีย์ลัดทั้ง 3 ปุ่มตัวใหญ่บนโพสต์อิทใบเล็กแล้วแปะไว้ข้างขอบจอล่าง\n3. ทุกครั้งที่มือกำลังจะเอื้อมไปหาเมาส์เพื่อคลิกคำสั่งนั้น ให้บังคับลองกดคีย์ลัดก่อน\n4. เมื่อกดได้โดยไม่มองกระดาษครบหนึ่งสัปดาห์ ให้เปลี่ยนโพสต์อิทเป็นชุดใหม่ 3 ปุ่ม",
+    "best_for": "คนที่เคยเซฟแผ่นรวมคีย์ลัดไว้เต็มเครื่องแต่สุดท้ายก็ยังใช้แค่ Ctrl+C และ Ctrl+V",
+    "limitations": "ช่วง 2-3 วันแรกอาจรู้สึกช้ากว่าคลิกเมาส์เล็กน้อยและคีย์ลัดบางชุดต่างกันระหว่าง Windows กับ macOS",
+    "niche_tag_slugs": ["beginner", "hands-on", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.3,
+      "avgEase": 3.9,
+      "reviewCount": 14,
+      "workedCount": 8,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 8, "workedCount": 5, "avgPracticality": 3.4, "avgEase": 4.0 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 6, "workedCount": 3, "avgPracticality": 3.2, "avgEase": 3.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การทยอยฝึกคีย์ลัดทีละสามปุ่มในโปรแกรมแก้ไขโค้ดและสเปรดชีตประจำวัน",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์ทำงานจริง",
+        "url": null,
+        "doi": null,
+        "notes": "การฝึกจำนวนน้อยแต่ทำซ้ำจริงจำติดกล้ามเนื้อได้ดีกว่าการอ่านตารางสรุปทั้งหน้า"
+      }
+    ]
+  },
+  {
+    "id": "03000000-0000-4000-8000-000000000050",
+    "category_slug": "work-tech",
+    "topic_slug": "ai-productivity",
+    "title": "จำกัดงานที่กำลังทำพร้อมกันบน Kanban ด้วยกฎ WIP Limit ไม่เกิน 2 ใบ",
+    "summary": "ตั้งกฎอนุญาตให้งานอยู่ในคอลัมน์กำลังทำได้แค่ 2 ใบต่อคน เพื่อบังคับให้ปิดงานเดิมให้เสร็จก่อนดึงงานใหม่มาเปิดค้างเพิ่ม",
+    "steps_markdown": "1. วาดบอร์ด 3 คอลัมน์ง่ายๆ: รอทำ (To Do) / กำลังทำ (Doing) / เสร็จแล้ว (Done)\n2. เขียนเลขกำกับหัวคอลัมน์ Doing ว่าจำกัดไม่เกิน 2 การ์ดต่อคน\n3. หากต้องการเริ่มงานชิ้นที่ 3 ต้องเลือกปิดงานเก่าให้เสร็จหรือย้ายกลับ To Do ก่อนหนึ่งใบ\n4. เช็กคอขวดทุกสัปดาห์ว่างานมักไปติดรอใครหรือขั้นตอนไหนเพื่อแก้จุดนั้นก่อนเพิ่มงานใหม่",
+    "best_for": "คนที่ชอบรับงานพร้อมกัน 6-7 อย่างจนค้างคาเกือบเสร็จทั้งหมดแต่ไม่มีสักงานที่ส่งมอบได้จริง",
+    "limitations": "ต้องอาศัยความกล้าในการต่อรองลำดับความสำคัญกับผู้มอบหมายงานเมื่อมีงานแทรกเร่งด่วนเข้ามาพร้อมกัน",
+    "niche_tag_slugs": ["visual-learner", "frequent-switch", "group-work"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 3.7,
+      "reviewCount": 26,
+      "workedCount": 21,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 15, "workedCount": 12, "avgPracticality": 4.6, "avgEase": 3.8 },
+        { "nicheTagSlug": "group-work", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.4, "avgEase": 3.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Personal Kanban: Mapping Work | Navigating Life",
+        "authors": "Jim Benson & Tonianne DeMaria Barry",
+        "publication_year": 2011,
+        "source_name": "Modus Cooperandi Press",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายกฎหลักสองข้อคือทำให้เห็นงานทั้งหมดและจำกัดงานที่ทำพร้อมกันเพื่อเพิ่มอัตราปิดงานจริง"
+      }
+    ]
+  }
+]

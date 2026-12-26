@@ -306,7 +306,9 @@ export function ExploreBoard() {
 
   const [posts, setPosts] = useState<RankedPostItem[]>([]);
   const [total, setTotal] = useState<number>(0);
+  const [hasMore, setHasMore] = useState<boolean>(false);
   const [loading, setLoading] = useState<boolean>(true);
+  const [loadingMore, setLoadingMore] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
 
   // Keep state aligned when clicking category/topic links inside cards
@@ -340,43 +342,71 @@ export function ExploreBoard() {
     return filtered.filter((t) => t.category_id === cat.id);
   }, [topics, categories, categorySlug]);
 
-  const fetchPosts = useCallback(async () => {
-    setLoading(true);
-    setError(null);
-    const params = new URLSearchParams();
-    params.set("sort", sort);
-    if (categorySlug) params.set("category", categorySlug);
-    if (topicSlug) params.set("topic", topicSlug);
-    if (nicheTagSlug) params.set("niche", nicheTagSlug);
-    if (hasResearchOnly) params.set("hasResearch", "1");
-    if (debouncedQuery) params.set("q", debouncedQuery);
-    params.set("limit", "40");
+  const PAGE_SIZE = 24;
 
-    const res = await apiFetch<PostsListPayload | RankedPostItem[]>(
-      `/api/posts?${params.toString()}`,
-    );
+  const fetchPosts = useCallback(
+    async (offset = 0, append = false) => {
+      if (append) {
+        setLoadingMore(true);
+      } else {
+        setLoading(true);
+      }
+      setError(null);
+      const params = new URLSearchParams();
+      params.set("sort", sort);
+      if (categorySlug) params.set("category", categorySlug);
+      if (topicSlug) params.set("topic", topicSlug);
+      if (nicheTagSlug) params.set("niche", nicheTagSlug);
+      if (hasResearchOnly) params.set("hasResearch", "1");
+      if (debouncedQuery) params.set("q", debouncedQuery);
+      params.set("limit", String(PAGE_SIZE));
+      params.set("offset", String(offset));
 
-    if (!res.ok || !res.data) {
-      setError(res.error || "ไม่สามารถโหลดรายการทริกได้ในขณะนี้");
-      setPosts([]);
-      setTotal(0);
+      const res = await apiFetch<PostsListPayload | RankedPostItem[]>(
+        `/api/posts?${params.toString()}`,
+      );
+
+      if (!res.ok || !res.data) {
+        setError(res.error || "ไม่สามารถโหลดรายการทริกได้ในขณะนี้");
+        if (!append) {
+          setPosts([]);
+          setTotal(0);
+          setHasMore(false);
+        }
+        setLoading(false);
+        setLoadingMore(false);
+        return;
+      }
+
+      if (Array.isArray(res.data)) {
+        const list = res.data;
+        setPosts((prev) => {
+          if (!append) return list;
+          const seen = new Set(prev.map((item) => item.id));
+          return [...prev, ...list.filter((item) => !seen.has(item.id))];
+        });
+        setTotal(list.length);
+        setHasMore(false);
+      } else {
+        const items = Array.isArray(res.data.items) ? res.data.items : [];
+        const totalCount =
+          typeof res.data.total === "number" ? res.data.total : items.length;
+        setPosts((prev) => {
+          if (!append) return items;
+          const seen = new Set(prev.map((item) => item.id));
+          return [...prev, ...items.filter((item) => !seen.has(item.id))];
+        });
+        setTotal(totalCount);
+        setHasMore(offset + items.length < totalCount);
+      }
       setLoading(false);
-      return;
-    }
-
-    if (Array.isArray(res.data)) {
-      setPosts(res.data);
-      setTotal(res.data.length);
-    } else {
-      const items = Array.isArray(res.data.items) ? res.data.items : [];
-      setPosts(items);
-      setTotal(typeof res.data.total === "number" ? res.data.total : items.length);
-    }
-    setLoading(false);
-  }, [sort, categorySlug, topicSlug, nicheTagSlug, hasResearchOnly, debouncedQuery]);
+      setLoadingMore(false);
+    },
+    [sort, categorySlug, topicSlug, nicheTagSlug, hasResearchOnly, debouncedQuery],
+  );
 
   useEffect(() => {
-    void fetchPosts();
+    void fetchPosts(0, false);
   }, [fetchPosts]);
 
   const handleCategoryChange = (slug: string) => {
@@ -693,6 +723,23 @@ export function ExploreBoard() {
                 activeNicheSlug={nicheTagSlug}
               />
             ))}
+            {hasMore && (
+              <div className="flex flex-col items-center gap-2 pt-4">
+                <button
+                  type="button"
+                  onClick={() => void fetchPosts(posts.length, true)}
+                  disabled={loadingMore}
+                  className="tw-btn-secondary px-6"
+                >
+                  {loadingMore
+                    ? "กำลังโหลดเพิ่มเติม..."
+                    : `โหลดเพิ่มเติม (เหลืออีก ${Math.max(0, total - posts.length)} ทริก)`}
+                </button>
+                <p className="text-xs text-ink-muted tabular-nums-mono">
+                  แสดง {posts.length} จาก {total} ทริก
+                </p>
+              </div>
+            )}
           </div>
         )}
       </section>

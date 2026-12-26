@@ -1,0 +1,1548 @@
+[
+  {
+    "id": "06000000-0000-4000-8000-000000000001",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Shadowing วันละ 10 นาที เลียนเสียงตามคลิปเจ้าของภาษาแบบเหลื่อมจังหวะ",
+    "summary": "ฝึกพูดตามเสียงเจ้าของภาษาทันทีที่หูได้ยินโดยเหลื่อมประมาณครึ่งวินาที ช่วยเชื่อมการฟัง สำเนียง และความคล่องของกล้ามเนื้อปากไปพร้อมกัน",
+    "steps_markdown": "1. เลือกคลิปหรือพอดแคสต์ความยาว 2–3 นาทีที่ฟังเข้าใจราว 80% และมีจังหวะพูดไม่เร็วเกินไป\n2. รอบแรกเปิดฟังอย่างเดียวหนึ่งครั้งเพื่อจับใจความหลักและน้ำเสียงโดยรวมของผู้พูด\n3. รอบที่สองเปิดซับไตเติลภาษาอังกฤษและอ่านออกเสียงเบาๆ ตามเพื่อเช็กคำเชื่อมและจุดหยุดหายใจ\n4. รอบที่สามปิดซับไตเติลแล้วพูดตามให้ใกล้เคียงจังหวะสูงต่ำเดิมโดยเหลื่อมหลังเสียงต้นฉบับครึ่งวินาที\n5. ทำต่อเนื่องวันละ 10 นาทีกับคลิปเดิม 3 วันติด ก่อนค่อยเปลี่ยนไปคลิปใหม่ในสัปดาห์ถัดไป",
+    "best_for": "ผู้เรียนที่ฟังเข้าใจแต่พูดติดขัด กล้ามเนื้อปากยังไม่ชินจังหวะเสียงเชื่อมภาษาอังกฤษ และต้องการฝึกคนเดียวได้ทุกวัน",
+    "limitations": "ช่วยด้านสำเนียงและความลื่นไหลมาก แต่ไม่ได้ฝึกการคิดประโยคโต้ตอบเอง จึงควรฝึกคู่กับการเล่าเรื่องอิสระ",
+    "niche_tag_slugs": ["solo-learner", "short-time", "hands-on"],
+    "image_path": "/images/demo-memory.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.0,
+      "reviewCount": 56,
+      "workedCount": 51,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 24, "workedCount": 22, "avgPracticality": 4.8, "avgEase": 4.1 },
+        { "nicheTagSlug": "short-time", "reviewCount": 19, "workedCount": 17, "avgPracticality": 4.6, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Fluent Forever: How to Learn Any Language Fast and Never Forget It",
+        "authors": "Wyner, G.",
+        "publication_year": 2014,
+        "source_name": "Harmony Books",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการฝึกหูและกล้ามเนื้อปากผ่านเสียงจริงก่อนท่องกฎไวยากรณ์ซับซ้อน"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000002",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "4-3-2 Speaking Drill เล่าเรื่องเดิมซ้ำ 3 รอบโดยบีบเวลาให้สั้นลง",
+    "summary": "เล่าหัวข้อเดิมซ้ำสามครั้งโดยลดเวลาจาก 4 นาที เหลือ 3 และ 2 นาที เพื่อกดดันให้สมองดึงคำเร็วขึ้นและตัดคำฟุ่มเฟือยอัตโนมัติ",
+    "steps_markdown": "1. เลือกหัวข้อที่รู้ข้อมูลอยู่แล้ว เช่น งานอดิเรกหรือปัญหาที่เพิ่งแก้ได้ แล้วจับเวลา 4 นาที\n2. รอบที่ 1 พูดเล่าเรื่องนั้นให้ครบที่สุดโดยห้ามหยุดแก้ไขไวยากรณ์กลางประโยค\n3. พักหายใจ 30 วินาทีโดยไม่เขียนสคริปต์ใหม่ แล้วจับเวลา 3 นาทีเล่าเรื่องเดิมให้กระชับขึ้น\n4. รอบที่ 3 ลดเวลาเหลือ 2 นาที เลือกเฉพาะแก่นสำคัญและคำที่ลื่นปากที่สุดจากสองรอบแรก\n5. หลังจบทั้งชุด จดคำศัพท์เพียง 2–3 คำที่รู้สึกนึกไม่ออกระหว่างพูดเพื่อนำไปค้นเพิ่ม",
+    "best_for": "คนที่พูดช้า คิดนานระหว่างประโยค หรือต้องเตรียมพูดสอบและสัมภาษณ์งานแบบเวลาจำกัด",
+    "limitations": "ในรอบแรกอาจรู้สึกกดดันหรือวนประโยคเดิมถ้าเลือกหัวข้อที่ไม่มีความรู้พื้นฐานมาก่อน",
+    "niche_tag_slugs": ["short-time", "solo-learner", "exam-sprint", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 3.8,
+      "reviewCount": 11,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 6, "workedCount": 6, "avgPracticality": 4.8, "avgEase": 3.9 },
+        { "nicheTagSlug": "short-time", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Teaching ESL/EFL Listening and Speaking",
+        "authors": "Nation, I. S. P., & Newton, J.",
+        "publication_year": 2009,
+        "source_name": "Routledge",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายโครงสร้างกิจกรรม 4/3/2 เพื่อพัฒนาความคล่องในการพูดภายใต้แรงกดดันเวลาแบบพอดี"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000003",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Self-Talk พากย์กิจวัตรตัวเองเป็นภาษาอังกฤษสั้นๆ ตลอดวัน",
+    "summary": "เปลี่ยนเวลาล้างจาน เดินทาง หรือแต่งตัวให้เป็นสนามฝึกพูด โดยบรรยายสิ่งที่กำลังทำและแผนถัดไปแบบประโยคง่ายๆ ไม่ต้องกลัวผิด",
+    "steps_markdown": "1. เริ่มจากบรรยายการกระทำปัจจุบันในบ้านด้วยประโยคสั้น เช่น I'm brewing coffee หรือ I need to pack my charger\n2. เพิ่มความซับซ้อนทีละขั้นด้วยการบอกเหตุผลหรือความรู้สึกต่ออีกหนึ่งประโยคสั้น\n3. เมื่อนึกคำของสิ่งของไม่ออก ให้อธิบายลักษณะหรือหน้าที่แทนก่อนแล้วค่อยเปิดพจนานุกรมทีหลัง\n4. เลือกช่วงประจำวันอย่างน้อย 2 ช่วง เช่น อาบน้ำกับเดินขึ้นรถ เพื่อให้เกิดความสม่ำเสมออัตโนมัติ\n5. ช่วงค่ำลองสรุปวันทั้งวันแบบอดีตกาลสั้นๆ 3 ประโยคก่อนนอน",
+    "best_for": "มือใหม่ที่ไม่มีคู่ฝึกและเขินเวลาพูดต่อหน้าคนอื่น ต้องการลดช่องว่างระหว่างความคิดกับคำพูด",
+    "limitations": "ไม่มีคนช่วยชี้จุดผิดด้านไวยากรณ์หรือสำเนียง จึงควรฟังต้นฉบับควบคู่กันเพื่อไม่ให้ติดสำนวนไทยแปลตรงตัว",
+    "niche_tag_slugs": ["solo-learner", "beginner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.7,
+      "reviewCount": 44,
+      "workedCount": 37,
+      "expertAvgPracticality": 4.2,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 18, "workedCount": 16, "avgPracticality": 4.4, "avgEase": 4.8 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 15, "workedCount": 13, "avgPracticality": 4.3, "avgEase": 4.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "แนวทางฝึกพากย์กิจวัตรประจำวันสำหรับผู้เริ่มพูดภาษาอังกฤษคนเดียว",
+        "authors": "ทีมบรรณาธิการ TrickWise",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "ได้ผลชัดเมื่อผูกเข้ากับกิจวัตรเดิมโดยไม่ตั้งเป้าความยาวเกิน 3–5 นาทีต่อรอบ"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000004",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Voice-Note Diary อัดเสียงไดอารีภาษาอังกฤษวันละ 60 วินาที",
+    "summary": "บันทึกเรื่องเด่นหนึ่งเรื่องของวันลงแอปอัดเสียงในมือถือแค่ 1 นาที เพื่อสร้างวินัยการพูดจริงและเก็บหลักฐานพัฒนาการไว้ย้อนฟัง",
+    "steps_markdown": "1. เปิดแอปอัดเสียงพื้นฐานในมือถือและตั้งชื่อโฟลเดอร์แยกตามเดือนสำหรับไฟล์ 60 วินาที\n2. กำหนดโครงง่ายๆ 3 ส่วน: เกิดอะไรขึ้นวันนี้ รู้สึกอย่างไร และพรุ่งนี้จะทำอะไรต่อ\n3. กดอัดแล้วพูดต่อเนื่องจนครบ 60 วินาทีโดยห้ามกดลบและเริ่มอัดใหม่ถ้าพูดสะดุด\n4. ฟังทวนทันที 1 รอบ แล้วจดเฉพาะจุดที่พูดติดหรืออยากเปลี่ยนคำให้เป็นธรรมชาติมากขึ้น 1 จุด\n5. บันทึกประโยคที่ปรับแล้วลงโน้ตสั้นๆ เพื่อหยิบมาใช้จริงในวันถัดไป",
+    "best_for": "คนเวลาน้อยที่อยากเห็นหลักฐานความก้าวหน้าของตัวเองแบบชัดเจนและฝึกได้จากมือถือเครื่องเดียว",
+    "limitations": "ช่วงสัปดาห์แรกหลายคนอาจไม่ชอบเสียงตัวเองจนเลิกอัดก่อน จึงควรโฟกัสที่ความต่อเนื่องมากกว่าความเพราะ",
+    "niche_tag_slugs": ["short-time", "solo-learner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.5,
+      "reviewCount": 38,
+      "workedCount": 33,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.5, "avgEase": 4.6 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.4, "avgEase": 4.5 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000005",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Sentence Mining เก็บประโยคและ Collocation จากบริบทที่เจอจริง",
+    "summary": "แทนที่จะจดคำศัพท์เดี่ยวๆ ให้เก็บทั้งประโยคสั้นพร้อมกลุ่มคำที่ใช้คู่กันจากซีรีส์หรือบทความที่คุณอ่านแล้วนำไปแต่งประโยคของตัวเอง",
+    "steps_markdown": "1. เวลาดูคลิปหรืออ่านข่าวแล้วเจอวลีที่อยากพูดได้เอง ให้คัดเฉพาะประโยคที่มีความยาวไม่เกิน 12 คำ\n2. ขีดเส้นใต้กลุ่มคำที่ใช้คู่กัน (Collocation) เช่น make a decision หรือ heavy traffic ไม่ใช่แยกคำเดี่ยว\n3. เขียนประโยคใหม่โดยเปลี่ยนประธานหรือสถานการณ์ให้ตรงกับชีวิตจริงของตัวเอง 1 ประโยค\n4. อ่านออกเสียงประโยคที่แต่งเอง 3 รอบโดยปิดหน้าต้นฉบับเพื่อเช็กว่าปากจำจังหวะได้\n5. จำกัดเก็บแค่วันละ 3–5 ประโยค เพื่อไม่ให้กองจนไม่เคยกลับมาทบทวน",
+    "best_for": "สายเขียนและสรุปที่อยากเปลี่ยนคลังคำในหัวให้เป็นคำพูดที่เจ้าของภาษาใช้คู่กันจริง",
+    "limitations": "ต้องอาศัยวินัยคัดเฉพาะคำที่ใช้บ่อย มิฉะนั้นจะกลายเป็นสมุดจดคำแปลยาวเหยียดที่ไม่ได้นำไปพูด",
+    "niche_tag_slugs": ["writer-notes", "solo-learner"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 3.6,
+      "reviewCount": 26,
+      "workedCount": 22,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.6, "avgEase": 3.8 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.3, "avgEase": 3.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Lexical Approach",
+        "authors": "Lewis, M.",
+        "publication_year": 1993,
+        "source_name": "Language Teaching Publications",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายเหตุผลที่ภาษาธรรมชาติถูกจัดเก็บและเรียกใช้เป็นกลุ่มคำมากกว่าคำเดี่ยวแยกจากไวยากรณ์"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000006",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Think-in-English Micro-Labels ติดป้ายคำศัพท์และกริยาในห้องทำงาน",
+    "summary": "เปลี่ยนการแปลภาษาไทยเป็นอังกฤษในใจด้วยการมองสิ่งรอบตัวแล้วนึกเป็นคำอังกฤษคู่กับคำกริยาสั้นๆ เช่น unplug the kettle หรือ wipe the desk",
+    "steps_markdown": "1. เลือกพื้นที่ที่อยู่ประจำวัน เช่น โต๊ะทำงานหรือมุมครัว แล้วกวาดตามองของ 5 ชิ้นที่จับบ่อยที่สุด\n2. นึกชื่อภาษาอังกฤษของของชิ้นนั้นทันทีโดยไม่แปลคำไทยคั่นกลาง หากไม่รู้ให้เปิดดูภาพประกอบแทนคำแปล\n3. จับคู่สิ่งของกับคำกริยาที่ใช้จริงหนึ่งคำ เช่น adjust the lamp หรือ rinse the mug\n4. พูดหรือคิดวลีสั้นนั้นซ้ำทุกครั้งที่มือแตะของชิ้นนั้นจริงตลอดสัปดาห์\n5. พอคล่องแล้วค่อยย้ายไปมุมใหม่หรือขยับเป็นประโยคเปรียบเทียบสองชิ้นรอบตัว",
+    "best_for": "ผู้เริ่มต้นและสายภาพที่มักแปลทีละคำจากไทยเป็นอังกฤษก่อนพูด ทำให้จังหวะสนทนาช้า",
+    "limitations": "ครอบคลุมเฉพาะคำศัพท์รูปธรรมรอบตัว ไม่ช่วยเรื่องการอธิบายความคิดนามธรรมหรือการโต้เถียงเชิงลึก",
+    "niche_tag_slugs": ["visual-learner", "beginner", "frequent-switch"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.5,
+      "avgEase": 4.6,
+      "reviewCount": 29,
+      "workedCount": 20,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 13, "workedCount": 10, "avgPracticality": 3.8, "avgEase": 4.6 },
+        { "nicheTagSlug": "beginner", "reviewCount": 12, "workedCount": 9, "avgPracticality": 3.6, "avgEase": 4.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Fluent Forever: How to Learn Any Language Fast and Never Forget It",
+        "authors": "Wyner, G.",
+        "publication_year": 2014,
+        "source_name": "Harmony Books",
+        "url": null,
+        "doi": null,
+        "notes": "แนะนำให้ผูกคำศัพท์เข้ากับภาพและการรับรู้จริงแทนการพึ่งคู่คำแปลภาษาแม่"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000007",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Mirror Pronunciation Check ซ้อมดูตำแหน่งปากและลิ้นหน้ากระจก",
+    "summary": "ตรวจเสียงที่คนไทยมักออกคลาดเคลื่อน เช่น /v/, /θ/, /l/ และ /r/ หน้ากระจกเพื่อจับตำแหน่งริมฝีปากและลิ้นด้วยตาของตัวเอง",
+    "steps_markdown": "1. เลือกคู่เสียงที่มักถูกฟังผิดเพียง 1 เสียงต่อรอบ เช่น เสียง /v/ เทียบกับ /w/ หรือ /θ/ เทียบกับ /t/\n2. เปิดคลิปสาธิตการวางปากจากครูสอนออกเสียงเพื่อสังเกตว่าฟันบนแตะริมฝีปากล่างหรือลิ้นยื่นแค่ไหน\n3. ยืนหน้ากระจกแล้วออกเสียงช้าๆ 10 ครั้งพร้อมสังเกตว่าขยับปากตรงตามแบบหรือไม่\n4. นำเสียงนั้นไปฝึกในคำจริง 5 คำและประโยคสั้นที่มีคำเหล่านั้นติดกัน\n5. อัดเสียงเทียบกับก่อนฝึกเพื่อเช็กว่าการขยับปากเปลี่ยนแล้วเสียงชัดขึ้นจริงหรือไม่",
+    "best_for": "ผู้เรียนที่อยากแก้คำเฉพาะที่คนต่างชาติมักฟังไม่ออกหรือออกเสียงซ้ำบ่อยๆ",
+    "limitations": "ถ้าไม่ฟังต้นฉบับเทียบหรือไม่มีคนทัก อาจขยับปากได้ใกล้เคียงแต่ยังคุมลมหรือความก้องของเส้นเสียงผิดอยู่",
+    "niche_tag_slugs": ["visual-learner", "hands-on", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.6,
+      "avgEase": 3.8,
+      "reviewCount": 19,
+      "workedCount": 13,
+      "expertAvgPracticality": 3.8,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 10, "workedCount": 8, "avgPracticality": 3.9, "avgEase": 4.0 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 8, "workedCount": 6, "avgPracticality": 3.7, "avgEase": 3.8 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000008",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Minimal-Pairs Listening Drill แยกคู่เสียงคล้ายกันก่อนฝึกพูดออกเสียง",
+    "summary": "ฝึกฟังคู่คำที่ต่างกันเพียงเสียงเดียว เช่น ship กับ sheep หรือ light กับ right เพื่อจูนหูให้แยกออกก่อนสั่งปากให้ออกเสียงตาม",
+    "steps_markdown": "1. เลือกคู่เสียงที่เป็นปัญหาหลักของตัวเอง 1 ชุด เช่น /ɪ/ กับ /iː/ หรือ /l/ กับ /r/ รวมราว 10 คู่คำ\n2. ฟังเสียงคำสุ่มจากพจนานุกรมหรือแอปฝึก Minimal Pairs โดยยังไม่ดูตัวสะกด\n3. ทายลงกระดาษว่าได้ยินคำไหนแล้วค่อยเฉลย นับคะแนนถูกผิดใน 20 ข้อแรก\n4. กลับไปฟังข้อที่ทายผิดซ้ำ 3 ครั้งโดยโฟกัสความยาวสระและตำแหน่งจบเสียง\n5. เมื่อฟังแยกถูกเกิน 85% จึงค่อยฝึกออกเสียงคู่คำนั้นสลับไปมาพร้อมอัดเสียงฟังเทียบ",
+    "best_for": "คนที่พูดไปแล้วชาวต่างชาติสับสนความหมายของคำที่ออกเสียงใกล้เคียงกันและอยากแก้ที่ต้นเหตุของการฟัง",
+    "limitations": "รูปแบบการฝึกค่อนข้างซ้ำและต้องใช้สมาธิสูง หากฝึกเกินวันละ 10 นาทีจะล้าและเบื่อง่าย",
+    "niche_tag_slugs": ["solo-learner", "short-time", "frequent-switch"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 3.0,
+      "reviewCount": 16,
+      "workedCount": 12,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 8, "workedCount": 6, "avgPracticality": 4.0, "avgEase": 3.2 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 7, "workedCount": 5, "avgPracticality": 3.9, "avgEase": 3.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Fluent Forever: How to Learn Any Language Fast and Never Forget It",
+        "authors": "Wyner, G.",
+        "publication_year": 2014,
+        "source_name": "Harmony Books",
+        "url": null,
+        "doi": null,
+        "notes": "ชี้ให้เห็นว่าหูที่ฝึกแยก Minimal Pairs ก่อนจะช่วยให้จำคำศัพท์และออกเสียงได้แม่นกว่ามาก"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000009",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Paraphrase-When-Stuck ฝึกอธิบายอ้อมเมื่อลืมคำศัพท์กลางวงสนทนา",
+    "summary": "แทนที่จะหยุดนิ่งเปิดดิกชันนารีเวลานึกคำไม่ออก ให้ใช้โครงอธิบายหน้าที่ ลักษณะ หรือตัวอย่างตรงข้ามเพื่อให้การสนทนาเดินต่อได้ทันที",
+    "steps_markdown": "1. ท่องโครงเปิดประโยคอธิบายอ้อมไว้ 3 แบบ: It's the thing you use to..., It's similar to..., และ It's the opposite of...\n2. เลือกคำศัพท์ทั่วไป 10 คำมาฝึกอธิบายเป็นภาษาอังกฤษโดยห้ามพูดคำนั้นตรงๆ (เหมือนเกม Taboo)\n3. จับเวลาคำละไม่เกิน 20 วินาทีเพื่อฝึกเลือกคำพื้นฐานที่เข้าใจง่ายที่สุด\n4. เมื่อเจอสถานการณ์จริงแล้วนึกคำไม่ออก ให้พูดคำอธิบายอ้อมทันทีแล้วถามกลับว่า What do you call that?\n5. จดคำที่คู่สนทนาช่วยบอกหลังจบการคุย ไม่ใช่หยุดจดกลางวง",
+    "best_for": "คนที่พูดได้บ้างแต่ชอบสะดุดหรือเงียบไปเมื่อนึกศัพท์หรูไม่ออก เหมาะมากสำหรับสอบพูดและคุยงานจริง",
+    "limitations": "ในสถานการณ์เทคนิคหรือกฎหมายยังต้องรู้ศัพท์เฉพาะที่แม่นยำ การพูดอ้อมใช้แก้ขัดได้แค่ระดับสื่อสารทั่วไป",
+    "niche_tag_slugs": ["beginner", "hands-on", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.1,
+      "reviewCount": 35,
+      "workedCount": 31,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 14, "workedCount": 13, "avgPracticality": 4.6, "avgEase": 4.2 },
+        { "nicheTagSlug": "beginner", "reviewCount": 13, "workedCount": 11, "avgPracticality": 4.4, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "กลยุทธ์เอาตัวรอดเมื่อนึกคำศัพท์ไม่ออกในการสนทนาจริงและห้องสอบพูด",
+        "authors": "ทีมบรรณาธิการ TrickWise",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยให้คะแนนความลื่นไหลไม่ตกฮวบและลดความกังวลเวลาคุยกับชาวต่างชาติ"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000010",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Phrasal-Verb Context Clusters จับกลุ่มกริยาวลีตามสถานการณ์แทนการไล่ตามตัวอักษร",
+    "summary": "จัดกลุ่ม Phrasal Verbs รอบบริบทเดียวเช่นการประชุมหรือการเดินทางครั้งละ 4–5 ตัว เพื่อลดความสับสนจากคำกริยาต้นตัวเดียวกัน",
+    "steps_markdown": "1. เลี่ยงการท่องรวมจากคำนำหน้าเดียวกัน เช่น get up, get over, get along ในวันเดียวกัน เพราะสมองมักสับสน\n2. เลือกหนึ่งสถานการณ์จริง เช่น การประชุมออนไลน์ แล้วคัด 5 วลีที่ใช้ตรงนั้น เช่น call off, bring up, wrap up, follow up, log on\n3. แต่งบทสนทนาสั้น 4 บรรทัดที่ร้อยทั้ง 5 วลีเข้าด้วยกันเป็นเรื่องเดียว\n4. อ่านออกเสียงบทสนทนานั้นสลับบทและเปลี่ยนตัวละครเพื่อย้ำความหมายตามบริบท\n5. ใช้ซ้ำในการเขียนอีเมลหรือพูดจริงภายในสัปดาห์นั้นอย่างน้อย 2 วลี",
+    "best_for": "ผู้เรียนระดับกลางที่ฟังบทสนทนาธรรมชาติแล้วติดตรงกริยาวลีที่แปลตรงตัวไม่ได้",
+    "limitations": "ต้องใช้เวลาแต่งสถานการณ์เชื่อมโยงเอง และกริยาวลีหนึ่งตัวอาจมีหลายความหมายเมื่อย้ายบริบท",
+    "niche_tag_slugs": ["writer-notes", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.8,
+      "avgEase": 2.9,
+      "reviewCount": 21,
+      "workedCount": 14,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 11, "workedCount": 8, "avgPracticality": 4.0, "avgEase": 3.1 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 8, "workedCount": 5, "avgPracticality": 3.7, "avgEase": 2.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Lexical Approach",
+        "authors": "Lewis, M.",
+        "publication_year": 1993,
+        "source_name": "Language Teaching Publications",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการเรียนคำและวลีเป็นกลุ่มตามสถานการณ์ใช้งานจริงแทนการท่องรายการแยก"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000011",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Transcript-Read-Then-Shadow อ่านบทถอดเสียงและขีดเส้นเชื่อมคำก่อนพูดตาม",
+    "summary": "เตรียมบทถอดเสียงคลิปสั้นด้วยการวงคำเชื่อมและจุดลงเสียงหนักเบาให้เห็นชัดก่อนเข้าสู่รอบ Shadowing เพื่อแก้ปัญหาลิ้นพัน",
+    "steps_markdown": "1. นำสคริปต์ของคลิปความยาว 1–2 นาทีมาเปิดอ่านเงียบๆ และเช็กคำที่ไม่รู้จักความหมายให้ครบก่อน\n2. ฟังคลิปพร้อมขีดสัญลักษณ์โยงระหว่างคำที่ออกเสียงต่อเนื่องกัน เช่น want to เป็น gonna หรือ pick it up\n3. ใส่เครื่องหมายทับ (/) ตรงจุดที่ผู้พูดหยุดหายใจ และขีดเส้นใต้คำที่เน้นเสียงดังชัด\n4. อ่านออกเสียงตามสคริปต์ที่ทำเครื่องหมายไว้เอง 1 รอบโดยยังไม่เปิดเสียง\n5. เปิดเสียงคลิปแล้วทำ Shadowing ตามทันทีโดยลดการมองสคริปต์ลงเรื่อยๆ",
+    "best_for": "สายภาพและสายเขียนที่รู้สึกว่า Shadowing แบบเปล่าๆ เร็วเกินไปจนพูดตามไม่ทัน",
+    "limitations": "ต้องใช้เวลาเตรียมมาร์กบทเพิ่มเติมราว 5–10 นาทีต่อคลิป จึงไม่เหมาะเวลาต้องการฝึกด่วนแบบไม่ต้องเตรียมตัว",
+    "niche_tag_slugs": ["visual-learner", "writer-notes", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 3.5,
+      "reviewCount": 9,
+      "workedCount": 8,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.8, "avgEase": 3.8 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.6, "avgEase": 3.6 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000012",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Slow-to-Fast Audio Ladder ไต่ระดับความเร็วเสียง 0.75x สู่ 1.25x ก่อนพูดจริง",
+    "summary": "ปรับสปีดคลิปฝึกฟังพูดทีละขั้นเพื่อคลายปมการออกเสียงที่ความเร็วช้า จากนั้นเร่งเกินจริงเล็กน้อยให้จังหวะปกติฟังง่ายขึ้น",
+    "steps_markdown": "1. เริ่มเล่นประโยคที่พูดไม่ทันที่ความเร็ว 0.75x เพื่อจับพยัญชนะท้ายและคำสั้นๆ ที่มักหลุดหาย\n2. ฝึกพูดตามที่ 0.75x จนลิ้นไม่สะดุดและไม่ข้ามเสียงลงท้ายของคำ\n3. ขยับขึ้นมาที่ 1.0x พูดตามให้ได้สองรอบต่อเนื่องโดยรักษาความชัดเจนเท่าเดิม\n4. ทดลองเปิดฟังที่ 1.25x หนึ่งรอบเพื่อกระตุ้นให้หูคุ้นกับความเร็วที่สูงกว่าจริง\n5. ปิดท้ายด้วยการย้อนกลับมาพูดที่ 1.0x จะรู้สึกว่าความเร็วปกติมีช่องว่างให้หายใจมากขึ้น",
+    "best_for": "ผู้เรียนที่รู้สึกว่าเจ้าของภาษาพูดรัวเกินไปและมักข้ามคำเชื่อมระหว่างพูดตาม",
+    "limitations": "การชะลอเสียงต่ำกว่า 0.75x ในบางแอปจะทำให้ระดับเสียงเพี้ยนจนฟังไม่เป็นธรรมชาติ",
+    "niche_tag_slugs": ["beginner", "solo-learner", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 4.4,
+      "reviewCount": 24,
+      "workedCount": 19,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.2, "avgEase": 4.5 },
+        { "nicheTagSlug": "short-time", "reviewCount": 9, "workedCount": 7, "avgPracticality": 3.9, "avgEase": 4.4 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000013",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Chunk Memorization จำเป็นก้อนวลีสำเร็จรูปแทนการต่อคำทีละตัว",
+    "summary": "สะสมก้อนประโยคที่ใช้เปิดเรื่อง เชื่อมเหตุผล หรือซื้อเวลาคิด เช่น To be honest หรือ The tricky part is เพื่อลดภาระสมองตอนพูดสด",
+    "steps_markdown": "1. คัดแยกสถานการณ์ที่ต้องพูดบ่อย เช่น เห็นด้วย ไม่เห็นด้วย ขยายความ หรือขอเวลาคิด\n2. เลือกก้อนวลีสำเร็จรูปหมวดละ 3 ก้อน เช่น What I mean is..., That makes sense, Let me think about that\n3. ฝึกพูดก้อนวลีเหล่านั้นรวมเป็นจังหวะเดียวจนไม่ต้องหยุดคิดแกรมมาร์ข้างใน\n4. นำไปจับคู่กับตอนท้ายที่เปลี่ยนไปเรื่อยๆ เช่น The tricky part is [budget / timing / communication]\n5. ท้าตัวเองให้แทรกก้อนวลีที่เลือกอย่างน้อย 2 ก้อนในบทสนทนาจริงหรือบันทึกเสียงวันนั้น",
+    "best_for": "คนที่รู้ศัพท์เยอะแต่พูดตะกุกตะกักเพราะมัวแต่ประกอบคำทีละตัวตามกฎไวยากรณ์",
+    "limitations": "หากใช้ก้อนวลีเดิมซ้ำเกินไปหรือใช้ผิดระดับความเป็นทางการ บทสนทนาอาจฟังดูแข็งเหมือนท่องสคริปต์",
+    "niche_tag_slugs": ["short-time", "beginner", "exam-sprint"],
+    "image_path": "/images/demo-memory.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.4,
+      "reviewCount": 49,
+      "workedCount": 44,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 20, "workedCount": 18, "avgPracticality": 4.7, "avgEase": 4.5 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 15, "workedCount": 14, "avgPracticality": 4.6, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Lexical Approach",
+        "authors": "Lewis, M.",
+        "publication_year": 1993,
+        "source_name": "Language Teaching Publications",
+        "url": null,
+        "doi": null,
+        "notes": "กรอบแนวคิดหลักว่าความคล่องเกิดจากการดึง chunks ที่ประกอบสำเร็จแล้วมาปรับใช้"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000014",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Record-and-Fix One Filler Word อัดเสียงแล้วตามแก้คำติดปากทีละคำเดียว",
+    "summary": "แทนที่จะแก้ข้อผิดพลาดสิบจุดพร้อมกัน ให้เลือกคำติดปากเพียงหนึ่งคำเช่น um หรือ like แล้วฝึกอัดเสียงเพื่อลดจำนวนครั้งจนเหลือศูนย์",
+    "steps_markdown": "1. อัดเสียงตอบคำถามปลายเปิด 2 นาที แล้วเปิดฟังพร้อมขีดรอยนับคำติดปากที่หลุดออกมามากที่สุด\n2. เลือกเป้าหมายเดียวสำหรับสัปดาห์นั้น เช่น ลดคำว่า um หรือ you know โดยยังไม่สนใจข้อผิดพลาดอื่น\n3. อัดเสียงตอบคำถามเดิมอีกรอบ และเปลี่ยนจังหวะที่จะพูดคำติดปากเป็นการหยุดเงียบสั้นๆ 1 วินาที\n4. เปิดฟังนับจำนวนซ้ำเทียบกับรอบแรกเพื่อเห็นความแตกต่างเป็นตัวเลขจริง\n5. เมื่อลดได้เกินครึ่งในสองวันติด ค่อยสลับไปแก้คำติดปากหรือคำเชื่อมจุดถัดไป",
+    "best_for": "คนที่พูดได้คล่องพอสมควรแล้วแต่อยากฟังดูมั่นใจ ชัดเจน และเป็นมืออาชีพขึ้นเวลาคุยงานหรือสัมภาษณ์",
+    "limitations": "ต้องอาศัยความอดทนในการย้อนฟังเสียงตัวเองซ้ำหลายรอบ และอาจรู้สึกฝืนในช่วงแรกของการหยุดเงียบ",
+    "niche_tag_slugs": ["solo-learner", "hands-on", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 3.7,
+      "reviewCount": 8,
+      "workedCount": 7,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.6, "avgEase": 3.8 },
+        { "nicheTagSlug": "short-time", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 3.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การลดคำติดปากแบบโฟกัสทีละตัวจากการซ้อมบันทึกเสียงรายสัปดาห์",
+        "authors": "ทีมบรรณาธิการ TrickWise",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "การคุมเป้าหมายเดียวช่วยให้สมองจับสัญญาณก่อนหลุดคำติดปากได้เร็วกว่าการแก้หลายจุดพร้อมกัน"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000015",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Language-Exchange Structured Prompts เตรียมการ์ดคำถามก่อนนัดคุยแลกเปลี่ยนภาษา",
+    "summary": "แก้ปัญหาคุยแลกเปลี่ยนภาษาแล้วจบที่ How are you ด้วยการตกลงหัวข้อและชุดคำถามชวนเล่าเรื่องก่อนเริ่มคอลเสมอ",
+    "steps_markdown": "1. ตกลงกติกากับคู่ฝึกให้ชัด เช่น 15 นาทีแรกภาษาอังกฤษล้วน และ 15 นาทีหลังภาษาไทยล้วน\n2. ส่งลิสต์คำถาม 3 ข้อล่วงหน้า 1 วัน โดยเลือกคำถามที่ต้องยกตัวอย่างหรือแสดงความเห็น ไม่ใช่คำถามตอบได้แค่ Yes/No\n3. กำหนดวิธีแก้คำผิดที่สบายใจทั้งสองฝ่าย เช่น ห้ามขัดกลางประโยค แต่พิมพ์คำที่ดีกว่าลงแชตไว้ทบทวนท้ายรอบ\n4. ปิดท้ายด้วยการผลัดกันสรุปสิ่งที่ได้เรียนใหม่จากคู่สนทนาคนละ 1 นาที\n5. บันทึกคำศัพท์หรือสำนวนที่ได้จากการคุย 3 คำทันทีหลังวางสาย",
+    "best_for": "คนที่ชอบเรียนรู้ผ่านการพูดคุยกับคนจริงและอยากให้เวลาแลกเปลี่ยนภาษามีประสิทธิภาพมากกว่าคุยเรื่อยเปื่อย",
+    "limitations": "ต้องใช้เวลาหาคู่ฝึกที่มีระดับใกล้เคียงกันและมีวินัยรักษาเวลาสม่ำเสมอ",
+    "niche_tag_slugs": ["group-work", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 3.4,
+      "reviewCount": 27,
+      "workedCount": 21,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 16, "workedCount": 13, "avgPracticality": 4.4, "avgEase": 3.6 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 11, "workedCount": 9, "avgPracticality": 4.1, "avgEase": 3.3 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000016",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Role-Play Everyday Scenarios จำลองบทสนทนาที่ต้องเจอจริงสลับทั้งสองบทบาท",
+    "summary": "ซ้อมสถานการณ์เฉพาะหน้าเช่นสั่งอาหาร คุยเรื่องงาน หรือต่อรองเวลา โดยพูดสลับทั้งฝั่งตัวเองและฝั่งตรงข้ามเพื่อเตรียมรับคำตอบหลายแบบ",
+    "steps_markdown": "1. เลือกสถานการณ์ที่คุณมีโอกาสเจอจริงภายในเดือนนี้ 1 เรื่อง เช่น ขอเลื่อนนัดประชุมหรือเช็กอินโรงแรม\n2. ลิสต์จุดเปลี่ยนที่เป็นไปได้ 2–3 แบบ เช่น อีกฝ่ายไม่ว่างหรือขอข้อมูลเพิ่มเติม\n3. พูดเปิดบทสนทนาในบทตัวเองแล้วเปลี่ยนน้ำเสียงหรือขยับเก้าอี้เพื่อตอบกลับในบทอีกฝ่าย\n4. ซ้อมวนซ้ำ 2 รอบ โดยรอบที่สองบังคับให้ฝั่งตรงข้ามถามคำถามที่ตอบยากขึ้น\n5. จดประโยคสุภาพที่ใช้แก้สถานการณ์เฉพาะหน้าไว้ 2–3 ประโยคเพื่อหยิบใช้จริงได้ทันที",
+    "best_for": "คนทำงานหรือนักเดินทางที่ต้องการความมั่นใจเฉพาะสถานการณ์และชอบลงมือซ้อมเหมือนจริง",
+    "limitations": "การเล่นสองบทคนเดียวอาจเดาคำถามล่วงหน้าได้ง่าย จึงยังต่างจากจังหวะไม่คาดคิดเวลาเจอคนจริง",
+    "niche_tag_slugs": ["hands-on", "solo-learner", "group-work"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 3.9,
+      "reviewCount": 34,
+      "workedCount": 29,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 15, "workedCount": 13, "avgPracticality": 4.4, "avgEase": 4.0 },
+        { "nicheTagSlug": "group-work", "reviewCount": 10, "workedCount": 9, "avgPracticality": 4.5, "avgEase": 4.1 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000017",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Repeat-After-Podcast Pause Drill กดหยุดทุกจบประโยคแล้วพูดทวนด้วยความหมายเดียวกัน",
+    "summary": "ฟังพอดแคสต์ทีละประโยคแล้วกดพักเพื่อพูดเลียนแบบหรือดัดแปลงโครงสร้างประโยคนั้นทันที ช่วยให้สมองฝึกประมวลผลและเปล่งเสียงทันควัน",
+    "steps_markdown": "1. เลือกพอดแคสต์ที่ผู้จัดพูดชัดเจนและประโยคไม่ยาวซับซ้อนเกินไป เช่น รายการข่าวสั้นหรือบทสัมภาษณ์\n2. เปิดฟังจนจบหนึ่งประโยคหรือหนึ่งช่วงความคิดแล้วกดหยุดทันที\n3. พูดทวนประโยคนั้นออกเสียงดังโดยพยายามรักษาความหมายและน้ำเสียงหลักไว้ให้ครบ\n4. ในรอบถัดไปลองเปลี่ยนคำนามหรือกริยา 1 คำในประโยคนั้นให้กลายเป็นประโยคของคุณเอง\n5. ทำแค่ช่วง 5 นาทีของตอนเดิมเพื่อไม่ให้เหนื่อยจนหลุดโฟกัสระหว่างตอนยาว",
+    "best_for": "คนที่ไม่มีจังหวะทำ Shadowing แบบไหลตามต่อเนื่อง และชอบหยุดคิดทวนเป็นช่วงสั้นๆ ระหว่างเดินทาง",
+    "limitations": "ต้องคอยกดหยุดและเล่นบ่อยๆ จึงไม่เหมาะกับช่วงขับรถหรือทำกิจกรรมที่มือไม่ว่าง",
+    "niche_tag_slugs": ["short-time", "solo-learner", "frequent-switch"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.1,
+      "avgEase": 4.2,
+      "reviewCount": 22,
+      "workedCount": 18,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 11, "workedCount": 9, "avgPracticality": 4.2, "avgEase": 4.3 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 8, "workedCount": 6, "avgPracticality": 4.0, "avgEase": 4.1 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000018",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Bilingual Subtitle Fade-Out ลดการพึ่งซับไทย 3 ขั้นในคลิปเดิม",
+    "summary": "ดูวิดีโอสั้นตอนเดิมสามรอบโดยค่อยๆ ถอดซับไทยเหลือซับอังกฤษ แล้วปิดซับทั้งหมด เพื่อเปลี่ยนการดูบันเทิงให้เป็นทักษะการฟังพูดจริง",
+    "steps_markdown": "1. เลือกฉากซีรีส์หรือคลิปสั้นยาว 3–5 นาทีที่มีบทสนทนาในชีวิตประจำวันชัด\n2. รอบที่ 1 ดูพร้อมซับไทยหรือสองภาษาเพื่อเข้าใจบริบทและอารมณ์ของตัวละครทั้งหมด\n3. รอบที่ 2 เปลี่ยนเป็นซับภาษาอังกฤษล้วนแล้วพูดตามประโยคสั้นที่คุณรู้สึกว่าหยิบไปใช้ได้จริง 3 ประโยค\n4. รอบที่ 3 ปิดซับทั้งหมดแล้วโฟกัสเฉพาะน้ำเสียง สีหน้า และจังหวะการตอบโต้ของตัวละคร\n5. จดประโยคที่จำติดหูได้หลังดูจบโดยไม่ต้องจดทุกคำ",
+    "best_for": "ผู้เรียนสายภาพที่ชอบดูซีรีส์หรือ YouTube อยู่แล้ว และอยากเลิกนิสัยอ่านซับไทยตลอดเวลา",
+    "limitations": "ถ้าเลือกคลิปยาวเกิน 10 นาทีจะเสียเวลามากในการดูซ้ำสามรอบและมักยอมแพ้ก่อนรอบปิดซับ",
+    "niche_tag_slugs": ["visual-learner", "beginner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.5,
+      "reviewCount": 52,
+      "workedCount": 44,
+      "expertAvgPracticality": 3.9,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 22, "workedCount": 19, "avgPracticality": 4.4, "avgEase": 4.6 },
+        { "nicheTagSlug": "beginner", "reviewCount": 19, "workedCount": 16, "avgPracticality": 4.1, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "สรุปการฝึกดูฉากเดิมแบบไล่ระดับซับไตเติลเพื่อลดการแปลภาษาไทย",
+        "authors": "ทีมบรรณาธิการ TrickWise",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "ควรจำกัดเฉพาะฉากสั้น 3–5 นาทีเพื่อให้ดูซ้ำครบสามรอบได้จริงในมื้อเดียว"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000019",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Picture-Description 1-Minute Sprint สุ่มเปิดรูปภาพแล้วบรรยายแข่งจับเวลา 1 นาที",
+    "summary": "เปิดรูปภาพใดก็ได้ในแกลเลอรีแล้วบรรยายสิ่งที่เห็นตามลำดับจากภาพรวมสู่รายละเอียดในเวลา 1 นาที เพื่อฝึกแต่งประโยคสดแบบไม่ต้องคิดเรื่อง",
+    "steps_markdown": "1. สุ่มเปิดรูปถ่ายหนึ่งใบในมือถือ เช่น รูปอาหาร ถนน หรือโต๊ะทำงาน โดยไม่เตรียมบทล่วงหน้า\n2. ตั้งเวลา 60 วินาที แล้วพูดเริ่มจากภาพรวมว่านี่คือสถานที่หรือช่วงเวลาไหน\n3. ไล่รายละเอียดด้วยคำบอกตำแหน่งง่ายๆ เช่น in the foreground, on the left, behind the table\n4. เติมการคาดเดาหรือความรู้สึกสั้นๆ ใน 15 วินาทีสุดท้าย เช่น It looks like..., I think they are...\n5. สลับไปอีกรูปทันทีเมื่อเสียงเตือนดัง เพื่อฝึกปรับตัวกับหัวข้อหลากหลาย",
+    "best_for": "สายภาพ ผู้เตรียมสอบพูดที่มักมีพาร์ตบรรยายรูป และคนที่ไม่รู้จะเริ่มพูดเรื่องอะไรเวลาฝึกคนเดียว",
+    "limitations": "วนอยู่กับรูปประโยคบรรยายสภาพ (Present Continuous) เป็นหลัก จึงต้องฝึกแบบเล่าเรื่องอดีตหรือแสดงความเห็นเสริมด้วย",
+    "niche_tag_slugs": ["visual-learner", "exam-sprint", "short-time", "solo-learner"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.3,
+      "reviewCount": 10,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 6, "workedCount": 6, "avgPracticality": 4.7, "avgEase": 4.5 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.6, "avgEase": 4.2 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000020",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Question-First Small Talk Templates เตรียมคำถามเปิดและคำถามต่อยอด 3 ชุด",
+    "summary": "ลดอาการเดดแอร์เวลาคุยทักทายชาวต่างชาติด้วยการเตรียมสูตรถามปลายเปิดแล้วต่อด้วยคำถามตามรายละเอียดที่อีกฝ่ายเพิ่งพูด",
+    "steps_markdown": "1. เตรียมคำถามเปิดบทสนทนาที่ง่ายและเป็นธรรมชาติ 3 แบบ เช่น How's your week going so far? หรือ What brought you here today?\n2. ฝึกฟังคำสำคัญ 1 คำจากคำตอบของอีกฝ่าย เช่น โปรเจกต์ กีฬา หรือทริปท่องเที่ยว\n3. ตอบสนองสั้นๆ ด้วยความสนใจหนึ่งประโยคก่อนถามต่อยอดด้วย How did that start? หรือ What was the best part?\n4. ทบทวนคำถามเหล่านี้ไว้ก่อนเข้างานเน็ตเวิร์กกิงหรือประชุมออนไลน์ที่ต้องรอกลุ่มเข้าห้อง\n5. เลี่ยงคำถามส่วนตัวเกินไปหรือคำถามที่ตอบได้แค่คำเดียวอย่าง Yes/No",
+    "best_for": "คนทำงานและผู้เรียนที่ขี้อายหรือไม่รู้จะต่อบทสนทนาภาษาอังกฤษอย่างไรหลังทักทายเสร็จ",
+    "limitations": "เน้นการประคองช่วงเริ่มต้นเท่านั้น หากอีกฝ่ายชวนลงลึกในหัวข้อเฉพาะก็ยังต้องอาศัยความเข้าใจเนื้อหาจริง",
+    "niche_tag_slugs": ["group-work", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.1,
+      "avgEase": 4.4,
+      "reviewCount": 25,
+      "workedCount": 21,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.2, "avgEase": 4.5 },
+        { "nicheTagSlug": "beginner", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.1, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Quick and Easy Way to Effective Speaking",
+        "authors": "Carnegie, D.",
+        "publication_year": 1962,
+        "source_name": "Pocket Books",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นหลักการฟังและถามคำถามที่เปิดพื้นที่ให้คู่สนทนาเล่าเรื่องของตัวเอง"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000021",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Intonation Contour Tracing ลากเส้นทำนองเสียงสูงต่ำบนประโยคก่อนฝึกพูด",
+    "summary": "แก้สำเนียงโมโนโทนแบบภาษาไทยด้วยการวาดเส้นคลื่นสูงต่ำเหนือประโยคภาษาอังกฤษเพื่อเห็นจังหวะยกเสียงและกดเสียงลงท้ายชัดเจน",
+    "steps_markdown": "1. เลือกประโยคสั้น 4–5 ประโยคที่รวมทั้งประโยคบอกเล่า คำถาม Yes/No และคำถาม Wh-\n2. ฟังเสียงต้นฉบับแล้วลากเส้นโค้งขึ้นลงด้วยปากกาเหนือแต่ละคำตามระดับเสียงที่ได้ยินจริง\n3. สังเกตจุดจบประโยค เช่น คำถาม Yes/No มักยกเสียงขึ้น ส่วนบอกเล่าและคำถาม Wh- มักกดเสียงลง\n4. ฝึกพูดตามโดยขยับมือวาดคลื่นกลางอากาศไปพร้อมกับเสียงเพื่อเชื่อมร่างกายเข้ากับทำนอง\n5. อัดเสียงประโยคเดียวกันเทียบก่อนและหลังลากเส้นเพื่อเช็กความแตกต่างของความเป็นธรรมชาติ",
+    "best_for": "ผู้เรียนที่ออกเสียงแต่ละคำถูกหมดแล้วแต่ฟังดูเรียบแข็งหรือแสดงความรู้สึกไม่ชัด",
+    "limitations": "ต้องใช้สายตาและหูจับรายละเอียดมากกว่าปกติ จึงไม่เหมาะเป็นวิธีแรกสำหรับผู้ที่ยังไม่คล่องคำศัพท์พื้นฐาน",
+    "niche_tag_slugs": ["visual-learner", "hands-on", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 3.4,
+      "reviewCount": 7,
+      "workedCount": 6,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.7, "avgEase": 3.6 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 3, "workedCount": 3, "avgPracticality": 4.5, "avgEase": 3.4 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000022",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Daily 3-Sentence Upgrade ยกระดับประโยคธรรมดา 3 ประโยคให้ชัดและเป็นธรรมชาติขึ้น",
+    "summary": "เลือกประโยคง่ายๆ ที่ตัวเองพูดบ่อยในวันนั้นมาปรับเพิ่มคำเชื่อมหรือคำกริยาที่แม่นยำขึ้นทีละหนึ่งระดับแล้วพูดออกเสียงซ้ำ",
+    "steps_markdown": "1. ท้ายวันจดประโยคภาษาอังกฤษพื้นฐานที่คุณพูดหรือคิดจริง 3 ประโยค เช่น The meeting was good\n2. ระบุว่าอยากปรับมุมไหน เช่น เจาะจงขึ้น (productive), เชื่อมเหตุผล หรือปรับระดับให้สุภาพขึ้น\n3. เขียนเวอร์ชันที่อัปเกรดแล้วข้างๆ กัน เช่น The meeting was productive because we aligned on the deadline\n4. พูดเปรียบเทียบเวอร์ชันเดิมกับเวอร์ชันใหม่สลับกันออกเสียง 3 รอบ\n5. เลือก 1 ประโยคที่ชอบที่สุดไปใช้แทนประโยคเก่าในการคุยงานวันถัดไป",
+    "best_for": "สายเขียนและคนทำงานที่ติดใช้คำเดิมอย่าง good, bad, very, big ซ้ำๆ ตลอดเวลา",
+    "limitations": "ต้องระวังไม่ปรับให้หรูหรือซับซ้อนเกินบริบทพูดจริง จนฟังดูเหมือนภาษาเขียนในเรียงความ",
+    "niche_tag_slugs": ["writer-notes", "short-time", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 4.0,
+      "reviewCount": 18,
+      "workedCount": 14,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.1, "avgEase": 4.2 },
+        { "nicheTagSlug": "short-time", "reviewCount": 7, "workedCount": 5, "avgPracticality": 3.8, "avgEase": 4.0 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000023",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Read-Aloud Rhythm Practice อ่านออกเสียงบทความสั้นโดยคุมจังหวะหยุดหายใจตามเครื่องหมาย",
+    "summary": "ฝึกอ่านข่าวหรือบทความสั้นออกเสียงดังโดยเว้นวรรคตามลูกน้ำและจุดจบประโยค เพื่อฝึกจังหวะการควบคุมลมและเน้นคำเนื้อหาสำคัญ",
+    "steps_markdown": "1. เลือกย่อหน้าสั้น 100–150 คำจากบทความที่คุณเข้าใจเนื้อหาอยู่แล้ว ไม่เลือกบทความวิชาการหนักๆ\n2. อ่านกวาดตาหนึ่งรอบแล้วขีดเครื่องหมายหยุดสั้นตรงลูกน้ำ และหยุดเต็มตรงจุดจบประโยค\n3. อ่านออกเสียงด้วยความเร็วช้ากว่าปกติ 10% พร้อมออกเสียงลงท้ายพยัญชนะอย่างชัดเจน\n4. รอบที่สองลดการก้มมองกระดาษโดยลองเงยหน้าพูดครึ่งประโยคท้ายเหมือนอ่านข่าวให้คนฟัง\n5. ฝึกวันละหนึ่งย่อหน้าก็พอและสังเกตว่ารอบท้ายหายใจทันและเสียงนิ่งขึ้นหรือไม่",
+    "best_for": "ผู้เรียนที่ออกเสียงในใจได้ชัดแต่พอพูดดังๆ แล้วลมหมด หายใจผิดจังหวะ หรือพูดรัวติดกัน",
+    "limitations": "เน้นการคุมจังหวะและการออกเสียงจากตัวหนังสือ จึงยังไม่ช่วยฝึกการคิดคำพูดสดเองแบบไม่มีสคริปต์",
+    "niche_tag_slugs": ["solo-learner", "beginner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.4,
+      "avgEase": 4.3,
+      "reviewCount": 23,
+      "workedCount": 16,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 11, "workedCount": 8, "avgPracticality": 3.6, "avgEase": 4.4 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 9, "workedCount": 6, "avgPracticality": 3.4, "avgEase": 4.3 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000024",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Pronunciation Stress Marking ทำสัญลักษณ์พยางค์เน้นและคำสำคัญในประโยคที่พูดผิดบ่อย",
+    "summary": "มาร์กจุดลงเสียงหนัก (Word Stress) ในคำหลายพยางค์และคำเน้นความหมาย (Sentence Stress) ก่อนซ้อมเพื่อแก้ปัญหาชาวต่างชาติฟังไม่เข้าใจ",
+    "steps_markdown": "1. รวบรวมคำที่พูดไปแล้วมักต้องพูดซ้ำ 5–10 คำ เช่น comfortable, develop, photograph, photography\n2. เช็กเสียงจากพจนานุกรมออนไลน์แล้วเขียนตัวพิมพ์ใหญ่ตรงพยางค์ที่เน้น เช่น de-VEL-op และ pho-TOG-ra-phy\n3. นำคำนั้นไปใส่ในประโยคจริงแล้วขีดเส้นใต้เฉพาะคำที่แบกความหมายหลัก (คำนาม กริยา คุณศัพท์)\n4. ฝึกพูดโดยกดเสียงให้ชัดและยาวตรงพยางค์ใหญ่ ส่วนพยางค์ที่เหลือให้พูดเบาและสั้นลง\n5. เช็กด้วยการออกเสียงสลับกับตัวอย่างเสียงจริงวันละ 5 นาทีจนจำจังหวะอัตโนมัติ",
+    "best_for": "คนที่มีคลังศัพท์เยอะแต่พูดแล้วคนต่างชาติจับคำไม่ออกเพราะติดการลงน้ำหนักเสียงเท่ากันทุกพยางค์แบบภาษาไทย",
+    "limitations": "ต้องใช้เวลาเช็กพจนานุกรมทีละคำและช่วงแรกต้องตั้งใจเกินธรรมชาติก่อนจะติดเป็นนิสัย",
+    "niche_tag_slugs": ["writer-notes", "visual-learner", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 2.8,
+      "reviewCount": 14,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 7, "workedCount": 5, "avgPracticality": 4.1, "avgEase": 3.0 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 6, "workedCount": 4, "avgPracticality": 4.2, "avgEase": 2.7 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000025",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Shadowing Emotions/Tone เลียนอารมณ์ น้ำเสียง และจังหวะขำหรือจริงจังจากฉากสั้น",
+    "summary": "ยกระดับจากการเลียนคำพูดเป็นการจำลองน้ำเสียงดีใจ ผิดหวัง ประหลาดใจ หรือเห็นใจ เพื่อให้เสียงพูดมีชีวิตและสื่อความหมายครบ",
+    "steps_markdown": "1. เลือกบทพูดสั้น 30–60 วินาทีที่มีอารมณ์ชัด เช่น ฉากตื่นเต้น ฉากขอโทษ หรือทอล์กโชว์ที่มีจังหวะมุก\n2. ฟังโดยไม่ดูข้อความและสังเกตว่าระดับเสียง ความเร็ว และจังหวะหยุดเปลี่ยนไปอย่างไรตามอารมณ์\n3. พูดตามโดยอนุญาตให้ตัวเองแสดงสีหน้าและน้ำเสียงเกินจริงเล็กน้อยเหมือนนักแสดงฝึกบท\n4. เปลี่ยนมาทดลองพูดประโยคเดียว เช่น Really? หรือ Are you sure? ด้วย 3 อารมณ์ต่างกัน\n5. อัดเสียงฟังเทียบว่าคนที่ฟังโดยไม่เห็นหน้าแยกออกหรือไม่ว่าคุณกำลังรู้สึกอย่างไร",
+    "best_for": "ผู้เรียนระดับกลางขึ้นไปที่พูดคล่องแล้วแต่อยากสื่อสารอารมณ์และบุคลิกของตัวเองเป็นภาษาอังกฤษได้สมจริง",
+    "limitations": "ต้องใช้พื้นที่ส่วนตัวที่ไม่เขินคนอื่น และอาจรู้สึกแปลกประหลาดในช่วงแรกของการใส่อารมณ์ตาม",
+    "niche_tag_slugs": ["hands-on", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 3.5,
+      "reviewCount": 6,
+      "workedCount": 5,
+      "expertAvgPracticality": 4.2,
+      "expertReviewCount": 1,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 3.7 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 3, "workedCount": 3, "avgPracticality": 4.4, "avgEase": 3.6 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000026",
+    "category_slug": "language-communication",
+    "topic_slug": "english-speaking",
+    "title": "Weekly Review Voice Comparison เปิดเทียบไฟล์เสียงสัปดาห์แรกกับสัปดาห์ล่าสุด",
+    "summary": "กันอาการหมดไฟจากการฝึกพูดด้วยการตั้งวันทบทวนทุกวันอาทิตย์ ฟังไฟล์เก่าคู่ไฟล์ใหม่เพื่อวัดความเปลี่ยนแปลงที่จับต้องได้",
+    "steps_markdown": "1. เก็บไฟล์อัดเสียงตอบคำถามตั้งต้นความยาว 1 นาทีไว้เป็นไฟล์อ้างอิงในโฟลเดอร์แยก\n2. ทุกปลายสัปดาห์ ตอบคำถามเดิมด้วยเวลา 1 นาทีเท่ากันแล้วตั้งชื่อไฟล์ตามวันที่\n3. เปิดฟังไฟล์ตั้งต้นสลับกับไฟล์ล่าสุด แล้วให้คะแนนตัวเองด้านความลื่นไหล การหยุดเงียบ และความชัดเจน\n4. จดจุดที่ดีขึ้นจริง 1 อย่างเพื่อเสริมกำลังใจ และจุดที่ยังต้องฝึกเพิ่มอีก 1 อย่างสำหรับสัปดาห์หน้า\n5. ทำแบบเดิมต่อเนื่องทุก 4 สัปดาห์แล้วเปลี่ยนคำถามตั้งต้นเป็นระดับที่ยากขึ้น",
+    "best_for": "ผู้เรียนระยะยาวที่มักท้อเพราะรู้สึกว่าตัวเองไม่เก่งขึ้นแม้ฝึกมาหลายสัปดาห์แล้ว",
+    "limitations": "ต้องมีไฟล์บันทึกเสียงตั้งต้นต่อเนื่องอย่างน้อย 2–3 สัปดาห์จึงจะเริ่มเห็นความแตกต่างที่ชัด",
+    "niche_tag_slugs": ["solo-learner", "writer-notes"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.8,
+      "avgEase": 4.1,
+      "reviewCount": 15,
+      "workedCount": 11,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 9, "workedCount": 7, "avgPracticality": 3.9, "avgEase": 4.2 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 6, "workedCount": 4, "avgPracticality": 3.7, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การวัดผลความคล่องด้วยบันทึกเสียงเปรียบเทียบทุกสิ้นสัปดาห์",
+        "authors": "ทีมบรรณาธิการ TrickWise",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยยืนยันพัฒนาการจริงได้แม่นกว่าความรู้สึกและลดการล้มเลิกกลางทาง"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000027",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Rule of Three จัดกลุ่มประเด็นหลักให้เหลือเพียง 3 ข้อเพื่อให้ผู้ฟังจำได้ครบ",
+    "summary": "รวบข้อมูลสิบข้อให้เหลือสามเสาหลักที่ชัดที่สุด เพราะผู้ฟังทั่วไปจดจำโครงสร้างแบบสามส่วนได้ง่ายกว่าลิสต์ยาวต่อเนื่อง",
+    "steps_markdown": "1. เขียนทุกประเด็นที่อยากพูดลงกระดาษก่อนโดยยังไม่จัดลำดับหรือห่วงความยาว\n2. จัดกลุ่มประเด็นที่อยู่เรื่องเดียวกันเข้าด้วยกันจนบีบเหลือเพียง 3 หัวข้อใหญ่ที่ครอบคลุมที่สุด\n3. ตั้งชื่อแต่ละข้อให้สั้นไม่เกิน 5 คำและใช้โครงสร้างคำแบบขนานกันเพื่อให้จำติดหู\n4. แจ้งตัวเลขสามข้อล่วงหน้าตอนเปิดเรื่อง เช่น วันนี้เรามีสามเรื่องหลักที่อยากแชร์...\n5. ทวนทั้งสามข้อสั้นๆ อีกครั้งในสไลด์ปิดท้ายเพื่อตอกย้ำความจำก่อนเปิดถามตอบ",
+    "best_for": "งานนำเสนอทุกประเภทตั้งแต่พรีเซนต์สั้น 3 นาที ไปจนถึงรายงานโปรเจกต์ประจำไตรมาส",
+    "limitations": "ในงานเทคนิคหรือข้อบังคับทางกฎหมายที่ห้ามตกหล่นรายละเอียดปลีกย่อย ยังต้องแนบข้อมูลเต็มไว้ในภาคผนวก",
+    "niche_tag_slugs": ["beginner", "short-time", "group-work"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.6,
+      "reviewCount": 58,
+      "workedCount": 54,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 6,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 24, "workedCount": 23, "avgPracticality": 4.8, "avgEase": 4.7 },
+        { "nicheTagSlug": "group-work", "reviewCount": 18, "workedCount": 17, "avgPracticality": 4.8, "avgEase": 4.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Talk Like TED: The 9 Public-Speaking Secrets of the World's Top Minds",
+        "authors": "Gallo, C.",
+        "publication_year": 2014,
+        "source_name": "St. Martin's Press",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายเหตุผลที่โครงสร้าง Rule of Three ช่วยลดภาระความจำระยะสั้นของผู้ฟังและทำให้นำเสนอน่าติดตาม"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000028",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "1-Slide-1-Message กำหนดข้อความหลักเพียงหนึ่งเดียวต่อหนึ่งหน้าสไลด์",
+    "summary": "แก้สไลด์รกด้วยการเขียนหัวข้อเป็นประโยคข้อสรุปเดียว และยอมแยกเนื้อหาเพิ่มหน้าใหม่แทนการอัดทุกอย่างไว้ในหน้าเดียว",
+    "steps_markdown": "1. เขียนข้อสรุปที่อยากให้ผู้ฟังจำจากสไลด์นั้นลงในช่องหัวข้อแทนชื่อหัวข้อกว้างๆ เช่น ยอดผู้ใช้โต 20% หลังปรับหน้าลงทะเบียน\n2. ตัดข้อความ กราฟ หรือตารางที่ไม่สนับสนุนข้อความหลักข้อนั้นออกไปหน้าถัดไปหรือภาคผนวก\n3. เหลือพื้นที่ว่างรอบองค์ประกอบอย่างน้อย 30–40% เพื่อให้สายตาผู้ฟังโฟกัสจุดสำคัญทันที\n4. ตรวจสอบแบบห่างหน้าจอ 2 เมตรว่ายังอ่านข้อความหลักออกภายใน 3 วินาทีหรือไม่\n5. เก็บรายละเอียดเสริมทั้งหมดไว้ใน Speaker Notes หรือเอกสารแจกแยกต่างหาก",
+    "best_for": "สายภาพและคนทำสไลด์ที่มักโดนทักว่าตัวหนังสือเยอะจนคนฟังก้มอ่านเองแทนการฟังคนพูด",
+    "limitations": "จำนวนหน้าสไลด์จะมากขึ้น ทำให้ต้องซ้อมจังหวะเปลี่ยนหน้าให้ลื่นและไม่เหมาะกับไฟล์ที่ต้องส่งให้ผู้บริหารอ่านเองโดยไม่มีคนบรรยาย",
+    "niche_tag_slugs": ["visual-learner", "beginner", "group-work"],
+    "image_path": "/images/demo-memory.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.2,
+      "reviewCount": 54,
+      "workedCount": 49,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 25, "workedCount": 23, "avgPracticality": 4.8, "avgEase": 4.3 },
+        { "nicheTagSlug": "group-work", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.6, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Presentation Zen: Simple Ideas on Presentation Design and Delivery",
+        "authors": "Reynolds, G.",
+        "publication_year": 2008,
+        "source_name": "New Riders",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นหลักความเรียบง่าย พื้นที่ว่าง และการแยกสไลด์สำหรับบรรยายออกจากเอกสารอ่านประกอบ"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000029",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "BLUF (Bottom Line Up Front) เปิดด้วยข้อสรุปและสิ่งที่ต้องการตัดสินใจตั้งแต่ประโยคแรก",
+    "summary": "พลิกลำดับจากการปูพื้นยาวๆ มาเป็นบอกคำตอบหลักหรือข้อเสนอทันทีใน 20 วินาทีแรก แล้วค่อยกางเหตุผลสนับสนุนตามหลัง",
+    "steps_markdown": "1. เขียนประโยคสรุปเพียง 1–2 ประโยคที่ตอบว่าเรื่องนี้คืออะไรและอยากให้ผู้ฟังอนุมัติหรือรับรู้อะไร\n2. ย้ายข้อสรุปนั้นขึ้นมาไว้เป็นสไลด์หรือคำพูดเปิดแรกสุดแทนการเล่าประวัติความเป็นมา\n3. จัดเหตุผลหลักสนับสนุนไม่เกิน 3 ข้อตามหลัง เพื่อให้คนที่มีเวลาน้อยตัดสินใจได้ทันที\n4. เก็บตารางข้อมูลดิบและวิธีคำนวณไว้หลังหัวข้อหลักสำหรับผู้ที่อยากซักรายละเอียด\n5. เช็กประโยคเปิดอีกครั้งว่าถ้าต้องจบประชุมใน 1 นาที ผู้ฟังจะได้คำตอบครบหรือไม่",
+    "best_for": "การรายงานผู้บริหาร ประชุมเร่งด่วน การส่งอัปเดตงาน หรือห้องประชุมที่คนฟังมีเวลาจำกัดมาก",
+    "limitations": "อาจไม่เหมาะกับหัวข้อที่อ่อนไหวหรือข่าวร้ายที่ต้องปูบริบทและสร้างความเข้าใจร่วมก่อนสรุปผล",
+    "niche_tag_slugs": ["short-time", "group-work"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.3,
+      "reviewCount": 12,
+      "workedCount": 11,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 7, "workedCount": 7, "avgPracticality": 4.8, "avgEase": 4.4 },
+        { "nicheTagSlug": "group-work", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Pyramid Principle: Logic in Writing and Thinking",
+        "authors": "Minto, B.",
+        "publication_year": 2009,
+        "source_name": "Financial Times Prentice Hall",
+        "url": null,
+        "doi": null,
+        "notes": "กรอบการจัดโครงสร้างการสื่อสารโดยวางคำตอบหลักไว้ยอดพีระมิดก่อนแตกเหตุผลสนับสนุน"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000030",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "PREP Framework ตอบคำถามสดให้ชัดด้วยสูตร ประเด็น-เหตุผล-ตัวอย่าง-สรุปซ้ำ",
+    "summary": "จัดระเบียบคำตอบแบบฉับพลันให้ไม่หลงประเด็นด้วยการเริ่มที่คำตอบตรงๆ ให้เหตุผล ยกตัวอย่างสั้น แล้วขมวดจุดยืนเดิมปิดท้าย",
+    "steps_markdown": "1. Point: พูดจุดยืนหรือคำตอบหลักในหนึ่งประโยคแรกทันทีเมื่อถูกถาม เช่น ผมแนะนำให้เลือกแผน B ครับ\n2. Reason: บอกเหตุผลหลักที่ชัดที่สุดเพียงหนึ่งถึงสองข้อว่าทำไมจึงคิดแบบนั้น\n3. Example: ยกตัวอย่างจริงหรือตัวเลขสั้นหนึ่งชิ้นเพื่อทำให้เหตุผลจับต้องได้\n4. Point: สรุปย้ำจุดยืนเดิมอีกหนึ่งครั้งสั้นๆ เพื่อส่งสัญญาณจบคำตอบชัดเจน\n5. ซ้อมตอบคำถามรอบตัวด้วยโครง PREP ในเวลาไม่เกิน 45 วินาทีต่อข้อ",
+    "best_for": "การตอบคำถามในห้องประชุม ช่วง Q&A ท้ายพรีเซนต์ และคำถามสัมภาษณ์งานที่ไม่มีเวลาเตรียมสคริปต์",
+    "limitations": "หากฝึกใช้แบบแข็งทื่อเกินไป คำตอบอาจฟังดูเป็นบล็อกซ้ำๆ และต้องสลับให้เหมาะกับคำถามเชิงเล่าอารมณ์",
+    "niche_tag_slugs": ["short-time", "beginner", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.4,
+      "reviewCount": 41,
+      "workedCount": 37,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 18, "workedCount": 16, "avgPracticality": 4.7, "avgEase": 4.5 },
+        { "nicheTagSlug": "beginner", "reviewCount": 14, "workedCount": 13, "avgPracticality": 4.5, "avgEase": 4.4 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000031",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "STAR Storytelling เล่าผลงานและเคสปัญหาเป็นฉากด้วย สถานการณ์-โจทย์-การกระทำ-ผลลัพธ์",
+    "summary": "แปลงการเล่าประสบการณ์ที่ฟุ้งให้กลายเป็นเรื่องราวที่เห็นบทบาทชัดเจนและปิดด้วยผลลัพธ์ที่วัดได้จริงในเวลา 90 วินาที",
+    "steps_markdown": "1. Situation: ปูบริบทสั้นๆ ว่าเกิดเมื่อไรและกับใครโดยใช้ไม่เกิน 1–2 ประโยค\n2. Task: ระบุปัญหาหรือเป้าหมายเฉพาะที่คุณต้องรับผิดชอบแก้ให้ชัดเจน\n3. Action: เล่าเฉพาะขั้นตอนที่คุณลงมือทำจริงด้วยคำว่าผม/ฉันตัดสินใจ... ไม่ใช้คำว่าพวกเราอย่างเดียว\n4. Result: ปิดด้วยตัวเลข การประหยัดเวลา หรือบทเรียนที่จับต้องได้แม้ผลลัพธ์จะไม่สมบูรณ์\n5. เกลาเวลาทั้งเรื่องให้อยู่ระหว่าง 60–90 วินาทีเพื่อไม่ให้ช่วง Situation ยืดเยื้อเกินครึ่งเรื่อง",
+    "best_for": "การสัมภาษณ์งาน การนำเสนอกรณีศึกษา (Case Study) และการสรุปผลงานประจำปี",
+    "limitations": "มักเผลอใช้เวลามากเกินไปกับช่วงปูพื้นสถานการณ์จนเหลือเวลาเล่าสิ่งที่ลงมือทำและผลลัพธ์น้อยเกินไป",
+    "niche_tag_slugs": ["writer-notes", "exam-sprint", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.3,
+      "reviewCount": 47,
+      "workedCount": 42,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 20, "workedCount": 18, "avgPracticality": 4.7, "avgEase": 4.4 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 15, "workedCount": 13, "avgPracticality": 4.5, "avgEase": 4.2 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000032",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Hook-Problem-Solution-CTA วางโครง Pitch สั้นใน 4 จังหวะเพื่อพาไปสู่การตัดสินใจ",
+    "summary": "จัดลำดับงานนำเสนอเชิงโน้มน้าวให้ดึงความสนใจด้วยตะขอ ขยายปัญหาที่ผู้ฟังอินจริง เสนอทางออก และปิดด้วยคำชวนลงมือทำที่ชัดเจน",
+    "steps_markdown": "1. Hook: เปิดด้วยคำถาม สถิติชวนสะดุด หรือฉากสั้นภายใน 15 วินาทีแรกเพื่อให้คนฟังเงยหน้ามอง\n2. Problem: ชี้ผลกระทบหรือความเจ็บปวดที่กลุ่มเป้าหมายกำลังเผชิญอยู่จริงด้วยภาษาที่เขาใช้กัน\n3. Solution: เสนอทางออกเพียงแกนหลักเดียวและสาธิตวิธีทำงานแบบเข้าใจง่ายที่สุด\n4. Call to Action (CTA): ปิดท้ายด้วยหนึ่งก้าวถัดไปที่ชัดและทำได้ทันที เช่น ขอทดลองนำร่อง 2 สัปดาห์\n5. ตัดช่วงนำเสนอข้อมูลบริษัทที่ยาวเหยียดก่อนเข้าส่วน Problem ทิ้งหรือย้ายไปแนบท้าย",
+    "best_for": "การขายไอเดีย โปรเจกต์สตาร์ตอัป การแข่งขัน Pitching หรือการชวนทีมอนุมัติเครื่องมือใหม่",
+    "limitations": "ต้องเข้าใจปัญหาจริงของผู้ฟังมาก่อน ถ้าแต่งปัญหาที่ไม่ตรงกับความกังวลของห้องนั้น ทั้งโครงจะไม่เกิดแรงดึงดูด",
+    "niche_tag_slugs": ["group-work", "short-time", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 3.9,
+      "reviewCount": 30,
+      "workedCount": 25,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.5, "avgEase": 4.0 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.4, "avgEase": 3.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Resonate: Present Visual Stories that Transform Audiences",
+        "authors": "Duarte, N.",
+        "publication_year": 2010,
+        "source_name": "Wiley",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายจังหวะสลับระหว่างสิ่งที่เกิดขึ้นอยู่กับสิ่งที่อาจเป็นไปได้เพื่อสร้างแรงขับสู่การลงมือทำ"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000033",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Pause Instead of Filler Words หุบปากเงียบ 1–2 วินาทีแทนเสียง เอ่อ อ่า",
+    "summary": "เปลี่ยนช่วงเวลาคิดประโยคจากเสียงเอ่ออ่าหรือคำว่าแบบว่า ให้เป็นความเงียบสั้นๆ ที่ช่วยให้ผู้ฟังมีเวลาตามทันและผู้พูดดูนิ่งขึ้น",
+    "steps_markdown": "1. เขียนโน้ตสั้นว่าหยุดและหายใจไว้ตรงมุมกระดาษหรือสไลด์สำคัญก่อนขึ้นพูด\n2. เมื่อจบประโยคสำคัญหรือกำลังเปลี่ยนหัวข้อ ให้หุบปากสนิทแล้วนับหนึ่งถึงสองในใจ\n3. ผ่อนลมหายใจออกทางจมูกแทนการลากคำเชื่อมค้างไว้ระหว่างนึกเนื้อหา\n4. ซ้อมพูดหัวข้อเดิมสองรอบ โดยให้เพื่อนยกมือเบาๆ หรือเคาะโต๊ะทุกครั้งที่หลุดเสียงเติมคำ\n5. จำไว้ว่าความเงียบ 2 วินาทีที่ยาวนานในหัวคุณมักฟังดูเหมือนจังหวะธรรมชาติสำหรับคนดู",
+    "best_for": "ผู้พูดทุกคนที่ตื่นเต้นแล้วเผลอพูดรัวหรือเชื่อมทุกประโยคด้วยคำว่า เอ่อ อ่า คือ แบบว่า",
+    "limitations": "ในสถานการณ์ประชุมออนไลน์ที่สัญญาณเงียบสนิท ถ้าหยุดเกิน 3 วินาทีคนฟังอาจคิดว่าไมค์หลุดได้",
+    "niche_tag_slugs": ["beginner", "hands-on", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 3.8,
+      "reviewCount": 39,
+      "workedCount": 33,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 18, "workedCount": 15, "avgPracticality": 4.5, "avgEase": 3.9 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 13, "workedCount": 11, "avgPracticality": 4.6, "avgEase": 3.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Confessions of a Public Speaker",
+        "authors": "Berkun, S.",
+        "publication_year": 2009,
+        "source_name": "O'Reilly Media",
+        "url": null,
+        "doi": null,
+        "notes": "เล่าแนวทางรับมือความเงียบและคุมจังหวะหายใจจริงบนเวทีโดยไม่ต้องฝืนพูดตลอดเวลา"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000034",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "10-20-30 Slide Principle กฎจำกัด 10 สไลด์ 20 นาที และฟอนต์ไม่เล็กกว่า 30 pt",
+    "summary": "กรอบกันพลาดสุดคลาสสิกสำหรับงานนำเสนอที่บังคับให้คัดเนื้อหาเฉพาะแกนและบังคับขนาดตัวอักษรให้อ่านได้ชัดทั่วห้อง",
+    "steps_markdown": "1. กำหนดเพดานจำนวนสไลด์หลักไม่เกิน 10 หน้าก่อนเริ่มจัดวางเนื้อหา เพื่อบังคับการตัดใจ\n2. เตรียมจังหวะพูดให้จบภายใน 20 นาที แม้จะได้สล็อต 30–60 นาที เพื่อให้มีพื้นที่เหลือสำหรับถามตอบ\n3. ปรับขนาดฟอนต์เนื้อหาทุกหน้าไม่ให้เล็กกว่า 30 pt (หรือเทียบเท่าอ่านชัดจากท้ายห้องสำหรับภาษาไทย)\n4. เมื่อพบว่าตัวหนังสือล้นหน้าเพราะฟอนต์ใหญ่ ให้ตัดประโยคเหลือคำสำคัญแทนการย่อขนาดฟอนต์\n5. แยกตารางหรือข้อมูลอ้างอิงที่ต้องใช้ตัวเล็กไปไว้หลังสไลด์ Q&A แยกจากชุดหลัก",
+    "best_for": "งาน Pitch ธุรกิจ สัมมนา หรือห้องเรียนที่ผู้ฟังนั่งไกลจากจอโปรเจกเตอร์",
+    "limitations": "กับบางเนื้อหาเช่นการสอนโค้ด รายงานวิจัย หรือเดโมผลิตภัณฑ์ที่ต้องไล่หลายหน้า ตัวเลข 10 สไลด์อาจแข็งเกินไป",
+    "niche_tag_slugs": ["beginner", "visual-learner", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.5,
+      "reviewCount": 46,
+      "workedCount": 38,
+      "expertAvgPracticality": 3.8,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 21, "workedCount": 18, "avgPracticality": 4.3, "avgEase": 4.6 },
+        { "nicheTagSlug": "visual-learner", "reviewCount": 15, "workedCount": 12, "avgPracticality": 4.2, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Presentation Zen: Simple Ideas on Presentation Design and Delivery",
+        "authors": "Reynolds, G.",
+        "publication_year": 2008,
+        "source_name": "New Riders",
+        "url": null,
+        "doi": null,
+        "notes": "กล่าวถึงแนวทางจำกัดสไลด์และขนาดตัวอักษรขนาดใหญ่เพื่อป้องกันสไลด์แน่นเกินไป"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000035",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Rehearse Out Loud Standing ยืนซ้อมพูดออกเสียงจริงเหมือนยืนหน้าห้องประชุม",
+    "summary": "เปลี่ยนจากการนั่งอ่านสไลด์ในใจมาเป็นยืนพูดออกเสียงเต็มความดังพร้อมถือรีโมตหรือขวดน้ำ เพื่อจับเวลาจริงและลดอาการตื่นเวที",
+    "steps_markdown": "1. เก็บเก้าอี้ออกแล้วยืนตัวตรงห่างจากหน้าจอประมาณระยะจริงที่ต้องยืนพูดในวันงาน\n2. กดจับเวลาตั้งแต่คำทักทายแรกจนจบคำขอบคุณ โดยพูดดังเท่าระดับที่ท้ายห้องได้ยิน\n3. ห้ามหยุดแก้ไขสไลด์กลางคัน ถ้าเจอประโยคที่พูดแล้วลิ้นพันให้จดเครื่องหมายเล็กๆ ไว้แก้ทีหลังจบ\n4. ซ้อมเปลี่ยนสไลด์จริงด้วยมือข้างที่ถนัดและลองมองรอบห้องสมมติแทนการจ้องหน้าจอคอม\n5. จดเวลาที่ใช้จริงเทียบกับสล็อตที่มี หากเกินแม้ 10% ให้ตัดเนื้อหาลงทันที",
+    "best_for": "คนที่ชอบคิดว่าตัวเองพร้อมแล้วจากการอ่านสไลด์ในใจแต่พอพูดจริงกลับลืมหรือเวลาเกินทุกครั้ง",
+    "limitations": "ต้องหาห้องเงียบที่พูดเสียงดังได้โดยไม่รบกวนคนรอบข้าง และใช้พลังงานมากกว่าการซ้อมในหัว",
+    "niche_tag_slugs": ["hands-on", "solo-learner", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 3.7,
+      "reviewCount": 36,
+      "workedCount": 31,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.6, "avgEase": 3.8 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 11, "workedCount": 9, "avgPracticality": 4.5, "avgEase": 3.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Confessions of a Public Speaker",
+        "authors": "Berkun, S.",
+        "publication_year": 2009,
+        "source_name": "O'Reilly Media",
+        "url": null,
+        "doi": null,
+        "notes": "ชี้ชัดว่าการซ้อมในหัวไม่สามารถจำลองแรงตื่นเต้น จังหวะหายใจ และเวลาจริงจากการเปล่งเสียงได้"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000036",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "First-30-Seconds Memorization ท่องจำเฉพาะบทเปิด 30 วินาทีแรกให้ขึ้นใจ",
+    "summary": "แทนที่จะท่องจำทั้งสคริปต์แล้วลืมกลางคัน ให้จำแม่นแค่ 30 วินาทีแรกเพื่อข้ามช่วงตื่นเต้นสูงสุดแล้วค่อยพูดเป็นธรรมชาติต่อ",
+    "steps_markdown": "1. เขียนบทเปิด 3–4 ประโยคแรกแบบคำต่อคำรวมการทักทาย ประโยคดึงความสนใจ และหัวข้อหลัก\n2. อ่านซ้ำและยืนพูด 30 วินาทีนี้จนไม่ต้องก้มมองโน้ตเลยอย่างน้อย 8–10 รอบ\n3. เน้นจบประโยคสุดท้ายของช่วง 30 วินาทีให้เชื่อมเข้าสู่สไลด์ที่ 2 ได้อัตโนมัติ\n4. ส่วนที่เหลือของงานให้จดเป็นหัวข้อสั้นๆ (Bullet Points) ไม่ท่องคำต่อคำเพื่อให้เสียงเป็นธรรมชาติ\n5. ก่อนขึ้นเวทีหลับตาทวนแค่ 30 วินาทีแรกหนึ่งรอบเพื่อให้สมองมีจุดออกตัวที่มั่นคง",
+    "best_for": "คนที่มือสั่น เสียงสั่น หรือหัวโล่งเฉพาะ 1 นาทีแรกหลังจับไมค์",
+    "limitations": "ต้องซ้อมเชื่อมจากท่อนจำเข้าท่อนพูดสดให้เนียน เพื่อไม่ให้น้ำเสียงเปลี่ยนกะทันหันหลังวินาทีที่ 30",
+    "niche_tag_slugs": ["short-time", "beginner", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.3,
+      "reviewCount": 28,
+      "workedCount": 24,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.4, "avgEase": 4.5 },
+        { "nicheTagSlug": "short-time", "reviewCount": 10, "workedCount": 9, "avgPracticality": 4.2, "avgEase": 4.2 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000037",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Audience-First Benefit Opening เปิดเรื่องด้วยสิ่งที่ผู้ฟังจะได้ก่อนเล่าความเป็นมาของทีม",
+    "summary": "เปลี่ยนคำเปิดจาก วันนี้ทีมจะมาอัปเดตงาน เป็น จบ 10 นาทีนี้ทุกคนจะเห็นว่าลดงานซ้ำได้กี่ชั่วโมง เพื่อจับความสนใจตั้งแต่นาทีแรก",
+    "steps_markdown": "1. ตอบคำถามในใจผู้ฟังก่อนขึ้นพูดว่า เรื่องนี้เกี่ยวกับงานหรือปัญหาของฉันอย่างไร\n2. ตัดประโยคแนะนำประวัติทีมยาวๆ ออกจากสไลด์แรก ย้ายไปเหลือแค่ชื่อผู้พูดสั้นๆ หนึ่งบรรทัด\n3. เขียนประโยคเปิดที่บอกผลลัพธ์ตรงต่อผู้ฟัง เช่น หลังฟังจบคุณจะเลือกเครื่องมือที่เหมาะกับทีมได้ทันที\n4. ปรับภาษาจากศัพท์ภายในทีมเป็นประโยชน์ที่คนต่างแผนกหรือผู้บริหารเข้าใจได้ในครั้งเดียว\n5. เช็กว่าถ้าตัวเองเป็นคนนั่งฟังที่เหนื่อยมาทั้งวัน จะยังอยากเงยหน้าฟังต่อหลังประโยคนี้หรือไม่",
+    "best_for": "การประชุมข้ามแผนก งานอบรมพนักงาน หรือการพรีเซนต์งานที่คนฟังไม่ได้ขอให้จัดตั้งแต่แรก",
+    "limitations": "ต้องเข้าใจบทบาทและความต้องการของคนฟังแต่ละห้อง ไม่สามารถใช้ประโยคเปิดชุดเดิมก๊อปวางทุกกลุ่มได้",
+    "niche_tag_slugs": ["group-work", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.0,
+      "reviewCount": 24,
+      "workedCount": 19,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 14, "workedCount": 11, "avgPracticality": 4.3, "avgEase": 4.1 },
+        { "nicheTagSlug": "short-time", "reviewCount": 8, "workedCount": 6, "avgPracticality": 4.1, "avgEase": 3.9 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000038",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Visual Hierarchy Contrast Check ทำกราฟและสไลด์เป็นสีเทาแล้วไฮไลต์จุดสำคัญสีเดียว",
+    "summary": "ดึงสายตาผู้ฟังไปที่ตัวเลขหรือแท่งกราฟที่สำคัญที่สุดภายในเสี้ยววินาทีด้วยการปรับข้อมูลแวดล้อมเป็นสีเทาอ่อนและใช้สีเน้นเพียงสีเดียว",
+    "steps_markdown": "1. เปลี่ยนองค์ประกอบที่ไม่ใช่ประเด็นหลักในกราฟหรือสไลด์ เช่น แท่งข้อมูลปีอื่นหรือเส้นกริด ให้เป็นสีเทาอ่อนทั้งหมด\n2. เลือกสีเน้นที่ตัดกับพื้นหลังชัดเพียง 1 สี เช่น สีน้ำเงินเข้มหรือส้มอิฐ ป้ายลงเฉพาะข้อมูลที่คุณกำลังอธิบาย\n3. ลบกรอบสี่เหลี่ยม เส้นขอบหนา และคำอธิบายสีซ้ำซ้อนโดยวางป้ายชื่อติดกับเส้นกราฟโดยตรง\n4. หรี่ตาหรือย่อสไลด์ลงขนาดเท่าไอคอนเล็กๆ เพื่อทดสอบว่าตาวิ่งไปที่จุดสำคัญที่สุดก่อนหรือไม่\n5. เช็กสีจากโปรเจกเตอร์จริงหรือแปลงเป็นขาวดำหนึ่งรอบเพื่อกันปัญหาสีกลืนกันในห้องสว่าง",
+    "best_for": "สายภาพ นักวิเคราะห์ข้อมูล และคนที่ต้องนำเสนอกราฟหรือตารางตัวเลขเยอะๆ บนหน้าเดียว",
+    "limitations": "ต้องใช้เวลาปรับแต่งสไลด์เพิ่มเล็กน้อยและอาจใช้ไม่ได้กับแผนภูมิที่มีหลายหมวดที่ต้องแยกสีอ้างอิงเท่าๆ กัน",
+    "niche_tag_slugs": ["visual-learner", "hands-on"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 3.6,
+      "reviewCount": 27,
+      "workedCount": 22,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.6, "avgEase": 3.9 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 9, "workedCount": 7, "avgPracticality": 4.2, "avgEase": 3.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Storytelling with Data: A Data Visualization Guide for Business Professionals",
+        "authors": "Knaflic, C. N.",
+        "publication_year": 2015,
+        "source_name": "Wiley",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายการใช้ความต่างสี (Preattentive Attributes) และการตัดสิ่งรบกวนเพื่อนำสายตาผู้ฟังอย่างเป็นระบบ"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000039",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Pointer-Less Verbal Signposting ชี้ตำแหน่งบนสไลด์ด้วยคำพูดบอกพิกัดแทนเลเซอร์พอยเตอร์",
+    "summary": "เลิกส่ายจุดแสงเลเซอร์หรือเมาส์วนไปมาบนจอ แล้วเปลี่ยนมาใช้ประโยคนำสายตาเช่น ดูแถวบนสุดด้านขวา เพื่อให้ผู้ฟังทั้งห้องตามทัน",
+    "steps_markdown": "1. ลดการถือเลเซอร์พอยเตอร์ที่ทำให้มือสั่นหรือผู้ฟังเวียนตา และเก็บเมาส์นิ่งๆ ไว้มุมจอเวลาประชุมออนไลน์\n2. ใช้คำบอกพิกัดชัดเจนก่อนอ่านตัวเลข เช่น ในกราฟฝั่งซ้ายตรงแท่งสีส้ม หรือในกล่องล่างสุด\n3. เว้นจังหวะสั้นครึ่งวินาทีหลังบอกพิกัด เพื่อให้ตาผู้ฟังเดินทางไปเจอจุดนั้นก่อนเริ่มอธิบาย\n4. ผูกกับแอนิเมชันแบบค่อยๆ ปรากฏ (Appear) เฉพาะจุดที่ต้องพูด เพื่อไม่ต้องชี้เองด้วยซ้ำ\n5. ซ้อมตรวจสอบในวิดีโอหรือถามเพื่อนว่ามีจังหวะไหนที่คนฟังหาตัวเลขบนหน้าไม่เจอหรือไม่",
+    "best_for": "การประชุมออนไลน์ผ่าน Zoom/Teams ที่มือชี้ไม่ได้ รวมถึงห้องประชุมใหญ่ที่แสงเลเซอร์มองเห็นยาก",
+    "limitations": "ได้ผลดีเฉพาะสไลด์ที่มีองค์ประกอบไม่เกิน 3–4 กลุ่ม หากหน้าสไลด์เป็นตาราง 20 คอลัมน์ก็ยังจำเป็นต้องไฮไลต์กรอบสีช่วย",
+    "niche_tag_slugs": ["group-work", "short-time", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.3,
+      "reviewCount": 8,
+      "workedCount": 7,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.6, "avgEase": 4.4 },
+        { "nicheTagSlug": "short-time", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 4.3 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000040",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Q&A Bridge Technique รับคำถามยากด้วยสูตร รับฟัง-เชื่อมสะพาน-พาเข้าคำตอบ",
+    "summary": "รับมือคำถามนอกเรื่องหรือคำถามกดดันอย่างสุภาพด้วยการทวนประเด็นสั้นๆ ใช้ประโยคสะพานเชื่อม แล้วดึงกลับสู่ข้อมูลที่คุณมั่นใจ",
+    "steps_markdown": "1. ฟังคำถามให้จบโดยไม่พูดแทรก จากนั้นทวนหรือยอมรับประเด็นสั้นๆ เช่น ขอบคุณสำหรับคำถามเรื่องงบครับ\n2. หากเป็นคำถามที่ไม่แน่ใจหรือยังไม่มีข้อมูล ให้ตอบตรงๆ อย่างสงบว่าส่วนนี้ยังไม่สรุปตัวเลขและขอเช็กกลับ\n3. ใช้ประโยคสะพานเพื่อเชื่อมกลับสู่ข้อมูลสำคัญที่ยืนยันได้ เช่น สิ่งที่เราตรวจวัดได้แล้วในตอนนี้คือ...\n4. ตอบสั้นกระชับไม่เกิน 1 นาทีแล้วปิดด้วยการถามเช็กว่าตรงกับมุมที่อยากทราบหรือไม่\n5. จดคำถามที่ตอบไม่ได้ทันทีหลังจบช่วงเพื่อส่งคำตอบติดตามตามที่สัญญาไว้",
+    "best_for": "การนำเสนอโปรเจกต์จบ งานประชุมผู้บริหาร หรือสถานการณ์ที่ต้องตอบคำถามท้าทายแบบไม่เสียจังหวะ",
+    "limitations": "ต้องใช้ความจริงใจและไม่ใช้เพื่อหลบเลี่ยงคำถามตรงๆ เพราะผู้ฟังจะจับทางได้และเสียความน่าเชื่อถือ",
+    "niche_tag_slugs": ["group-work", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 3.5,
+      "reviewCount": 9,
+      "workedCount": 8,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 3.6 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.6, "avgEase": 3.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "แนวทางการรับมือคำถามท้าทายในช่วง Q&A สำหรับงานพรีเซนต์และสอบป้องกัน",
+        "authors": "ทีมบรรณาธิการ TrickWise",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน",
+        "url": null,
+        "doi": null,
+        "notes": "การทวนคำถามช่วยเพิ่มเวลาคิดให้ผู้พูดอีก 3–5 วินาทีและป้องกันการตอบไม่ตรงคำถาม"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000041",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Two-Second Eye Contact Sweep สบตาผู้ฟังจุดละ 2 วินาทีแทนการกวาดตาเร็วทั่วห้อง",
+    "summary": "แก้สายตาล่อกแล่กหรืออาการจ้องแต่สไลด์ด้วยการแบ่งห้องเป็น 3 โซนแล้วสบตาผู้ฟังหนึ่งจุดให้ครบหนึ่งประโยคสั้นก่อนเปลี่ยนโซน",
+    "steps_markdown": "1. แบ่งพื้นที่ผู้ฟังในใจเป็น 3 โซนหลัก: ซ้าย กลาง ขวา (หรือสบตากับกล้องทีละช่วงหากนำเสนอออนไลน์)\n2. เลือกผู้ฟังที่พยักหน้าหรือดูเปิดรับหนึ่งคนในแต่ละโซนเป็นจุดพักสายตาตั้งต้น\n3. พูดจบหนึ่งความคิดหรือค้างไว้ประมาณ 2 วินาทีต่อจุด ก่อนค่อยขยับสายตาไปยังโซนถัดไป\n4. หลีกเลี่ยงการกวาดสายตารัวเหมือนสแกนเนอร์ หรือหันหลังอ่านข้อความบนจอตลอดทั้งหน้า\n5. ถ้าเขินการจ้องตาตรงๆ ให้มองบริเวณสันจมูกหรือคิ้วแทน คนดูจะไม่เห็นความต่าง",
+    "best_for": "ผู้พูดที่เขินเวลาสบตาคนจำนวนมากหรือเผลอคุยกับผนังและจอโน้ตบุ๊กตลอดงาน",
+    "limitations": "ในห้องบรรยายมืดหรือห้องประชุมออนไลน์ที่มีคนปิดกล้องเยอะ ต้องปรับเป็นมองเลนส์กล้องสลับดูชื่อผู้เข้าร่วมแทน",
+    "niche_tag_slugs": ["beginner", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.8,
+      "avgEase": 3.7,
+      "reviewCount": 26,
+      "workedCount": 20,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 14, "workedCount": 11, "avgPracticality": 3.9, "avgEase": 3.8 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 10, "workedCount": 8, "avgPracticality": 3.7, "avgEase": 3.6 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000042",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Analogies for Jargon แปลงศัพท์เทคนิคเป็นภาพเปรียบเทียบที่คนทั่วไปเจอทุกวัน",
+    "summary": "อธิบายระบบหรือตัวเลขซับซ้อนให้คนต่างสายเข้าใจทันทีด้วยการเทียบกับสิ่งคุ้นเคย เช่น ตู้ไปรษณีย์ ห้องสมุด หรือคิวร้านกาแฟ",
+    "steps_markdown": "1. ขีดเส้นใต้ศัพท์เฉพาะหรือตัวย่อทุกคำในสไลด์ที่คนอยู่นอกแผนกอาจไม่รู้ความหมาย\n2. ถามตัวเองว่ากลไกหลักของคำนี้คล้ายกับอะไรในชีวิตประจำวัน เช่น API คล้ายพนักงานเสิร์ฟระหว่างลูกค้ากับครัว\n3. เล่าเปรียบเทียบสั้นไม่เกิน 2 ประโยคก่อน แล้วค่อยใส่ชื่อศัพท์เทคนิคจริงตามหลัง\n4. แจ้งขอบเขตของอุปมาสั้นๆ หากการเปรียบเทียบไม่ครอบคลุมบางส่วน เพื่อไม่ให้คนฟังเข้าใจผิด\n5. ทดลองเล่าให้เพื่อนที่อยู่นอกสายงานฟัง 1 รอบและถามให้เขาอธิบายกลับด้วยภาษาของตัวเอง",
+    "best_for": "สายเทคนิค นักพัฒนา นักวิจัย หรือทีมการเงินที่ต้องพรีเซนต์งานให้ผู้บริหารและลูกค้าทั่วไป",
+    "limitations": "การเปรียบเทียบที่หลวมเกินไปอาจทำให้ผู้เชี่ยวชาญในห้องแย้งรายละเอียดทางเทคนิค จึงควรระบุว่านี่คือภาพรวมเบื้องต้น",
+    "niche_tag_slugs": ["visual-learner", "group-work"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 3.3,
+      "reviewCount": 22,
+      "workedCount": 17,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 11, "workedCount": 9, "avgPracticality": 4.4, "avgEase": 3.5 },
+        { "nicheTagSlug": "group-work", "reviewCount": 9, "workedCount": 7, "avgPracticality": 4.2, "avgEase": 3.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Made to Stick: Why Some Ideas Survive and Others Die",
+        "authors": "Heath, C., & Heath, D.",
+        "publication_year": 2007,
+        "source_name": "Random House",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายพลังของการทำแนวคิดนามธรรมให้เป็นรูปธรรม (Concrete) เพื่อให้คนฟังจำและส่งต่อได้ไม่เพี้ยน"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000043",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Rehearse Only Transitions ซ้อมเจาะเฉพาะประโยคเชื่อมก่อนกดเปลี่ยนสไลด์ถัดไป",
+    "summary": "ประหยัดเวลาซ้อมและลดอาการชะงักด้วยการฝึกประโยคสะพานจากท้ายสไลด์หนึ่งไปต้นสไลด์ถัดไปจนกดคลิกได้ตรงจังหวะธรรมชาติ",
+    "steps_markdown": "1. เปิดมุมมอง Slide Sorter เพื่อมองรอยต่อระหว่างสไลด์ที่ 1 ไป 2, 2 ไป 3 จนจบชุด\n2. เขียนประโยคเชื่อมสั้นๆ 1 ประโยคต่อรอยต่อที่บอกเหตุผลว่าทำไมต้องไปหน้าถัดไป เช่น ปัญหานี้พาเราไปดูตัวเลขในหน้าถัดไป\n3. กดซ้อมพูดเฉพาะประโยคสุดท้ายของหน้าเดิม แล้วคลิกเปลี่ยนสไลด์พร้อมเริ่มคำแรกของหน้าใหม่\n4. ฝึกไล่ข้ามเฉพาะรอยต่อทั้งชุดติดกัน 2 รอบโดยไม่จำเป็นต้องพูดเนื้อหาเต็มทุกหน้า\n5. แก้ไขสไลด์ใดก็ตามที่เขียนประโยคเชื่อมไม่ลงตัว เพราะมักแปลว่าลำดับสไลด์ยังกระโดดไปมา",
+    "best_for": "คนเวลาน้อยที่ไม่มีเวลาซ้อมเต็มชุดหลายรอบและมักติดขัดตรงจังหวะเปลี่ยนหน้าสไลด์หรือส่งไมค์ในงานกลุ่ม",
+    "limitations": "ต้องซ้อมจับเวลารอบเต็มอย่างน้อย 1 ครั้งแยกต่างหากเพื่อยืนยันว่าเวลาพูดจริงไม่เกินกำหนด",
+    "niche_tag_slugs": ["short-time", "group-work", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.2,
+      "reviewCount": 7,
+      "workedCount": 6,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.8, "avgEase": 4.4 },
+        { "nicheTagSlug": "group-work", "reviewCount": 3, "workedCount": 3, "avgPracticality": 4.6, "avgEase": 4.2 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000044",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Record Phone Video Critique ตั้งกล้องมือถือถ่ายตัวเองซ้อมแล้วตรวจแยกภาพกับเสียง",
+    "summary": "ตรวจจุดบอดภาษากายและน้ำเสียงอย่างเป็นกลางด้วยการเปิดดูวิดีโอซ้อมสองรอบแยกกัน คือรอบปิดเสียงดูท่าทาง และรอบฟังเสียงอย่างเดียว",
+    "steps_markdown": "1. วางมือถือบนขาตั้งหรือกองหนังสือระดับอก แล้วอัดวิดีโอตอนซ้อมพูดช่วงสำคัญ 2–3 นาที\n2. รอบที่ 1 ปิดเสียงทั้งหมดแล้วดูแค่ภาพเพื่อสังเกตท่าทางมือ การโยกตัว และสีหน้าตอนพูด\n3. รอบที่ 2 คว่ำจอแล้วฟังแต่เสียงเพื่อเช็กความเร็วในการพูด คำติดปาก และจังหวะหยุดหายใจ\n4. จดจุดที่ดีอยู่แล้ว 2 ข้อคู่กับจุดที่ควรแก้ 1 ข้อเพื่อไม่ให้ท้อจนเกินไป\n5. อัดซ้ำอีกครั้งหลังแก้จุดนั้นจุดเดียวเพื่อเปรียบเทียบให้เห็นผลทันที",
+    "best_for": "ผู้พูดที่ต้องการพัฒนาบุคลิกภาพแบบจริงจังก่อนงานสำคัญแต่ไม่มีโค้ชหรือเพื่อนคอยวิจารณ์",
+    "limitations": "หลายคนรู้สึกอึดอัดมากตอนเห็นและได้ยินตัวเองผ่านกล้อง หากจ้องจับผิดมากเกินไปจะยิ่งขาดความมั่นใจ",
+    "niche_tag_slugs": ["solo-learner", "hands-on", "visual-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 2.6,
+      "reviewCount": 19,
+      "workedCount": 14,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 9, "workedCount": 7, "avgPracticality": 4.5, "avgEase": 2.8 },
+        { "nicheTagSlug": "visual-learner", "reviewCount": 8, "workedCount": 6, "avgPracticality": 4.3, "avgEase": 2.7 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000045",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Backup Summary Slide เตรียมสไลด์สรุปหน้าเดียวเผื่อโดนตัดเวลาหรือกดข้ามช่วง Q&A",
+    "summary": "กันเหตุไม่คาดคิดเมื่อวาระก่อนหน้ากินเวลาจนเหลือแค่ 2 นาที ด้วยสไลด์สำรองที่รวมข้อความหลักและข้อเสนอไว้ครบในหน้าเดียว",
+    "steps_markdown": "1. สร้างสไลด์พิเศษต่อจากสไลด์ปิดท้าย โดยสรุปแกนหลัก 3 ข้อ ตัวเลขชี้วัดสำคัญ และสิ่งที่ขอตัดสินใจ\n2. ใส่ลิงก์ข้ามหน้า (Hyperlink) จากสไลด์เปิดหรือจำหมายเลขหน้าของสไลด์สำรองนี้ไว้ขึ้นใจ\n3. เตรียมคำพูดสั้น 60 วินาทีสำหรับสไลด์หน้านี้โดยเฉพาะ เผื่อประธานแจ้งให้รวบรัดกะทันหัน\n4. แยกสไลด์ข้อมูลเชิงลึกรายละเอียดอีก 3–5 หน้าต่อท้ายไว้เป็น Appendix สำหรับดึงมาตอบคำถาม Q&A\n5. แสดงให้เห็นว่าคุณเตรียมพร้อมรับมือเวลาที่เปลี่ยนไปได้โดยไม่ลนลานหรือเร่งพูดรัวจนฟังไม่รู้เรื่อง",
+    "best_for": "การประชุมที่มีวาระแน่น งานแข่งขันหรือสัมมนาที่มักดีเลย์ และการพรีเซนต์ต่อผู้บริหาร",
+    "limitations": "ต้องอัปเดตตัวเลขบนสไลด์สรุปให้ตรงกับชุดหลักทุกครั้งที่แก้ไขเอกสาร เพื่อป้องกันข้อมูลขัดแย้งกันเอง",
+    "niche_tag_slugs": ["short-time", "group-work", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.4,
+      "reviewCount": 10,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 6, "workedCount": 6, "avgPracticality": 4.6, "avgEase": 4.5 },
+        { "nicheTagSlug": "group-work", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 4.3 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000046",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Hand-Gesture Calm Zone คุมภาษากายมือให้อยู่ในกรอบเอวถึงอกเพื่อลดท่าทางรบกวนสายตา",
+    "summary": "แก้ปัญหามือเกะกะ จับเสื้อ หรือกวัดแกว่งกว้างเกินไปด้วยการวางตำแหน่งพักมือระดับเอวและขยับเฉพาะช่วงที่ต้องการเน้นใจความ",
+    "steps_markdown": "1. กำหนดกรอบสมมติหน้าลำตัวตั้งแต่ระดับสะดือถึงระดับไหล่เป็นพื้นที่สำหรับใช้มือสื่อสาร\n2. ฝึกท่าพักมือระหว่างที่ไม่เน้นอะไร เช่น ปล่อยแขนสบายข้างลำตัวหรือแตะปลายนิ้วหลวมๆ โดยไม่กอดอกหรือล้วงกระเป๋า\n3. ใช้ท่ามือนับหนึ่งสองสามหรือผายมือเปรียบเทียบซ้ายขวาเฉพาะตอนเน้นคำสำคัญของประโยค\n4. เลี่ยงการถือปากกา คลิกเกอร์ส่ายไปมา หรือหมุนแหวนซ้ำๆ เพราะดึงสายตาคนฟังออกจากคำพูด\n5. เช็กตำแหน่งมืออีกครั้งในการประชุมออนไลน์โดยถอยเก้าอี้เล็กน้อยให้กล้องเห็นถึงระดับอก",
+    "best_for": "ผู้พูดที่รู้สึกเกร็งไม่รู้จะวางมือไว้ตรงไหน หรือคนที่มีนิสัยขยับมือรัวเวลาตื่นเต้น",
+    "limitations": "ถ้าพยายามควบคุมท่ามือมากเกินไปจะดูแข็งเหมือนหุ่นยนต์ จึงควรเน้นแค่การตัดท่าซ้ำที่รบกวนสายตาออกก็พอ",
+    "niche_tag_slugs": ["beginner", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.7,
+      "avgEase": 3.9,
+      "reviewCount": 20,
+      "workedCount": 14,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 11, "workedCount": 8, "avgPracticality": 3.8, "avgEase": 4.0 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 8, "workedCount": 6, "avgPracticality": 3.7, "avgEase": 3.8 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000047",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Time-Checkpoint Notes จดเวลาเป้าหมายกำกับมุมกระดาษทุกหนึ่งในสี่ของเนื้อหา",
+    "summary": "กันปัญหาพูดช่วงแรกเพลินจนต้องรวบรัดตอนจบด้วยการวางจุดเช็กเวลาไว้แค่ 3–4 จุดสำคัญบนโน้ตแทนการก้มดูนาฬิกาทุกนาที",
+    "steps_markdown": "1. แบ่งเวลาพูดทั้งหมดออกเป็น 4 ส่วน แล้วจดนาทีที่ควรถึงลงบนโน้ต เช่น นาที 5 = จบปัญหา, นาที 12 = จบวิธีแก้\n2. ไฮไลต์สไลด์หนึ่งหรือสองหน้าที่สามารถตัดย่อได้ทันทีหากถึงจุดเช็กแล้วเวลาตามหลังกำหนด\n3. วางนาฬิกาจับเวลาแบบนับเดินหน้าตัวใหญ่ไว้ในแนวสายตาตรงข้ามเพื่อชำเลืองได้โดยไม่ก้มหน้า\n4. เมื่อเลยจุดเช็กเกิน 2 นาที ให้กระโดดข้ามรายละเอียดเสริมแล้วพูดตรงไปยังใจความหลักของส่วนถัดไป\n5. เผื่อเวลาอย่างน้อย 1–2 นาทีท้ายสุดเสมอสำหรับบทสรุปและคำเชิญชวนให้ถามคำถาม",
+    "best_for": "การพรีเซนต์ที่มีกรรมการจับเวลาเคร่งครัด เช่น สอบวิทยานิพนธ์ แข่ง Pitch หรือเสวนาหลายคน",
+    "limitations": "ต้องซ้อมจับเวลารวมมาก่อนอย่างน้อยหนึ่งรอบเพื่อให้ตัวเลข Checkpoint สอดคล้องกับความเร็วจริง",
+    "niche_tag_slugs": ["exam-sprint", "short-time", "writer-notes"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 4.6,
+      "reviewCount": 31,
+      "workedCount": 26,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.2, "avgEase": 4.7 },
+        { "nicheTagSlug": "short-time", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.0, "avgEase": 4.5 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000048",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Whiteboard Sketch Walkthrough วาดแผนผังสดทีละกล่องเพื่อพาผู้ฟังคิดตามเป็นลำดับ",
+    "summary": "ชะลอจังหวะข้อมูลซับซ้อนด้วยการวาดกล่องและลูกศรสดบนกระดานหรือแท็บเล็ตระหว่างอธิบาย แทนการโยนไดอะแกรมสำเร็จรูปทั้งแผ่น",
+    "steps_markdown": "1. ร่างผังง่ายๆ ลงกระดาษก่อนเข้าห้องเพื่อคุมตำแหน่งให้ไม่ล้นขอบกระดานและใช้กล่องไม่เกิน 5–6 กล่อง\n2. เริ่มพูดจากกล่องแรกแล้วค่อยวาดลูกศรเชื่อมไปกล่องถัดไปตามจังหวะคำอธิบายทีละก้าว\n3. หยุดหันหลังให้คนฟังทุกครั้งที่วาดเสร็จหนึ่งชิ้น แล้วหันมาอธิบายและเช็กสีหน้าห้องก่อนวาดต่อ\n4. ใช้ปากกาสีต่างกันเพียง 2 สี เช่น ดำสำหรับเส้นทางหลัก และแดงหรือน้ำเงินสำหรับจุดคอขวดหรือปัญหา\n5. ถ่ายรูปกระดานตอนจบส่งให้ทีมแทนการให้ทุกคนจดแข่งตามระหว่างฟัง",
+    "best_for": "การอธิบายสถาปัตยกรรมระบบ กระบวนการทำงาน หรือเวิร์กชอปกลุ่มย่อยที่ต้องการให้ทีมซักถามระหว่างทางได้",
+    "limitations": "ไม่เหมาะกับห้องประชุมใหญ่มากที่คนแถวหลังมองลายมือไม่เห็น และต้องระวังไม่พูดใส่กระดานระหว่างกำลังเขียน",
+    "niche_tag_slugs": ["visual-learner", "hands-on", "group-work", "budget-friendly"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.1,
+      "avgEase": 2.9,
+      "reviewCount": 17,
+      "workedCount": 12,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.4, "avgEase": 3.2 },
+        { "nicheTagSlug": "group-work", "reviewCount": 7, "workedCount": 5, "avgPracticality": 4.0, "avgEase": 2.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Slide:ology: The Art and Science of Creating Great Presentations",
+        "authors": "Duarte, N.",
+        "publication_year": 2008,
+        "source_name": "O'Reilly Media",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการวางโครงร่างความคิดบนกระดาษหรือไวท์บอร์ดก่อนลงมือจัดกราฟิกในสไลด์จริง"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000049",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "Story-First Data Opening เปิดด้วยเรื่องจริงหนึ่งเคสก่อนกางตารางตัวเลขและกราฟรวม",
+    "summary": "แก้กราฟแห้งๆ ที่ไม่มีใครอินด้วยการเล่าตัวอย่างปัญหาของลูกค้าหรือผู้ใช้ 1 คนก่อน แล้วค่อยขยายออกสู่ข้อมูลภาพรวมทั้งชุด",
+    "steps_markdown": "1. คัดหนึ่งเหตุการณ์จริงที่สะท้อนปัญหาหรือโอกาสเบื้องหลังตัวเลข เช่น ปัญหาที่ลูกค้าแจ้งเข้ามาซ้ำๆ\n2. เล่าฉากนั้นแบบกระชับ 30–45 วินาทีโดยไม่เปิดเผยตัวตนส่วนบุคคลที่ควรปกปิด\n3. เชื่อมเข้าสู่กราฟภาพรวมด้วยประโยคว่า นี่ไม่ใช่แค่เคสเดียว เพราะจากข้อมูล 3 เดือนล่าสุดพบแนวโน้มเดียวกัน...\n4. อธิบายกราฟโดยโยงกลับมาที่ผลกระทบในเรื่องเล่าตอนต้นเพื่อให้ตัวเลขมีความหมายชัดเจน\n5. ปิดด้วยทางแก้ที่ตอบทั้งเคสตัวอย่างนั้นและปัญหาทั้งระบบ",
+    "best_for": "การนำเสนอผลวิจัย การวิเคราะห์ข้อมูลผู้ใช้ รายงานบริการลูกค้า หรือโครงการเพื่อสังคม",
+    "limitations": "ต้องระวังเลือกตัวอย่างที่ตรงกับสัดส่วนข้อมูลจริง มิฉะนั้นอาจถูกแย้งว่าใช้เคสสุดโต่งมาชี้นำแทนสถิติ",
+    "niche_tag_slugs": ["visual-learner", "group-work", "writer-notes"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 3.8,
+      "reviewCount": 33,
+      "workedCount": 28,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.7, "avgEase": 3.9 },
+        { "nicheTagSlug": "visual-learner", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.6, "avgEase": 3.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Storytelling with Data: A Data Visualization Guide for Business Professionals",
+        "authors": "Knaflic, C. N.",
+        "publication_year": 2015,
+        "source_name": "Wiley",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายการร้อยบริบทเรื่องเล่าเข้ากับหลักฐานตัวเลขเพื่อให้ข้อมูลนำไปสู่การตัดสินใจจริง"
+      },
+      {
+        "ref_type": "book",
+        "title": "Made to Stick: Why Some Ideas Survive and Others Die",
+        "authors": "Heath, C., & Heath, D.",
+        "publication_year": 2007,
+        "source_name": "Random House",
+        "url": null,
+        "doi": null,
+        "notes": "กล่าวถึงพลังของเรื่องเล่าเดี่ยวที่ช่วยให้ผู้ฟังจดจำสถิติรวมได้ยาวนานขึ้น"
+      }
+    ]
+  },
+  {
+    "id": "06000000-0000-4000-8000-000000000050",
+    "category_slug": "language-communication",
+    "topic_slug": "presentation-skills",
+    "title": "3-Option Executive Close ปิดงานนำเสนอด้วยตัวเลือก 3 ระดับพร้อมข้อเสนอที่แนะนำชัด",
+    "summary": "เร่งการตัดสินใจท้ายห้องประชุมด้วยการวางทางเลือก เร็ว/ประหยัด กลาง และเต็มรูปแบบ ให้ผู้บริหารเลือกเทียบข้อดีข้อเสียได้ทันที",
+    "steps_markdown": "1. จัดสไลด์ปิดท้ายเป็นตารางเปรียบเทียบสั้น 3 ตัวเลือก เช่น ทดลองเล็ก ลงทุนกลาง และทำเต็มรูปแบบ\n2. ใส่เกณฑ์ตัดสินใจหลักแค่ 3 แถว ได้แก่ ค่าใช้จ่ายหรือแรงงาน ระยะเวลา และผลลัพธ์ที่คาดว่าจะได้\n3. ป้ายไฮไลต์ตัวเลือกหนึ่งที่คุณและทีมแนะนำอย่างตรงไปตรงมาพร้อมเหตุผลสั้น 1 บรรทัด\n4. ปิดท้ายด้วยคำถามเจาะจงว่า เราจะอนุมัติเดินหน้าตัวเลือกไหนดีครับ แทนคำถามกว้างว่า มีคำถามไหมครับ\n5. เตรียมคำตอบรองรับหากผู้ฟังเสนอผสมบางส่วนของตัวเลือกที่หนึ่งกับตัวเลือกที่สอง",
+    "best_for": "การขออนุมัติงบ การเสนอแผนโครงการให้ผู้บริหาร และการสรุปประชุมที่ต้องการข้อสรุปชัดเจนทันที",
+    "limitations": "ต้องคำนวณตัวเลขและข้อแลกเปลี่ยนของทั้งสามทางเลือกให้สมจริง ไม่ใช่สร้างสองทางเลือกแย่ๆ มาบังคับให้เลือกข้อเดียว",
+    "niche_tag_slugs": ["group-work", "writer-notes", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 3.9,
+      "reviewCount": 11,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 6, "workedCount": 6, "avgPracticality": 4.7, "avgEase": 4.0 },
+        { "nicheTagSlug": "short-time", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.6, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Pyramid Principle: Logic in Writing and Thinking",
+        "authors": "Minto, B.",
+        "publication_year": 2009,
+        "source_name": "Financial Times Prentice Hall",
+        "url": null,
+        "doi": null,
+        "notes": "สนับสนุนการสรุปทางเลือกแบบเปรียบเทียบเป็นโครงสร้างเพื่อให้ผู้ตัดสินใจเห็นข้อแลกเปลี่ยนชัดเจน"
+      }
+    ]
+  }
+]

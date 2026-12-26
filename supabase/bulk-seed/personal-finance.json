@@ -1,0 +1,1668 @@
+[
+  {
+    "id": "05000000-0000-4000-8000-000000000001",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ออมก่อนใช้ (Pay Yourself First) หักเก็บทันทีเมื่อรายได้เข้า",
+    "summary": "กลับด้านจากวิธีรอใช้เหลือค่อยเก็บ มาเป็นการกันเงินออมก้อนแรกออกไว้ก่อน แล้วค่อยบริหารค่าใช้จ่ายจากยอดที่เหลือจริง",
+    "steps_markdown": "1. ทบทวนค่าใช้จ่ายจำเป็นขั้นต่ำย้อนหลัง 1–2 เดือน เพื่อหาจำนวนเงินออมที่ตัดได้จริงโดยไม่เดือดร้อนกลางเดือน\n2. เปิดบัญชีออมแยกต่างหากที่ไม่มีบัตรเดบิตผูกใช้จ่ายประจำวัน\n3. ทันทีที่เงินเดือนหรือรายได้หลักเข้าบัญชี ให้โอนเงินออมก้อนนั้นออกไปก่อนจ่ายอย่างอื่น\n4. เริ่มจากจำนวนเล็กที่สม่ำเสมอได้ เช่น 5–10% หรือยอดคงที่ที่ทำไหวทุกเดือน\n5. ทบทวนยอดออมทุก 3 เดือน หากเหลือคล่องขึ้นจึงค่อยขยับเพิ่มทีละน้อย",
+    "best_for": "ผู้เริ่มต้นเก็บเงินที่มักใช้จนหมดบัญชีแล้วไม่เหลือออมตอนสิ้นเดือน รวมถึงคนทำงานที่ต้องการสร้างนิสัยการออมอัตโนมัติ",
+    "limitations": "หากยังมีหนี้ดอกเบี้ยสูงหรือรายได้ไม่พอกับค่าใช้จ่ายจำเป็นพื้นฐาน ควรกันเงินสำรองฉุกเฉินขนาดเล็กและจัดแผนชำระหนี้ก่อนเพิ่มยอดออมสูง",
+    "niche_tag_slugs": ["beginner", "short-time", "budget-friendly"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.5,
+      "reviewCount": 62,
+      "workedCount": 56,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 6,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 29, "workedCount": 26, "avgPracticality": 4.8, "avgEase": 4.6 },
+        { "nicheTagSlug": "short-time", "reviewCount": 21, "workedCount": 19, "avgPracticality": 4.7, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "I Will Teach You to Be Rich",
+        "authors": "Sethi, R.",
+        "publication_year": 2019,
+        "source_name": "Workman Publishing",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายระบบจัดสรรและกันเงินออมล่วงหน้าเพื่อลดการพึ่งพาแรงใจในชีวิตประจำวัน"
+      },
+      {
+        "ref_type": "book",
+        "title": "The Psychology of Money: Timeless Lessons on Wealth, Greed, and Happiness",
+        "authors": "Housel, M.",
+        "publication_year": 2020,
+        "source_name": "Harriman House",
+        "url": null,
+        "doi": null,
+        "notes": "ชี้ให้เห็นว่าความสม่ำเสมอของอัตราการออมมีผลระยะยาวมากกว่าการคาดเดาตลาด"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000002",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "กฎพักใจ 24 ชั่วโมงก่อนกดสั่งซื้อของอยากได้",
+    "summary": "ชะลอคำสั่งซื้อที่ไม่ใช่ของจำเป็นออกไปหนึ่งวันเต็ม เพื่อให้ความตื่นเต้นจากโปรโมชันจางลงก่อนจ่ายเงินจริง",
+    "steps_markdown": "1. กำหนดเกณฑ์ราคาเริ่มต้นสำหรับตัวเอง เช่น ของไม่จำเป็นที่ราคาเกิน 300–500 บาทต้องรอครบ 24 ชั่วโมง\n2. เมื่ออยากได้ของ ให้กดใส่ตะกร้าหรือจดชื่อกับราคาไว้ แล้วปิดแอปทันทีโดยไม่กดชำระ\n3. ตั้งแจ้งเตือนในมือถือให้กลับมาดูอีกครั้งในเวลาเดียวกันของวันถัดไป\n4. ถามตัวเอง 3 ข้อ: มีของคล้ายกันอยู่แล้วไหม จะใช้จริงใน 7 วันข้างหน้าไหม และกระทบงบที่วางไว้หรือเปล่า\n5. ถ้ายังจำเป็นและอยู่ในงบค่อยซื้อ ถ้าเฉยๆ ให้ลบออกแล้วบันทึกยอดที่ประหยัดไว้ดูเป็นกำลังใจ",
+    "best_for": "คนที่เผลอช้อปปิ้งออนไลน์ช่วงดึกหรือแพ้ป้ายลดราคาและแฟลชเซลบ่อยๆ",
+    "limitations": "ไม่ใช้กับสิ่งจำเป็นเร่งด่วนด้านสุขภาพหรือการทำงาน และอาจตัดสินใจพลาดได้หากมีของลดจริงที่จำเป็นต้องซื้ออยู่แล้วจึงควรแยกหมวดให้ชัด",
+    "niche_tag_slugs": ["beginner", "short-time", "frequent-switch"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.6,
+      "reviewCount": 54,
+      "workedCount": 47,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 24, "workedCount": 21, "avgPracticality": 4.6, "avgEase": 4.7 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 16, "workedCount": 13, "avgPracticality": 4.4, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
+        "authors": "Thaler, R. H., & Sunstein, C. R.",
+        "publication_year": 2008,
+        "source_name": "Yale University Press",
+        "url": null,
+        "doi": null,
+        "notes": "แนวคิดการเพิ่มช่วงเว้นจังหวะตัดสินใจเพื่อลดอคติจากความเร่งด่วนระยะสั้น"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000003",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "กฎรอ 72 ชั่วโมงก่อนตัดสินใจซื้อของชิ้นใหญ่",
+    "summary": "ขยายเวลาไตร่ตรองเป็น 3 วันเต็มสำหรับรายการมูลค่าสูง เพื่อเช็กความคุ้มค่าเปรียบเทียบรุ่นและผลกระทบต่อเงินสำรอง",
+    "steps_markdown": "1. กำหนดเพดานของชิ้นใหญ่ตามสัดส่วนรายได้ เช่น เกิน 10–15% ของงบใช้ส่วนตัวต่อเดือน\n2. บันทึกเหตุผลที่อยากซื้อ รุ่นที่เล็งไว้ และราคาจากอย่างน้อย 2 แหล่งในโน้ตสั้นๆ\n3. ระหว่างรอ 72 ชั่วโมง ให้ตรวจว่าเงินที่จะจ่ายไม่ได้ดึงมาจากเงินสำรองฉุกเฉินหรือค่าบิลจำเป็น\n4. อ่านรีวิวจากผู้ใช้จริงทั้งข้อดีและข้อเสีย รวมถึงค่าใช้จ่ายดูแลรักษาในอนาคต\n5. ครบ 3 วันค่อยตัดสินใจซื้อสด แยกออมรอซื้อ หรือตัดใจออกหากพบว่าใช้ของเดิมต่อได้",
+    "best_for": "ผู้ที่มักเสียดายเงินภายหลังเมื่อซื้ออุปกรณ์อิเล็กทรอนิกส์ เฟอร์นิเจอร์ หรือสินค้าผ่อนชำระชิ้นใหญ่",
+    "limitations": "ต้องอาศัยวินัยในการไม่คล้อยตามข้อความเร่งเร้าอย่างคำว่าเหลือชิ้นสุดท้าย และไม่เหมาะกับกรณีเครื่องมือทำมาหากินพังฉุกเฉินที่ต้องซ่อมหรือทดแทนทันที",
+    "niche_tag_slugs": ["solo-learner", "hands-on", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.2,
+      "reviewCount": 41,
+      "workedCount": 36,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 18, "workedCount": 16, "avgPracticality": 4.6, "avgEase": 4.1 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 15, "workedCount": 14, "avgPracticality": 4.7, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Year of Less",
+        "authors": "Flanders, C.",
+        "publication_year": 2018,
+        "source_name": "Hay House",
+        "url": null,
+        "doi": null,
+        "notes": "แบ่งปันประสบการณ์หยุดช้อปตามอารมณ์และการเว้นเวลาทบทวนก่อนซื้อของชิ้นใหญ่"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000004",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "จัดงบฐานศูนย์ (Zero-Based Budget) มอบหมายหน้าที่ให้เงินทุกบาท",
+    "summary": "วางแผนจัดสรรรายรับทั้งหมดลงหมวดจำเป็น ออม หนี้ และใช้ส่วนตัวให้ผลต่างคงเหลือเป็นศูนย์ก่อนเริ่มใช้เงินเดือนนั้น",
+    "steps_markdown": "1. เขียนรายรับสุทธิที่มีอยู่จริงในมือรอบเดือนนี้ ไม่นับโบนัสหรือรายได้ที่ยังไม่เข้า\n2. ลิสต์หมวดค่าใช้จ่ายจำเป็นทั้งหมด เช่น ค่าที่พัก อาหาร เดินทาง และค่างวดหนี้ขั้นต่ำ\n3. กำหนดงบเงินสำรองฉุกเฉิน เงินออมเป้าหมาย และงบใช้จ่ายส่วนตัวตามความสุข\n4. หักลบทีละหมวดจนยอดคงเหลือเป็นศูนย์ หากติดลบให้ลดหมวดยืดหยุ่นจนลงตัว\n5. เมื่อใช้จ่ายเกินในหมวดใดระหว่างเดือน ให้ย้ายงบจากหมวดอื่นมาปิดทันทีแทนการควักเงินออม",
+    "best_for": "สายเขียน/สรุปที่ชอบความชัดเจน เห็นตัวเลขครบทุกบาท และต้องการหลุดจากวงจรเงินเดือนชนเดือน",
+    "limitations": "ใช้เวลาตั้งค่าและปรับแก้มากกว่าระบบง่ายๆ โดยเฉพาะในผู้ที่มีรายได้ผันผวนรายสัปดาห์ซึ่งต้องปรับแผนบ่อยตามเงินที่ได้รับจริง",
+    "niche_tag_slugs": ["writer-notes", "hands-on", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 3.4,
+      "reviewCount": 49,
+      "workedCount": 41,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 22, "workedCount": 19, "avgPracticality": 4.8, "avgEase": 3.7 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 18, "workedCount": 15, "avgPracticality": 4.6, "avgEase": 3.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "You Need a Budget",
+        "authors": "Mecham, J.",
+        "publication_year": 2017,
+        "source_name": "HarperBusiness",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายหลักมอบหมายงานให้เงินทุกบาทที่มีอยู่จริงและการปรับหมวดยืดหยุ่นเมื่อมีเหตุฉุกเฉิน"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000005",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ซองเงินดิจิทัลแยกหมวดผ่านกระเป๋าย่อยในแอปธนาคาร",
+    "summary": "นำหลักซองเงินสดมาปรับใช้ในยุคสแกนจ่าย โดยแบ่งกระเป๋าย่อยตามหมวดค่ากิน เดินทาง และช้อปปิ้งให้เห็นยอดคงเหลือชัดทันที",
+    "steps_markdown": "1. เลือกหมวดที่ใช้จ่ายบานปลายบ่อยที่สุด 3–5 หมวด เช่น อาหาร คาเฟ่ เดินทาง ของใช้ส่วนตัว และความบันเทิง\n2. เปิดฟีเจอร์กระเป๋าเงินย่อยหรือบัญชีออนไลน์แยกหมวดโดยเลือกช่องทางที่ไม่มีค่าธรรมเนียม\n3. โอนงบตามเพดานที่กำหนดเข้าแต่ละกระเป๋าในวันเงินออกหรือทุกต้นสัปดาห์\n4. ก่อนสแกนจ่าย ให้เลือกดึงเงินจากกระเป๋าตรงหมวดเท่านั้นเพื่อให้เห็นยอดคงเหลือลดลงจริง\n5. เมื่อกระเป๋าหมวดใดหมดให้หยุดจ่ายหรือยืมจากหมวดยืดหยุ่นพร้อมบันทึกเหตุผลไว้ปรับเดือนหน้า",
+    "best_for": "สายภาพและคนยุคไร้เงินสดที่ชอบจ่ายด้วยคิวอาร์โค้ดแต่อยากเห็นขอบเขตงบแบบชัดเจน",
+    "limitations": "ต้องเช็กข้อจำกัดจำนวนกระเป๋าและเงื่อนไขค่าธรรมเนียมของแต่ละธนาคาร รวมถึงไม่ควรแบ่งหมวดย่อยมากเกินไปจนดูแลยาก",
+    "niche_tag_slugs": ["visual-learner", "beginner", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.4,
+      "reviewCount": 46,
+      "workedCount": 41,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 20, "workedCount": 18, "avgPracticality": 4.7, "avgEase": 4.5 },
+        { "nicheTagSlug": "beginner", "reviewCount": 17, "workedCount": 15, "avgPracticality": 4.5, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "สรุปผลการจัดงบกระเป๋าย่อยในกลุ่มผู้ใช้สแกนจ่ายประจำวัน",
+        "authors": "ตัวอย่างเริ่มต้นจากกองบรรณาธิการ TrickWise",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ตัวอย่างเริ่มต้น)",
+        "url": null,
+        "doi": null,
+        "notes": "พบว่าการจำกัดไว้เพียง 4–5 กระเป๋าหลักช่วยให้ทำต่อเนื่องได้นานกว่าการแยก 10 หมวดขึ้นไป"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000006",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "สมุดบัญชีคาเคโบะ (Kakeibo) 4 คำถามสะท้อนใจสไตล์ญี่ปุ่น",
+    "summary": "จดรายรับรายจ่ายด้วยมือลงสมุดคู่กับการตอบ 4 คำถามสั้นๆ ทุกต้นและปลายเดือน เพื่อเข้าใจอารมณ์เบื้องหลังการใช้เงิน",
+    "steps_markdown": "1. ต้นเดือนเขียนคำตอบ 4 ข้อ: มีเงินเท่าไร อยากออมเท่าไร ต้องจ่ายเท่าไร และจะปรับพฤติกรรมตรงไหน\n2. แบ่งรายจ่ายเพียง 4 หมวดใหญ่ ได้แก่ จำเป็น (Survival) ตามใจ (Optional) พัฒนาตัวเอง/วัฒนธรรม (Culture) และไม่คาดฝัน (Extra)\n3. จดรายจ่ายสั้นๆ ทุกเย็นด้วยปากกา ใช้เวลาไม่เกิน 3 นาทีต่อวัน\n4. ปลายสัปดาห์รวมยอดแต่ละหมวดและวงกลมรายการที่ซื้อแล้วรู้สึกไม่คุ้ม\n5. สิ้นเดือนสรุปบทเรียน 1 บรรทัดเพื่อนำไปตั้งเป้าหมายเดือนถัดไปโดยไม่ตำหนิตัวเองเกินไป",
+    "best_for": "สายเขียน/สรุปที่เบื่อแอปตัวเลขแน่นๆ และอยากเชื่อมโยงการใช้เงินกับความรู้สึกจริงๆ ของตัวเอง",
+    "limitations": "ต้องอาศัยความสม่ำเสมอในการจดด้วยมือและไม่เหมาะกับคนที่ต้องการเชื่อมบัญชีอัตโนมัติหรือมีธุรกรรมธุรกิจหลายสิบรายการต่อวัน",
+    "niche_tag_slugs": ["writer-notes", "solo-learner", "budget-friendly"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 3.5,
+      "reviewCount": 12,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 8, "workedCount": 7, "avgPracticality": 4.8, "avgEase": 3.9 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 3.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Kakeibo: The Japanese Art of Saving Money",
+        "authors": "Chiba, F.",
+        "publication_year": 2018,
+        "source_name": "TarcherPerigee",
+        "url": null,
+        "doi": null,
+        "notes": "รวบรวมโครงสร้างการจดบัญชี 4 หมวดและการทบทวนใจรายเดือนแบบญี่ปุ่น"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000007",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "งบเงินสดรายสัปดาห์สำหรับค่ากินและของจุกจิก",
+    "summary": "ถอนงบค่าใช้จ่ายยืดหยุ่นออกมาเป็นเงินสดทุกเช้าวันจันทร์ เพื่อสัมผัสจังหวะเงินลดลงด้วยตาและมือจริง",
+    "steps_markdown": "1. คำนวณเฉพาะค่าใช้จ่ายยืดหยุ่นที่จ่ายสดได้ เช่น อาหารกลางวัน เครื่องดื่ม และเดินทางย่อย แล้วหารด้วยจำนวนสัปดาห์\n2. ถอนเงินสดตามยอดสัปดาห์ละครั้ง โดยวางแผนถอนไม่ให้เสียค่าธรรมเนียมตู้ข้ามเขต\n3. เก็บเงินสดใส่ซองหรือช่องกระเป๋าสตางค์แยกจากแบงก์สำรองฉุกเฉิน\n4. เมื่อใช้หมดก่อนวันอาทิตย์ ห้ามถอนรอบสัปดาห์หน้ามาโปะก่อนเวลา\n5. เหรียญหรือแบงก์ที่เหลือคืนวันอาทิตย์ให้หยอดกระปุกเป็นเงินรางวัลหรือสมทบเงินสำรอง",
+    "best_for": "คนที่รูดจ่ายหรือสแกนจ่ายเพลินจนไม่รู้สึกตัวว่าเงินหมดเร็วกว่าปกติ",
+    "limitations": "ร้านค้าบางแห่งรับเฉพาะโอนเงิน ความปลอดภัยในการพกเงินสดต้องระวัง และไม่ครอบคลุมบิลรายเดือนหรือรายการซื้อออนไลน์",
+    "niche_tag_slugs": ["hands-on", "visual-learner", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.8,
+      "avgEase": 3.2,
+      "reviewCount": 27,
+      "workedCount": 19,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 13, "workedCount": 10, "avgPracticality": 4.0, "avgEase": 3.4 },
+        { "nicheTagSlug": "beginner", "reviewCount": 10, "workedCount": 7, "avgPracticality": 3.7, "avgEase": 3.1 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000008",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "วันไม่ใช้จ่าย (No-Spend Day) สัปดาห์ละหนึ่งวัน",
+    "summary": "กำหนดหนึ่งวันในแต่ละสัปดาห์ให้ไม่จ่ายเงินกับของฟุ่มเฟือย โดยใช้ของที่มีในบ้านหรือตู้เย็นให้เกิดประโยชน์สูงสุด",
+    "steps_markdown": "1. เลือกวันที่ตารางชีวิตนิ่งที่สุด เช่น วันพุธหรือวันอาทิตย์ เป็นวันไม่ใช้จ่ายประจำสัปดาห์\n2. เตรียมอาหาร วัตถุดิบในตู้เย็น และพกน้ำดื่มติดตัวไว้ล่วงหน้าหนึ่งวัน\n3. กำหนดข้อยกเว้นชัดเจนเฉพาะเหตุจำเป็นจริง เช่น ค่ารักษาพยาบาลหรือค่าเดินทางกลับบ้านที่หลีกเลี่ยงไม่ได้\n4. ใช้เวลาว่างในวันนั้นกับกิจกรรมไม่มีค่าใช้จ่าย เช่น อ่านหนังสือ เดินเล่น หรือจัดห้อง\n5. ทำเครื่องหมายกากบาทลงปฏิทินทุกสัปดาห์ที่ทำสำเร็จเพื่อดูความสม่ำเสมอรายเดือน",
+    "best_for": "คนที่อยากฝึกหยุดพฤติกรรมซื้อเพราะความเคยชินและลดการใช้จ่ายกระจุกกระจิกโดยไม่ต้องอดทั้งเดือน",
+    "limitations": "ระวังอาการชดเชยในวันถัดไปที่ซื้อหนักกว่าเดิมเพราะรู้สึกถูกบังคับ และไม่เหมาะกับวันที่มีภาระต้องดูแลครอบครัวหรือเดินทางไกล",
+    "niche_tag_slugs": ["budget-friendly", "short-time", "frequent-switch"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.6,
+      "avgEase": 3.9,
+      "reviewCount": 31,
+      "workedCount": 22,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 14, "workedCount": 11, "avgPracticality": 3.8, "avgEase": 4.0 },
+        { "nicheTagSlug": "short-time", "reviewCount": 11, "workedCount": 8, "avgPracticality": 3.5, "avgEase": 3.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Art of Frugal Hedonism",
+        "authors": "Raser-Rowland, A., & Grubb, A.",
+        "publication_year": 2016,
+        "source_name": "Melliodora Publishing",
+        "url": null,
+        "doi": null,
+        "notes": "ชวนปรับมุมมองการใช้ของที่มีอยู่และความสุขที่ไม่ต้องผูกกับค่าใช้จ่ายรายวัน"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000009",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ตรวจและคัดทิ้งสมาชิกรายเดือน (Subscription Audit) ทุกไตรมาส",
+    "summary": "ตั้งรอบทุก 3 เดือนเพื่อไล่เช็กรายการตัดเงินอัตโนมัติทั้งหมด ทั้งแอปสตรีมมิง คลาวด์ เกม และฟิตเนสที่ไม่ได้ใช้จริง",
+    "steps_markdown": "1. เปิดรายการเดินบัญชีย้อนหลัง 90 วันและหน้าระบบสมาชิกในมือถือเพื่อรวมทุกรายการตัดอัตโนมัติ\n2. จดลงตารางสั้นๆ พร้อมยอดต่อเดือน ยอดรวมต่อปี และวันตัดรอบถัดไป\n3. ให้คะแนนความถี่ใช้งานจริง: ใช้ทุกสัปดาห์ (เก็บไว้) เดือนละครั้ง (พิจารณาลดแพ็กเกจ) แทบไม่ได้เปิด (ยกเลิก)\n4. กดยกเลิกรายการที่ไม่คุ้มทันทีและแคปหลักฐานการยกเลิกเก็บไว้เช็กในรอบบิลหน้า\n5. ตั้งแจ้งเตือนในปฏิทินไว้ก่อนวันหมดช่วงทดลองใช้ฟรีอย่างน้อย 2–3 วันเสมอ",
+    "best_for": "คนทำงานและนักศึกษาที่สมัครแอปไว้หลายตัวจนจำยอดรวมที่ถูกตัดอัตโนมัติในแต่ละเดือนไม่ได้",
+    "limitations": "ต้องระวังเงื่อนไขสัญญาผูกมัดรายปีหรือค่าปรับยกเลิกก่อนกำหนด และตรวจว่าไม่ได้ยกเลิกบริการสำรองข้อมูลสำคัญโดยไม่ย้ายไฟล์ออกก่อน",
+    "niche_tag_slugs": ["short-time", "beginner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.8,
+      "reviewCount": 58,
+      "workedCount": 54,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 26, "workedCount": 25, "avgPracticality": 4.8, "avgEase": 4.9 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 23, "workedCount": 22, "avgPracticality": 4.7, "avgEase": 4.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "I Will Teach You to Be Rich",
+        "authors": "Sethi, R.",
+        "publication_year": 2019,
+        "source_name": "Workman Publishing",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการตัดรายจ่ายประจำที่ไม่ได้ให้คุณค่าจริงเพื่อเหลือพื้นที่ให้สิ่งที่ชอบมากขึ้น"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000010",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "คำนวณต้นทุนต่อการใช้งาน (Cost-Per-Use) ก่อนซื้อของราคาสูง",
+    "summary": "หารราคาสินค้าด้วยจำนวนครั้งที่คาดว่าจะใช้งานจริงภายใน 1–2 ปี เพื่อแยกของราคาสูงแต่คุ้มออกจากของถูกที่กองทิ้งไว้",
+    "steps_markdown": "1. ประเมินอย่างซื่อสัตย์ว่าจะหยิบของชิ้นนี้มาใช้จริงกี่ครั้งในหนึ่งปี ไม่ใช่จำนวนครั้งในอุดมคติ\n2. นำราคาสินค้าบวกค่าดูแลรักษาหารด้วยจำนวนครั้งที่คาดว่าจะใช้\n3. เทียบตัวเลขต้นทุนต่อครั้งกับทางเลือกอื่น เช่น ซื้อรุ่นกลาง เช่าใช้ หรือใช้ของเดิมต่อ\n4. ระวังกับดักของลดราคาที่แม้ถูกแต่คาดว่าจะใช้แค่ 1–2 ครั้ง เพราะต้นทุนต่อครั้งยังสูงมาก\n5. เช็กอีกครั้งว่าแม้ต้นทุนต่อครั้งต่ำ ยอดจ่ายก้อนเดียววันนี้ยังอยู่ในงบและไม่เบียดเงินสำรองฉุกเฉิน",
+    "best_for": "ผู้ที่ลังเลระหว่างซื้อของราคาถูกคุณภาพต่ำกับของทนทานที่ใช้บ่อย เช่น รองเท้า กระเป๋า หรือเครื่องมือทำงาน",
+    "limitations": "มักประเมินจำนวนครั้งใช้งานจริงสูงเกินไปในตอนอยากได้ จึงควรเผื่อส่วนลดคาดการณ์ลง 30% และวิธีนี้ไม่ช่วยแก้ปัญหาขาดสภาพคล่องเฉพาะหน้า",
+    "niche_tag_slugs": ["solo-learner", "hands-on", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.1,
+      "reviewCount": 34,
+      "workedCount": 27,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 16, "workedCount": 13, "avgPracticality": 4.3, "avgEase": 4.2 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 11, "workedCount": 9, "avgPracticality": 4.2, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "บันทึกการเทียบต้นทุนต่อครั้งสำหรับเสื้อผ้าและอุปกรณ์ทำงาน",
+        "authors": "ตัวอย่างเริ่มต้นจากกองบรรณาธิการ TrickWise",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ตัวอย่างเริ่มต้น)",
+        "url": null,
+        "doi": null,
+        "notes": "เตือนไม่ให้ใช้สูตรนี้เป็นข้ออ้างซื้อของหรูเกินตัวหากเงินสำรองฉุกเฉินยังไม่พร้อม"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000011",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "แปลงป้ายราคาเป็นชั่วโมงทำงานจริงก่อนตัดสินใจจ่าย",
+    "summary": "คำนวณรายได้สุทธิต่อชั่วโมงหลังหักค่าเดินทางและเวลาเตรียมตัว แล้วแปลงราคาของอยากได้เป็นจำนวนชั่วโมงชีวิตที่ต้องแลก",
+    "steps_markdown": "1. หารายได้สุทธิต่อเดือน หักค่าเดินทางและค่าใช้จ่ายจำเป็นที่เกิดจากการทำงานออกก่อน\n2. หารด้วยจำนวนชั่วโมงทั้งหมดที่ทุ่มให้การงานจริง (รวมเวลาเดินทางและเตรียมตัว)\n3. จดค่าแรงสุทธิต่อชั่วโมงนี้ไว้ในโน้ตมือถือเพื่อให้เรียกดูได้เร็วเวลาเดินห้างหรือไถแอป\n4. ก่อนซื้อของไม่จำเป็น ให้นำราคาตั้งหารด้วยค่าแรงต่อชั่วโมงแล้วถามว่าคุ้มกับเวลางานจำนวนนั้นไหม\n5. ใช้เป็นเกณฑ์เตือนสติสำหรับของตามอารมณ์ ไม่ต้องคำนวณกับอาหารจำเป็นหรือการพักผ่อนเพื่อสุขภาพ",
+    "best_for": "สายทำงานหนักที่มักให้รางวัลตัวเองด้วยการช้อปตามใจจนเหนื่อยซ้ำและเก็บเงินไม่อยู่",
+    "limitations": "ในผู้มีรายได้ไม่คงที่หรือยังเป็นนักศึกษาอาจคำนวณค่าแรงต่อชั่วโมงได้ไม่แน่นอน และไม่ควรตีค่าความสุขหรือเวลาครอบครัวเป็นตัวเงินทุกเรื่อง",
+    "niche_tag_slugs": ["solo-learner", "visual-learner", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.3,
+      "reviewCount": 11,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 6, "workedCount": 6, "avgPracticality": 4.7, "avgEase": 4.5 },
+        { "nicheTagSlug": "short-time", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Your Money or Your Life",
+        "authors": "Robin, V., & Dominguez, J.",
+        "publication_year": 2018,
+        "source_name": "Penguin Books",
+        "url": null,
+        "doi": null,
+        "notes": "นำเสนอแนวคิดพลังงานชีวิต (Life Energy) ที่เชื่อมโยงราคาสินค้ากับเวลาทำงานจริง"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000012",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "จัดงบย้อนกลับ (Reverse Budgeting) ล็อกบิลและออมแล้วใช้ที่เหลือ",
+    "summary": "เหมาะสำหรับคนเกลียดการจดทุกบาท โดยตั้งเป้าหมายเงินออมและค่าใช้จ่ายคงที่ให้เรียบร้อยแล้วใช้เงินก้อนที่เหลืออย่างอิสระ",
+    "steps_markdown": "1. รวมค่าใช้จ่ายคงที่ที่หลีกเลี่ยงไม่ได้ เช่น ค่าที่พัก ค่าน้ำไฟ โทรศัพท์ และค่างวดหนี้ขั้นต่ำ\n2. กำหนดตัวเลขเงินออมและเงินกองสำรองเป้าหมายของเดือนนี้ให้ชัดเจน\n3. ในวันเงินออก กันเงินทั้งสองก้อนนี้ออกไปไว้ในบัญชีเฉพาะสำหรับบิลและเงินออม\n4. ยอดที่เหลือในบัญชีหลักคืองบกินอยู่และความสุขที่สามารถใช้ได้โดยไม่ต้องจดรายชิ้น\n5. เช็กยอดคงเหลือสัปดาห์ละครั้งเพื่อดูว่าต้องชะลอจังหวะการใช้ช่วงปลายเดือนหรือไม่",
+    "best_for": "คนเวลาน้อยที่เคยลองจดรายรับรายจ่ายละเอียดแล้วล้มเลิกภายในหนึ่งสัปดาห์",
+    "limitations": "หากยังมีพฤติกรรมใช้เกินจนเงินหมดก่อนสัปดาห์สุดท้าย หรือไม่รู้จุดรั่วไหลใหญ่ๆ อาจต้องกลับไปรีวิวรายการเดินบัญชีย้อนหลังช่วยหาสาเหตุ",
+    "niche_tag_slugs": ["short-time", "beginner", "frequent-switch"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.6,
+      "reviewCount": 33,
+      "workedCount": 28,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.4, "avgEase": 4.8 },
+        { "nicheTagSlug": "beginner", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.2, "avgEase": 4.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "I Will Teach You to Be Rich",
+        "authors": "Sethi, R.",
+        "publication_year": 2019,
+        "source_name": "Workman Publishing",
+        "url": null,
+        "doi": null,
+        "notes": "หลักการใช้จ่ายอย่างไม่ต้องรู้สึกผิดหลังกันบิลคงที่และเงินออมอัตโนมัติครบแล้ว"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000013",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "กองทุนรอจ่าย (Sinking Funds) ทยอยเก็บรับมือรายจ่ายก้อนใหญ่รายปี",
+    "summary": "กันเงินรายเดือนก้อนเล็กสำหรับรายจ่ายที่รู้ล่วงหน้าแต่ไม่ได้เกิดทุกเดือน เช่น ซ่อมรถ ประกันสุขภาพ หรือค่าเทอม",
+    "steps_markdown": "1. ลิสต์รายจ่ายก้อนใหญ่ที่คาดว่าจะเกิดขึ้นใน 12 เดือนข้างหน้า เช่น ต่อทะเบียนรถ ค่าเช็กระยะ ประกัน หรือกลับบ้านช่วงเทศกาล\n2. ประเมินยอดเงินของแต่ละรายการแล้วหารด้วยจำนวนเดือนที่เหลือก่อนถึงวันจ่ายจริง\n3. สร้างกระเป๋าออมหรือตารางติดตามแยกตามวัตถุประสงค์ เพื่อให้รู้ชัดว่าเงินก้อนนี้มีเจ้าของแล้ว\n4. โอนเงินเข้ากองทุนรอจ่ายเป็นประจำทุกเดือนเหมือนเป็นบิลคงที่รายการหนึ่ง\n5. เมื่อถึงเวลาจ่ายจริง ให้ดึงจากกองนี้โดยไม่ต้องรบกวนเงินสำรองฉุกเฉินหรือรูดบัตรผ่อน",
+    "best_for": "คนทำงานหรือครอบครัวที่มักสะดุดกับบิลรายปีจนต้องหยิบเงินฉุกเฉินหรือสร้างหนี้บัตรเครดิตซ้ำๆ",
+    "limitations": "ต้องใช้เวลาหลายเดือนกว่ายอดจะสะสมทันรอบแรก หากเดือนนี้มีหนี้ดอกเบี้ยสูงหรือไม่มีเงินสำรองฉุกเฉินขั้นต้นเลยควรจัดลำดับความเร่งด่วนก่อน",
+    "niche_tag_slugs": ["hands-on", "writer-notes", "budget-friendly"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.0,
+      "reviewCount": 13,
+      "workedCount": 12,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 7, "workedCount": 7, "avgPracticality": 4.9, "avgEase": 4.1 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 3.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "You Need a Budget",
+        "authors": "Mecham, J.",
+        "publication_year": 2017,
+        "source_name": "HarperBusiness",
+        "url": null,
+        "doi": null,
+        "notes": "หลักการรับมือรายจ่ายจริงที่ไม่ได้เกิดทุกเดือนด้วยการทยอยกันเงินล่วงหน้า"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000014",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ตั้งโอนเงินออมอัตโนมัติในวันถัดจากวันเงินเดือนออก",
+    "summary": "ตั้งคำสั่งโอนเงินประจำในแอปธนาคารให้ทำงานเองหลังเงินเข้า 1 วัน เพื่อลดความเสี่ยงเงินเข้าล่าช้าและตัดขั้นตอนลืมโอน",
+    "steps_markdown": "1. ตรวจสอบวันที่เงินเดือนเข้าบัญชีจริงย้อนหลัง 3 เดือน รวมถึงกรณีตรงกับวันเสาร์อาทิตย์หรือวันหยุด\n2. ตั้งวันโอนอัตโนมัติช้ากว่าวันเงินออกปกติ 1 วันทำการ เพื่อลดโอกาสโอนไม่สำเร็จเพราะยอดยังไม่เข้า\n3. กำหนดให้โอนไปยังบัญชีเงินออมหรือกระเป๋าเงินสำรองฉุกเฉินที่ไม่ใช้จ่ายประจำวัน\n4. เปิดแจ้งเตือนผลลัพธ์การโอนเพื่อตรวจว่าคำสั่งทำงานเรียบร้อยทุกเดือน\n5. เผื่อเงินกันชนขั้นต่ำไว้ในบัญชีหลักเสมอ เพื่อไม่ให้กระทบรายการหักบิลอัตโนมัติอื่น",
+    "best_for": "มนุษย์เงินเดือนและคนที่มีรายได้ประจำตรงวันทุกเดือนและอยากสร้างระบบออมที่ไม่ต้องคอยจำ",
+    "limitations": "ไม่เหมาะกับฟรีแลนซ์หรือผู้ที่รายได้เข้าไม่ตรงวัน เพราะอาจเกิดยอดไม่พอหรือโอนตัดซ้ำได้ จึงควรใช้การโอนด้วยตัวเองเมื่อรายได้เข้าจริงแทน",
+    "niche_tag_slugs": ["short-time", "beginner", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.8,
+      "reviewCount": 60,
+      "workedCount": 55,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 27, "workedCount": 25, "avgPracticality": 4.8, "avgEase": 4.9 },
+        { "nicheTagSlug": "beginner", "reviewCount": 22, "workedCount": 20, "avgPracticality": 4.6, "avgEase": 4.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "หลักการออกแบบระบบอัตโนมัติให้พฤติกรรมดีเกิดขึ้นเองโดยไม่ต้องตัดสินใจซ้ำทุกเดือน"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000015",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "บันไดเพิ่มการออมทีละ 1% (Savings Escalator) ทุกไตรมาส",
+    "summary": "เริ่มออมจากสัดส่วนที่เบาที่สุดแล้วขยับขึ้นเพียง 1% ทุก 3 เดือนหรือทุกครั้งที่ได้ขึ้นเงินเดือนเพื่อให้ไลฟ์สไตล์ปรับตัวทัน",
+    "steps_markdown": "1. เริ่มต้นจากอัตราออมที่ทำได้แน่นอนโดยไม่รู้สึกตึง เช่น 5% ของรายได้สุทธิ\n2. ตั้งแจ้งเตือนในปฏิทินทุกต้นไตรมาสหรือหลังรู้ผลปรับเงินเดือนประจำปี\n3. เมื่อครบกำหนด ให้เพิ่มยอดออมขึ้นเพียง 1% เช่น จาก 5% เป็น 6%\n4. หากได้ปรับรายได้เพิ่มขึ้น ให้กันส่วนเพิ่มอย่างน้อยครึ่งหนึ่งเข้าเงินออมหรือปลดหนี้ก่อนขยายค่าใช้จ่าย\n5. หยุดขยับชั่วคราวได้เมื่อถึงช่วงมีภาระจำเป็น เช่น ดูแลครอบครัวหรือสร้างเงินสำรองก้อนแรก",
+    "best_for": "คนที่รู้สึกว่าการหักออมก้อนใหญ่ทันทีตึงเกินไปจนล้มเลิกง่ายและอยากค่อยๆ เพิ่มวินัยระยะยาว",
+    "limitations": "การเพิ่มทีละ 1% อาจช้าหากยังมีหนี้ดอกเบี้ยสูงหรือไม่มีเงินสำรองฉุกเฉินเลย และต้องหยุดเพิ่มหากค่าครองชีพพุ่งสูงกว่ารายได้",
+    "niche_tag_slugs": ["beginner", "short-time", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.6,
+      "reviewCount": 37,
+      "workedCount": 33,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 18, "workedCount": 16, "avgPracticality": 4.5, "avgEase": 4.7 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.4, "avgEase": 4.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
+        "authors": "Thaler, R. H., & Sunstein, C. R.",
+        "publication_year": 2008,
+        "source_name": "Yale University Press",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายแนวคิด Save More Tomorrow ที่ผูกการเพิ่มเงินออมไว้กับการขยับรายได้ในอนาคต"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000016",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "แยกบัญชีค่าใช้จ่ายจำเป็นออกจากบัญชีตามใจคนละธนาคาร",
+    "summary": "สร้างกำแพงกายภาพระหว่างเงินจ่ายบิลจำเป็นกับเงินใช้เที่ยวหรือช้อปปิ้ง เพื่อป้องกันการเผลอดึงเงินค่าเช่ามาจ่ายของอยากได้",
+    "steps_markdown": "1. ใช้บัญชีธนาคารแรกสำหรับรับรายได้และจ่ายเฉพาะรายการจำเป็น เช่น ที่พัก น้ำไฟ อินเทอร์เน็ต และหนี้\n2. เปิดบัญชีธนาคารที่สองสำหรับเงินใช้จ่ายตามใจ โดยเลือกแอปที่ใช้งานง่ายและไม่คิดค่ารักษาบัญชี\n3. โอนเฉพาะงบตามใจที่ตั้งไว้จากบัญชีแรกเข้าบัญชีที่สองเมื่อเริ่มรอบเดือน\n4. นำไอคอนแอปธนาคารที่รับรายได้และจ่ายบิลไปซ่อนไว้ในโฟลเดอร์หน้าหลังของมือถือ\n5. เช็กยอดบัญชีแรกเฉพาะวันจ่ายบิลหรือวันทบทวนการเงิน เพื่อลดการเผลอโอนเงินจำเป็นข้ามมาใช้",
+    "best_for": "คนที่ใช้บัญชีเดียวปนทุกอย่างจนไม่รู้ว่ายอดที่โชว์บนหน้าจอมีเงินค่าห้องหรือค่าบิลรอตัดอยู่เท่าไร",
+    "limitations": "ต้องดูแลรหัสผ่านและยอดคงเหลือของสองแอปมากขึ้น และระวังเงื่อนไขค่ารักษาบัญชีหากปล่อยให้บัญชีใดไม่มีความเคลื่อนไหวนานเกินไป",
+    "niche_tag_slugs": ["visual-learner", "beginner", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.1,
+      "reviewCount": 32,
+      "workedCount": 27,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.3, "avgEase": 4.2 },
+        { "nicheTagSlug": "beginner", "reviewCount": 13, "workedCount": 11, "avgPracticality": 4.1, "avgEase": 4.0 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000017",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "จดนับเฉพาะยอดกาแฟและค่าส่งอาหารรายวันแบบเบาแรง",
+    "summary": "แทนที่จะจดทุกบาททุกรายการจนหมดไฟ ให้เลือกจดเฉพาะหมวดรั่วไหลเล็กๆ ที่จ่ายบ่อยที่สุดเพียง 1–2 หมวดเป็นเวลา 14 วัน",
+    "steps_markdown": "1. เดาหนึ่งถึงสองหมวดที่คุณรู้สึกว่าจ่ายบ่อยที่สุด เช่น เครื่องดื่มแก้วละไม่ถึงร้อยหรือค่าส่งอาหาร\n2. สร้างโน้ตสั้นหรือตารางขีดนับในมือถือ แล้วจดเฉพาะวันที่และราคาของหมวดนั้นอย่างเดียว\n3. ห้ามตำหนิตัวเองระหว่างเก็บข้อมูลสองสัปดาห์แรก ให้เน้นเห็นตัวเลขความจริงก่อน\n4. เมื่อครบ 14 วัน รวมยอดและคูณสองเพื่อเห็นภาพรวมรายเดือนที่แท้จริง\n5. เลือกปรับแค่จุดที่ลดได้ง่ายที่สุดโดยยังมีความสุข เช่น ลดรอบสั่งเดลิเวอรีจาก 5 เหลือ 3 ครั้งต่อสัปดาห์",
+    "best_for": "คนที่เกลียดการทำบัญชีทั้งเดือนแต่อยากจับจุดรั่วไหลเงียบๆ ที่กินงบไปทีละน้อย",
+    "limitations": "วิธีนี้ช่วยลดเฉพาะหมวดที่เลือกติดตาม จึงอาจพลาดรายจ่ายก้อนใหญ่หรือค่าธรรมเนียมแฝงในหมวดอื่นหากไม่ตรวจสรุปบัญชีภาพรวมร่วมด้วย",
+    "niche_tag_slugs": ["short-time", "frequent-switch", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 4.7,
+      "reviewCount": 29,
+      "workedCount": 24,
+      "expertAvgPracticality": 4.0,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 13, "workedCount": 11, "avgPracticality": 4.1, "avgEase": 4.8 },
+        { "nicheTagSlug": "short-time", "reviewCount": 12, "workedCount": 10, "avgPracticality": 3.9, "avgEase": 4.6 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000018",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "วางแผนเมนูทั้งสัปดาห์ก่อนซื้อของเข้าตู้เย็นพร้อมเพดานงบ",
+    "summary": "เช็กของเหลือในครัวแล้วร่างเมนูง่ายๆ 5–7 มื้อก่อนเดินเข้าซูเปอร์มาร์เก็ต ช่วยลดทั้งค่าอาหารและของเน่าเสียทิ้ง",
+    "steps_markdown": "1. เปิดดูตู้เย็นและตู้กับข้าวเพื่อนำวัตถุดิบที่ใกล้หมดอายุมาวางเป็นตัวตั้งเมนูสัปดาห์นี้\n2. ร่างเมนูหลักที่ใช้วัตถุดิบร่วมกันได้ เช่น เนื้อสัตว์และผักชุดเดียวปรับปรุงได้ 2–3 เมนู\n3. เขียนรายการของที่ต้องซื้อจริงพร้อมเพดานงบทั้งหมดของรอบสัปดาห์\n4. ไม่เดินซื้อของตอนหิวและยึดรายการที่จดไว้เป็นหลัก ยกเว้นของจำเป็นที่ราคาถูกกว่าปกติชัดเจน\n5. จดยอดจริงหลังจ่ายเงินเพื่อนำมาปรับเพดานงบในสัปดาห์ถัดไปให้แม่นขึ้น",
+    "best_for": "คนทำอาหารเองหรือครอบครัวที่มักซื้อของสดเข้าบ้านเยอะเกินไปแล้วทิ้งเสียในตู้เย็นทุกอาทิตย์",
+    "limitations": "ต้องใช้เวลาเตรียมเมนูและปรุงอาหาร หากงานยุ่งมากจนไม่มีเวลาทำจริงอาจกลายเป็นซื้อของสดทิ้งซ้ำเดิม จึงควรเริ่มแค่ 3–4 มื้อต่อสัปดาห์ก่อน",
+    "niche_tag_slugs": ["hands-on", "budget-friendly", "writer-notes"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 3.7,
+      "reviewCount": 10,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.7, "avgEase": 3.8 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.6, "avgEase": 3.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Art of Frugal Hedonism",
+        "authors": "Raser-Rowland, A., & Grubb, A.",
+        "publication_year": 2016,
+        "source_name": "Melliodora Publishing",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการวางแผนใช้ของที่มีให้คุ้มค่าและลดขยะอาหารในครัวเรือน"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000019",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "สลับกิจกรรมพักผ่อนเป็นตัวเลือกฟรีก่อนใช้จ่าย (Free-First Swap)",
+    "summary": "จัดลิสต์กิจกรรมเติมพลังที่ไม่ต้องเสียเงินไว้ล่วงหน้า เพื่อหยิบมาใช้แทนการเดินห้างหรือช้อปออนไลน์เวลาเบื่อหรือเครียด",
+    "steps_markdown": "1. เขียนลิสต์กิจกรรมพักผ่อนที่ชอบและทำได้ฟรี 8–10 อย่าง เช่น เดินสวน ยืมหนังสือห้องสมุด ดูสารคดีฟรี หรือทำอาหารเล่น\n2. แยกเวลาที่คุณมักเผลอใช้เงินเพราะความเบื่อ เช่น เย็นวันศุกร์หรือบ่ายวันเสาร์\n3. เมื่อรู้สึกอยากใช้เงินแก้เครียด ให้ลองทำกิจกรรมจากลิสต์ฟรีอย่างน้อย 1 อย่างก่อน\n4. ถ้ายังอยากออกไปเจอเพื่อนให้เลือกนัดสวนสาธารณะหรือสลับทำอาหารกินกันที่บ้านแทนร้านแพงทุกครั้ง\n5. เก็บงบความบันเทิงไว้ใช้เฉพาะกิจกรรมที่ให้คุณค่าและความทรงจำจริงๆ",
+    "best_for": "คนที่พบว่าค่าใช้จ่ายหมวดบันเทิงพุ่งสูงขึ้นเพราะใช้การซื้อของหรือเดินห้างเป็นการระบายความเครียด",
+    "limitations": "ต้องระวังไม่ตัดกิจกรรมเข้าสังคมหรือความสุขทั้งหมดจนรู้สึกกดดันเกินไป และควรตั้งงบความบันเทิงที่เหมาะสมไว้ควบคู่เสมอ",
+    "niche_tag_slugs": ["budget-friendly", "frequent-switch", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.7,
+      "avgEase": 4.2,
+      "reviewCount": 21,
+      "workedCount": 16,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 11, "workedCount": 9, "avgPracticality": 3.9, "avgEase": 4.3 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 8, "workedCount": 6, "avgPracticality": 3.6, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Art of Frugal Hedonism",
+        "authors": "Raser-Rowland, A., & Grubb, A.",
+        "publication_year": 2016,
+        "source_name": "Melliodora Publishing",
+        "url": null,
+        "doi": null,
+        "notes": "นำเสนอแนวทางหาความสุขจากการพักผ่อนที่ไม่พึ่งการบริโภคเป็นหลัก"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000020",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ออมเศษปัดยอด (Round-Up Micro-Saving) ทุกครั้งที่สแกนจ่าย",
+    "summary": "ปัดเศษยอดจ่ายขึ้นเป็นหลักสิบหรือหลักร้อยถัดไป แล้วโอนส่วนต่างเก็บเข้ากระเป๋าออมโดยแทบไม่รู้สึกกระทบกระเป๋า",
+    "steps_markdown": "1. กำหนดกติกาปัดเศษที่เหมาะกับงบตัวเอง เช่น ปัดขึ้นหลักสิบ (จ่าย 63 บาท ออมเพิ่ม 7 บาท) หรือหลักร้อยสำหรับยอดใหญ่\n2. เลือกทำอัตโนมัติผ่านฟีเจอร์ของแอปธนาคารที่รองรับ หรือรวมยอดปัดเศษโอนทีเดียวทุกเย็นวันอาทิตย์\n3. เก็บเงินส่วนต่างนี้ไว้ในกระเป๋าเป้าหมายเล็กๆ เช่น เงินซ่อมของใช้หรือเงินเที่ยวทริปสั้น\n4. ตรวจดูยอดสะสมเดือนละครั้งเพื่อเพิ่มแรงจูงใจในการรักษาวินัย\n5. หยุดปัดเศษชั่วคราวหากเงินในบัญชีหลักเริ่มตึงใกล้หมดเดือน",
+    "best_for": "มือใหม่ที่ไม่เคยเก็บเงินได้มาก่อนและต้องการเห็นยอดออมค่อยๆ ขยับขึ้นโดยไม่รู้สึกถูกจำกัด",
+    "limitations": "ยอดสะสมต่อเดือนมักไม่สูงพอจะแทนเงินออมหลักหรือเงินสำรองฉุกเฉินได้ และอาจทำให้เผลอรู้สึกว่าจ่ายเยอะเท่าไรก็ออมเยอะขึ้นตาม",
+    "niche_tag_slugs": ["beginner", "short-time", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.4,
+      "avgEase": 4.8,
+      "reviewCount": 38,
+      "workedCount": 29,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 19, "workedCount": 16, "avgPracticality": 3.6, "avgEase": 4.9 },
+        { "nicheTagSlug": "short-time", "reviewCount": 12, "workedCount": 9, "avgPracticality": 3.3, "avgEase": 4.7 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000021",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "สูตรแบ่งเงินก้อนพิเศษ 50/50 (Windfall Rule)",
+    "summary": "เมื่อได้รับโบนัส เงินคืนภาษี หรือรายได้พิเศษนอกแผน ให้แบ่งครึ่งเพื่ออนาคตและครึ่งหนึ่งให้รางวัลตัวเองอย่างไม่รู้สึกผิด",
+    "steps_markdown": "1. ตกลงกติกาไว้กับตัวเองล่วงหน้าก่อนเงินก้อนเข้า เพราะตอนเห็นเงินเข้ามักตัดสินใจด้วยอารมณ์ได้ง่าย\n2. แบ่ง 50% แรกไปเติมเงินสำรองฉุกเฉินที่ยังไม่ครบ โปะหนี้ดอกเบี้ยสูง หรือกองทุนรอจ่ายรายปี\n3. แบ่ง 50% หลังเป็นงบตามใจหรือเป้าหมายความสุข เช่น ท่องเที่ยวหรือซื้อของที่รอมานาน\n4. หากยังมีหนี้ดอกเบี้ยสูงเร่งด่วน สามารถปรับสัดส่วนเป็น 80/20 ชั่วคราวจนปลดหนี้ได้\n5. โอนแยกสองก้อนทันทีในวันที่เงินเข้าเพื่อไม่ให้ละลายหายไปกับรายจ่ายจุกจิกรายวัน",
+    "best_for": "คนทำงานและฟรีแลนซ์ที่มักใช้โบนัสหรือเงินพิเศษหมดไวภายในไม่กี่สัปดาห์โดยไม่เหลือเป็นฐานออม",
+    "limitations": "เงินคืนหรือรายได้พิเศษบางก้อนอาจมีภาระภาษีหรือค่าใช้จ่ายประจำปีที่ต้องกันออกก่อนแบ่งสัดส่วนจึงต้องตรวจยอดสุทธิที่แท้จริงเสมอ",
+    "niche_tag_slugs": ["beginner", "short-time", "visual-learner"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.5,
+      "reviewCount": 44,
+      "workedCount": 40,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 20, "workedCount": 18, "avgPracticality": 4.6, "avgEase": 4.6 },
+        { "nicheTagSlug": "visual-learner", "reviewCount": 14, "workedCount": 13, "avgPracticality": 4.7, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Psychology of Money: Timeless Lessons on Wealth, Greed, and Happiness",
+        "authors": "Housel, M.",
+        "publication_year": 2020,
+        "source_name": "Harriman House",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการสร้างแผนการเงินที่มีพื้นที่ยืดหยุ่นทางอารมณ์เพื่อให้ทำได้ยาวนาน"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000022",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ปลดหนี้แบบก้อนหิมะ (Debt Snowball) เคลียร์ยอดเล็กสุดก่อน",
+    "summary": "จ่ายขั้นต่ำทุกก้อนตามกำหนด แล้วทุ่มเงินโปะที่เหลือทั้งหมดใส่หนี้ยอดคงเหลือน้อยที่สุดก่อนเพื่อสร้างชัยชนะแรกเร็วๆ",
+    "steps_markdown": "1. ลิสต์หนี้ทุกก้อนเรียงจากยอดคงเหลือน้อยที่สุดไปมากที่สุด พร้อมจดค่างวดขั้นต่ำและวันครบกำหนด\n2. ตั้งงบชำระขั้นต่ำทุกก้อนให้ตรงเวลาเสมอเพื่อไม่ให้เสียค่าปรับและเครดิต\n3. นำเงินส่วนเกินทั้งหมดที่จัดสรรได้ในเดือนนั้นไปโปะหนี้ก้อนที่ยอดเล็กที่สุด\n4. เมื่อก้อนเล็กปิดลงได้ ให้รวมค่างวดเดิมของก้อนนั้นไปทบเพิ่มกับหนี้ก้อนถัดไปเหมือนก้อนหิมะ\n5. ทำต่อเนื่องพร้อมกันเงินสำรองฉุกเฉินขนาดเล็กไว้กันไม่ให้ต้องก่อหนี้ใหม่ระหว่างทาง",
+    "best_for": "คนที่มีหนี้หลายก้อนและรู้สึกท้อแท้ ต้องการเห็นจำนวนบิลลดลงไวๆ เพื่อให้มีกำลังใจลุยต่อ",
+    "limitations": "ในเชิงตัวเลขอาจเสียดอกเบี้ยรวมสูงกว่าวิธีเน้นดอกเบี้ยสูง (Avalanche) หากก้อนใหญ่มีอัตราดอกเบี้ยสูงกว่ามาก และควรเช็กเงื่อนไขค่าธรรมเนียมปิดหนี้ก่อนกำหนดของแต่ละสัญญา",
+    "niche_tag_slugs": ["beginner", "hands-on", "visual-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.3,
+      "reviewCount": 48,
+      "workedCount": 42,
+      "expertAvgPracticality": 4.2,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 22, "workedCount": 20, "avgPracticality": 4.6, "avgEase": 4.5 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.4, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Total Money Makeover",
+        "authors": "Ramsey, D.",
+        "publication_year": 2003,
+        "source_name": "Thomas Nelson",
+        "url": null,
+        "doi": null,
+        "notes": "นำเสนอวิธีปลดหนี้แบบ Debt Snowball ที่เน้นแรงขับทางพฤติกรรมและกำลังใจ"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000023",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ปลดหนี้แบบหิมะถล่ม (Debt Avalanche) เน้นดอกเบี้ยสูงสุดก่อน",
+    "summary": "เรียงลำดับโปะหนี้จากอัตราดอกเบี้ยที่แท้จริงสูงที่สุดลงมา เพื่อประหยัดต้นทุนดอกเบี้ยรวมและปิดหนี้ทั้งหมดได้เร็วที่สุดในทางคณิตศาสตร์",
+    "steps_markdown": "1. รวบรวมหนี้ทั้งหมดพร้อมตรวจอัตราดอกเบี้ยที่แท้จริงต่อปีและยอดขั้นต่ำจากใบแจ้งหนี้ล่าสุด\n2. เรียงรายการหนี้จากดอกเบี้ยสูงสุดไปต่ำสุด โดยยังคงจ่ายขั้นต่ำให้ครบทุกสัญญาตรงเวลา\n3. ทุ่มเงินส่วนเกินทั้งหมดไปโปะก้อนที่ดอกเบี้ยแพงที่สุด (เช่น หนี้บัตรกดเงินสดหรือยอดค้างชำระบัตรเครดิต)\n4. เมื่อปิดก้อนแรกหมด ให้นำเงินก้อนนั้นทั้งหมดไปสมทบโปะก้อนดอกเบี้ยสูงลำดับถัดไป\n5. เช็กเงื่อนไขลดต้นลดดอกหรือค่าธรรมเนียมปิดก่อนกำหนดกับสถาบันการเงินเจ้าของสัญญาทุกครั้ง",
+    "best_for": "สายวิเคราะห์ตัวเลขที่มีวินัยดีและต้องการลดภาระดอกเบี้ยรวมให้ต่ำที่สุดเท่าที่ทำได้",
+    "limitations": "หากหนี้ก้อนดอกเบี้ยสูงมียอดใหญ่มาก อาจใช้เวลานานกว่าจะปิดก้อนแรกได้สำเร็จจนเกิดความท้อได้ง่าย หากขาดกำลังใจอาจสลับมาใช้ Snowball บางช่วงได้",
+    "niche_tag_slugs": ["writer-notes", "hands-on", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 3.5,
+      "reviewCount": 43,
+      "workedCount": 36,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 6,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 19, "workedCount": 16, "avgPracticality": 4.8, "avgEase": 3.7 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 15, "workedCount": 13, "avgPracticality": 4.7, "avgEase": 3.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Get Good with Money",
+        "authors": "Aliche, T.",
+        "publication_year": 2021,
+        "source_name": "Rodale Books",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายการเปรียบเทียบระหว่างวิธี Debt Avalanche กับ Snowball พร้อมเกณฑ์เลือกใช้ให้เหมาะกับตนเอง"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000024",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "สร้างเงินสำรองฉุกเฉินเป็นขั้นบันได 1-3-6 เดือน",
+    "summary": "ซอยเป้าหมายเงินสำรองก้อนใหญ่ที่ดูไกลเกินเอื้อมออกเป็น 3 ระดับย่อย คือ 1 เดือน 3 เดือน และ 6 เดือนของค่าใช้จ่ายจำเป็น",
+    "steps_markdown": "1. คำนวณค่าใช้จ่ายจำเป็นเพื่อการอยู่รอดต่อเดือนเท่านั้น (ไม่รวมค่ากินหรู เที่ยว หรือช้อปปิ้ง)\n2. ตั้งด่านแรกที่ 1 เดือนก่อน (หรือเริ่มจากกองเล็กฉุกเฉินเร่งด่วน) เพื่อให้เห็นชัยชนะเร็วและลดการพึ่งหนี้\n3. เก็บเงินก้อนนี้ไว้ในบัญชีสภาพคล่องสูง ความเสี่ยงต่ำ และถอนได้จริงเมื่อเกิดเหตุฉุกเฉินเท่านั้น\n4. เมื่อครบ 1 เดือนแล้วจึงขยับเป้าไป 3 เดือน และขยายเป็น 6 เดือนหรือมากกว่านั้นหากรายได้ไม่มั่นคง\n5. เขียนนิยามคำว่าฉุกเฉินแปะไว้ชัด เช่น ตกงาน เจ็บป่วย หรือซ่อมเครื่องมือทำมาหากิน ไม่ใช่โปรโมชันลดราคา",
+    "best_for": "ทุกคนที่เพิ่งเริ่มวางแผนการเงินและต้องการเกราะป้องกันชีวิตก่อนขยับไปเป้าหมายระยะยาวอื่น",
+    "limitations": "ต้องใช้ความอดทนสูงในช่วงปีแรก โดยเฉพาะผู้ที่มีภาระเลี้ยงดูครอบครัวหรือหนี้สินสูง ซึ่งอาจต้องคงด่าน 1 เดือนไว้ก่อนระหว่างเร่งเคลียร์หนี้ดอกเบี้ยแพง",
+    "niche_tag_slugs": ["beginner", "visual-learner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.9,
+      "avgEase": 3.8,
+      "reviewCount": 65,
+      "workedCount": 58,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 6,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 31, "workedCount": 27, "avgPracticality": 4.9, "avgEase": 3.9 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 24, "workedCount": 21, "avgPracticality": 4.8, "avgEase": 3.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "All Your Worth: The Ultimate Lifetime Money Plan",
+        "authors": "Warren, E., & Tyagi, A. W.",
+        "publication_year": 2005,
+        "source_name": "Free Press",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นบทบาทของเงินสำรองฉุกเฉินในฐานะกันชนก่อนรับความเสี่ยงทางการเงินอื่น"
+      },
+      {
+        "ref_type": "book",
+        "title": "Get Good with Money",
+        "authors": "Aliche, T.",
+        "publication_year": 2021,
+        "source_name": "Rodale Books",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายการแบ่งระดับเงินสำรองให้เหมาะกับความมั่นคงของรายได้และภาระครอบครัว"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000025",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "วางแผนถอนเงินสดและชำระเงินเพื่อลดค่าธรรมเนียมแฝง",
+    "summary": "รวมรอบถอนเงินสดในเขตและเลือกช่องทางจ่ายที่ไม่มีค่าธรรมเนียม เพื่อลดเงินรั่วไหลครั้งละ 15–30 บาทที่สะสมมากทั้งปี",
+    "steps_markdown": "1. เปิดดูรายการเดินบัญชีย้อนหลัง 2 เดือนและบวกยอดค่าธรรมเนียมกดเงิน โอน หรือจ่ายบิลทั้งหมด\n2. กำหนดรอบถอนเงินสดสัปดาห์ละหรือสองสัปดาห์ละครั้งจากตู้ในเครือข่ายเดียวกันและในเขตเดียวกัน\n3. เปลี่ยนการจ่ายบิลประจำมาใช้ช่องทางออนไลน์หรือแอปธนาคารที่ไม่คิดค่าธรรมเนียม\n4. ตรวจสอบเงื่อนไขค่าธรรมเนียมรายปีของบัตรเอทีเอ็มหรือบัตรเดบิตที่ไม่ได้ใช้งานแล้ว\n5. บันทึกส่วนที่ประหยัดได้ต่อปีเพื่อนำไปสมทบกองทุนฉุกเฉินหรือค่าใช้จ่ายจำเป็น",
+    "best_for": "คนที่ต้องกดเงินสดบ่อย ตระเวนทำงานต่างจังหวัด หรือจ่ายบิลผ่านเคาน์เตอร์หลายแห่งทุกเดือน",
+    "limitations": "ในพื้นที่ชนบทหรือยามฉุกเฉินที่ไม่มีตู้ธนาคารเดียวกันใกล้ตัว ย่อมต้องยอมจ่ายค่าธรรมเนียมเพื่อความปลอดภัยและความสะดวกเป็นหลัก",
+    "niche_tag_slugs": ["budget-friendly", "short-time", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.8,
+      "avgEase": 4.4,
+      "reviewCount": 25,
+      "workedCount": 21,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.0, "avgEase": 4.5 },
+        { "nicheTagSlug": "short-time", "reviewCount": 9, "workedCount": 7, "avgPracticality": 3.7, "avgEase": 4.3 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000026",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ตั้งตัดบัญชีบัตรเครดิตเต็มจำนวนอัตโนมัติทุกเดือน",
+    "summary": "ใช้บัตรเครดิตเสมือนบัตรจ่ายเงินสดที่มีเงินรองรับอยู่จริงแล้ว พร้อมตั้งหักเต็มจำนวนเพื่อเลี่ยงดอกเบี้ยค้างชำระ",
+    "steps_markdown": "1. เปิดใช้เฉพาะเมื่อมีเงินสดพร้อมจ่ายครบทุกยอดที่รูดได้จริงในบัญชีธนาคารที่ผูกไว้\n2. ตั้งคำสั่งตัดบัญชีอัตโนมัติแบบเต็มจำนวน (Full Payment) ไม่ใช่ยอดขั้นต่ำ\n3. จดหรือกันเงินสดตามยอดที่รูดไปไว้ในกระเป๋าพักเงินทันทีหลังรูดซื้อทุกครั้ง\n4. ตั้งแจ้งเตือนวันครบกำหนดล่วงหน้า 3–5 วันเพื่อตรวจยอดเงินในบัญชีและรายการผิดปกติ\n5. หากเดือนใดไม่สามารถจ่ายเต็มจำนวนได้ ให้หยุดรูดเพิ่มชั่วคราวแล้วจัดแผนปิดหนี้ดอกเบี้ยสูงก่อน",
+    "best_for": "ผู้มีบัตรเครดิตที่อยากได้ความสะดวกและเก็บประวัติเครดิตดีโดยไม่เสียดอกเบี้ยและค่าปรับล่าช้า",
+    "limitations": "ไม่เหมาะกับผู้ที่ยังไม่สามารถคุมวงเงินรูดตามงบจริงได้ และต้องตรวจยอดใบแจ้งหนี้ทุกเดือนเผื่อมีรายการตัดซ้ำหรือทุจริตก่อนวันตัดบัญชี",
+    "niche_tag_slugs": ["short-time", "hands-on", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.4,
+      "reviewCount": 51,
+      "workedCount": 46,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 22, "workedCount": 20, "avgPracticality": 4.8, "avgEase": 4.5 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 19, "workedCount": 17, "avgPracticality": 4.7, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "I Will Teach You to Be Rich",
+        "authors": "Sethi, R.",
+        "publication_year": 2019,
+        "source_name": "Workman Publishing",
+        "url": null,
+        "doi": null,
+        "notes": "ย้ำกฎการใช้บัตรเครดิตเฉพาะวงเงินที่จ่ายเต็มได้จริงและตั้งตัดอัตโนมัติทุกเดือน"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000027",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "โฟลเดอร์พักของอยากได้ (Wishlist Cooling Folder) พร้อมวันทบทวน",
+    "summary": "แทนที่จะลบของที่อยากได้ทิ้งจนอัดอั้น ให้เก็บรูปกับลิงก์ลงโน้ตเฉพาะพร้อมระบุวันที่จะกลับมาเปิดดูในอีก 30 วัน",
+    "steps_markdown": "1. สร้างอัลบั้มหรือโน้ตในมือถือชื่อ พักใจก่อนซื้อ เพื่อรวมภาพหน้าจอของที่อยากได้\n2. ใส่ข้อมูล 3 อย่างใต้ภาพทุกครั้ง: ราคา เหตุผลที่อยากได้ และวันที่ครบกำหนดกลับมาทบทวน (บวก 14–30 วัน)\n3. ปิดแอปช้อปปิ้งทันทีโดยไม่ต้องเก็บไว้ในตะกร้าที่มีป้ายลดเวลากระพริบเตือน\n4. สิ้นเดือนเปิดไล่ดูเฉพาะรายการที่ครบกำหนด จะพบว่าของเกินครึ่งไม่ได้อยากได้แล้ว\n5. รายการที่ยังจำเป็นจริงค่อยย้ายเข้าเป้าหมายเก็บเงินรอซื้อในงบเดือนหน้า",
+    "best_for": "สายภาพที่ชอบดูสินค้าสวยๆ แต่ไม่อยากเผลอกดซื้อเพราะความรู้สึกกลัวพลาดของดี",
+    "limitations": "ต้องไม่แอบเปิดดูโฟลเดอร์ทุกวันจนกลายเป็นกระตุ้นความอยากซื้อซ้ำ และไม่เหมาะกับสิ่งของจำเป็นเร่งด่วนในชีวิตประจำวัน",
+    "niche_tag_slugs": ["visual-learner", "beginner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.5,
+      "reviewCount": 9,
+      "workedCount": 8,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 6, "workedCount": 6, "avgPracticality": 4.7, "avgEase": 4.7 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 4.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "บันทึกผลการใช้โฟลเดอร์พักใจ 30 วันเพื่อลดการช้อปปิ้งออนไลน์",
+        "authors": "ตัวอย่างเริ่มต้นจากกองบรรณาธิการ TrickWise",
+        "publication_year": 2026,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ตัวอย่างเริ่มต้น)",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยให้ผู้ทดลองไม่รู้สึกถูกห้ามซื้อทันที จึงลดแรงกดดันและคัดกรองของที่อยากได้จริงได้ดีขึ้น"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000028",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "เช็กราคาต่อหน่วย (Price-Per-Unit) ก่อนหยิบแพ็กใหญ่ในซูเปอร์",
+    "summary": "นำราคามาหารน้ำหนักหรือปริมาตรจริงทุกครั้งเพื่อตรวจสอบว่าแพ็กจัมโบ้หรือโปรซื้อคู่ถูกกว่าขนาดปกติจริงหรือไม่",
+    "steps_markdown": "1. มองหาป้ายราคาต่อกรัม มิลลิลิตร หรือต่อชิ้นที่มุมชั้นวาง หรือกดเครื่องคิดเลขในมือถือหารเร็วๆ\n2. เปรียบเทียบแบรนด์หลักกับแบรนด์รองและเทียบขนาดกลางกับขนาดใหญ่\n3. ระวังสินค้าที่แพ็กเกจดูใหญ่กว่าแต่ปรับลดปริมาณสุทธิลง\n4. เลือกซื้อแพ็กใหญ่เฉพาะของที่ใช้หมดทันวันหมดอายุและมีที่จัดเก็บในบ้านเพียงพอ\n5. จดราคาต่อหน่วยของของใช้ประจำ 5–8 อย่างไว้เป็นราคากลางส่วนตัวเพื่อรู้ทันทีเมื่อเจอโปรคุ้มจริง",
+    "best_for": "ผู้รับผิดชอบซื้อของเข้าบ้าน นักศึกษาอยู่หอ และสายลงมือทำที่ชอบคุมต้นทุนอาหารและของใช้ประจำวัน",
+    "limitations": "การซื้อแพ็กใหญ่เกินความจำเป็นอาจจมเงินสดและเสี่ยงของเสื่อมคุณภาพก่อนใช้หมดหากงบรายสัปดาห์ยังตึงอยู่",
+    "niche_tag_slugs": ["budget-friendly", "hands-on", "short-time"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.1,
+      "avgEase": 4.5,
+      "reviewCount": 36,
+      "workedCount": 31,
+      "expertAvgPracticality": 4.0,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 18, "workedCount": 16, "avgPracticality": 4.2, "avgEase": 4.6 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.1, "avgEase": 4.4 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000029",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "เก็บใบเสร็จและรีวิวพฤติกรรมใช้เงินทุก 2 สัปดาห์",
+    "summary": "รวบรวมใบเสร็จและสลิปสำคัญไว้ในซองเดียวแล้วเปิดเช็กทุกสองสัปดาห์ เพื่อเห็นภาพรวมโดยไม่เครียดกับการจดรายวัน",
+    "steps_markdown": "1. เตรียมซองกระดาษหรือโฟลเดอร์รูปในมือถือสำหรับใส่ใบเสร็จและสลิปค่าใช้จ่ายสำคัญ\n2. ระหว่าง 2 สัปดาห์ไม่ต้องคำนวณอะไร แค่เก็บหลักฐานไว้ให้ครบที่สุด\n3. กำหนดเวลานั่งทบทวน 15 นาทีทุกวันอาทิตย์ที่ 2 และที่ 4 ของเดือน\n4. แยกกองใบเสร็จเป็น 3 กลุ่ม: จำเป็นจริง รู้สึกคุ้มมาก และซื้อแล้วเสียดาย\n5. เลือกรายการกลุ่มเสียดายมาแค่ 1 รูปแบบเพื่อปรับพฤติกรรมในรอบ 2 สัปดาห์ถัดไป",
+    "best_for": "คนที่จดรายวันไม่ไหวแต่ยังอยากเห็นหลักฐานจริงว่าเงินหายไปกับหมวดไหนมากที่สุด",
+    "limitations": "ร้านค้าขนาดเล็กหรือการจ่ายด้วยเหรียญอาจไม่มีใบเสร็จทำให้ยอดจริงคลาดเคลื่อน จึงควรเปิดรายการเดินบัญชีในแอปควบคู่กัน",
+    "niche_tag_slugs": ["hands-on", "writer-notes", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.5,
+      "avgEase": 3.6,
+      "reviewCount": 22,
+      "workedCount": 16,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 10, "workedCount": 7, "avgPracticality": 3.6, "avgEase": 3.5 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 9, "workedCount": 7, "avgPracticality": 3.5, "avgEase": 3.7 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000030",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ชาเลนจ์งดซื้อของไม่จำเป็น 1 เดือน (No-Buy Month) แบบมีกฎชัด",
+    "summary": "รีเซ็ตพฤติกรรมการบริโภคเป็นเวลา 30 วันด้วยการอนุญาตเฉพาะรายการจำเป็นที่เขียนล่วงหน้าเพื่อคัดแยกความจำเป็นจริงออกจากความเคยชิน",
+    "steps_markdown": "1. เขียนรายการสีเขียวที่ซื้อได้ตามปกติ เช่น อาหารพื้นฐาน ค่าเดินทาง ค่ายา และบิลจำเป็น\n2. เขียนรายการสีแดงที่งดตลอด 30 วัน เช่น เสื้อผ้า เครื่องประดับ ของแต่งโต๊ะ และของสะสม\n3. กำหนดข้อยกเว้นชัดเจน เช่น ซ่อมแซมของใช้จำเป็นที่พัง หรือของที่หมดจริงๆ จนไม่มีทดแทน\n4. แจ้งเพื่อนสนิทหรือคนในบ้านไว้คร่าวๆ เพื่อลดแรงชวนออกไปใช้จ่ายตามกระแส\n5. จบ 30 วันสรุปยอดที่ประหยัดได้และสังเกตว่าสิ่งใดที่เคยคิดว่าขาดไม่ได้แต่จริงๆ อยู่ได้สบาย",
+    "best_for": "สายลงมือทำที่อยากรีเซ็ตนิสัยช้อปปิ้งหนักๆ หรืออยากเร่งเก็บเงินก้อนแรกสำหรับเงินสำรองฉุกเฉิน",
+    "limitations": "ทำได้ยากมากสำหรับมือใหม่และเสี่ยงเกิดภาวะซื้อชดเชยอย่างหนักหลังจบเดือน หากไม่กำหนดกฎยืดหยุ่นให้เหมาะสมกับสภาพจิตใจและภาระในบ้าน",
+    "niche_tag_slugs": ["hands-on", "budget-friendly", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 2.6,
+      "reviewCount": 11,
+      "workedCount": 8,
+      "expertAvgPracticality": 4.1,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 7, "workedCount": 5, "avgPracticality": 4.6, "avgEase": 2.7 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 2.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Year of Less",
+        "authors": "Flanders, C.",
+        "publication_year": 2018,
+        "source_name": "Hay House",
+        "url": null,
+        "doi": null,
+        "notes": "ถ่ายทอดโครงสร้างการตั้งกฎอนุญาตและข้อห้ามก่อนเริ่มชาเลนจ์งดซื้อของไม่จำเป็น"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000031",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ซอยค่าเบี้ยประกันและภาระภาษีประจำปีออกเป็นรายเดือน",
+    "summary": "นำยอดเบี้ยประกันรายปีหรือประมาณการภาระภาษีมาหาร 12 แล้วทยอยเก็บเข้าบัญชีแยก เพื่อให้เดือนจ่ายจริงไม่สะดุดสภาพคล่อง",
+    "steps_markdown": "1. รวบรวมเอกสารเบี้ยประกันชีวิต ประกันสุขภาพ ประกันรถ และประมาณการภาระภาษีจากข้อมูลปีก่อน\n2. บวกยอดทั้งหมดที่ต้องจ่ายเป็นก้อนรายปีแล้วหารด้วย 12 เดือนเพื่อได้ยอดกันสำรองต่อเดือน\n3. โอนเงินก้อนนี้เข้าบัญชีพักสำหรับบิลประจำปีโดยแยกออกจากเงินใช้จ่ายส่วนตัว\n4. ทบทวนตัวเลขใหม่ปีละครั้งหรือเมื่อรายได้และการเปลี่ยนแปลงในชีวิตเปลี่ยนไป\n5. เมื่อถึงเวลายื่นภาษีหรือปรับกรมธรรม์ ควรตรวจสอบหลักเกณฑ์ล่าสุดจากหน่วยงานทางการหรือผู้เชี่ยวชาญเฉพาะด้าน",
+    "best_for": "คนทำงานประจำและเจ้าของกิจการเล็กๆ ที่มีบิลประกันหรือภาษีจ่ายก้อนใหญ่เฉพาะช่วงต้นหรือปลายปี",
+    "limitations": "นี่เป็นเพียงการจัดสรรงบเงินสดล่วงหน้าไม่ใช่คำแนะนำด้านภาษีหรือประกัน จึงต้องเผื่อความคลาดเคลื่อนและตรวจเงื่อนไขสิทธิ์ตามกฎหมายล่าสุดเสมอ",
+    "niche_tag_slugs": ["writer-notes", "solo-learner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 3.8,
+      "reviewCount": 26,
+      "workedCount": 22,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.4, "avgEase": 3.9 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 10, "workedCount": 9, "avgPracticality": 4.3, "avgEase": 3.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "แนวทางสำรองสภาพคล่องรับมือค่าเบี้ยประกันรายปีของคนทำงาน",
+        "authors": "ตัวอย่างเริ่มต้นจากกองบรรณาธิการ TrickWise",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ตัวอย่างเริ่มต้น)",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยลดความจำเป็นในการผ่อนชำระที่มีดอกเบี้ยเมื่อถึงรอบต่ออายุประกัน"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000032",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ตารางหารค่าใช้จ่ายทริปและงานกลุ่มแบบจบในที่เดียว",
+    "summary": "ตกลงกติกาการออกเงินและบันทึกคนจ่ายล่วงหน้าลงชีตกลางก่อนเดินทาง เพื่อลดความเกรงใจและไม่ให้คนสำรองจ่ายต้องแบกงบคนเดียว",
+    "steps_markdown": "1. ตกลงเพดานงบประมาณรวมและวิธีหารก่อนเริ่มจอง เช่น หารเท่ากันหรือหารตามจริงเฉพาะคนที่ใช้บริการ\n2. เลือกผู้ดูแลตารางกลาง 1 คน แล้วจดทุกรายการพร้อมชื่อคนสำรองจ่ายและรูปใบเสร็จในวันเดียวกัน\n3. หากทริปใหญ่ให้เก็บเงินกองกลางก้อนแรกเท่ากันก่อนจองที่พักหรือตั๋วเดินทาง\n4. จบทริปภายใน 24 ชั่วโมง ให้สรุปยอดสุทธิแบบหักกลบลบหนี้ให้โอนน้อยครั้งที่สุด\n5. เก็บตารางไว้เป็นฐานประมาณการงบทริปครั้งต่อไปให้แม่นขึ้น",
+    "best_for": "กลุ่มเพื่อน นักศึกษาทำโปรเจกต์ หรือครอบครัวที่ออกทริปร่วมกันแล้วมักลืมเคลียร์บิลเล็กน้อยทีหลัง",
+    "limitations": "ต้องอาศัยความร่วมมือของทุกคนในการส่งหลักฐานและโอนคืนตรงเวลา หากมีคนไม่สะดวกจ่ายทันทีควรคุยข้อตกลงกันตั้งแต่ก่อนเดินทาง",
+    "niche_tag_slugs": ["group-work", "writer-notes", "visual-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.3,
+      "reviewCount": 34,
+      "workedCount": 29,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 23, "workedCount": 20, "avgPracticality": 4.4, "avgEase": 4.4 },
+        { "nicheTagSlug": "visual-learner", "reviewCount": 9, "workedCount": 8, "avgPracticality": 4.1, "avgEase": 4.2 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000033",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "เปิดแจ้งเตือนยอดใช้จ่ายทันทีและจำกัดวงเงินรายวันในแอป",
+    "summary": "ตั้งค่าให้แอปธนาคารแจ้งทุกยอดเงินออกโดยไม่ตั้งขั้นต่ำสูง พร้อมกำหนดเพดานโอนและรูดรายวันให้สอดคล้องกับงบจริง",
+    "steps_markdown": "1. เข้าตั้งค่าความปลอดภัยในแอปธนาคารหลักแล้วเปิดการแจ้งเตือนเงินเข้าออกทุกรายการ\n2. ปรับลดวงเงินโอนและวงเงินรูดต่อวันให้ใกล้เคียงค่าใช้จ่ายจริง ไม่เปิดทิ้งไว้สูงเกินจำเป็น\n3. ปรับวงเงินเฉพาะวันที่มีรายการจ่ายใหญ่ที่วางแผนไว้แล้ว และลดกลับทันทีเมื่อจ่ายเสร็จ\n4. สังเกตข้อความแจ้งเตือนทุกครั้งที่จ่ายเพื่อให้สมองรับรู้จำนวนเงินที่ไหลออกจริง\n5. เช็กข้อความผิดปกติทันทีเพื่อป้องกันความเสียหายจากรายการไม่พึงประสงค์",
+    "best_for": "ทุกคนที่ใช้แอปธนาคารและบัตรเป็นหลัก และอยากได้ระบบคุมงบคู่กับการเพิ่มความปลอดภัยทางการเงิน",
+    "limitations": "การแจ้งเตือนถี่อาจทำให้เกิดความคุ้นชินจนปัดทิ้งโดยไม่อ่าน และการลดวงเงินรายวันอาจติดขัดชั่วคราวหากมีเหตุฉุกเฉินต้องจ่ายก้อนใหญ่กะทันหัน",
+    "niche_tag_slugs": ["short-time", "beginner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.9,
+      "reviewCount": 53,
+      "workedCount": 49,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 25, "workedCount": 24, "avgPracticality": 4.8, "avgEase": 4.9 },
+        { "nicheTagSlug": "beginner", "reviewCount": 21, "workedCount": 19, "avgPracticality": 4.6, "avgEase": 4.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "บันทึกการลดวงเงินรายวันเพื่อชะลอการใช้จ่ายตามอารมณ์",
+        "authors": "ตัวอย่างเริ่มต้นจากกองบรรณาธิการ TrickWise",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ตัวอย่างเริ่มต้น)",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยทั้งลดความเสี่ยงเมื่อถูกโจรกรรมข้อมูลและเพิ่มจังหวะคิดก่อนจ่ายยอดใหญ่"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000034",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ลบบัตรที่ผูกไว้ในแอปช้อปปิ้งเพื่อเพิ่มแรงต้านก่อนจ่าย",
+    "summary": "ยกเลิกการจดจำข้อมูลบัตรเครดิตหรือเดบิตในแอปซื้อของและแอปสั่งอาหาร เพื่อให้ทุกครั้งที่ซื้อต้องลุกไปหยิบบัตรมากรอกใหม่",
+    "steps_markdown": "1. เปิดเมนูช่องทางชำระเงินในแอปช้อปปิ้ง แอปสั่งอาหาร และเว็บไซต์ที่ใช้ซื้อของฟุ่มเฟือยบ่อยที่สุด\n2. ลบข้อมูลบัตรที่ผูกค้างไว้ทั้งหมดออก รวมถึงปิดตัวเลือกจ่ายในคลิกเดียว\n3. คงไว้เฉพาะบิลบริการจำเป็นที่ห้ามลืมจ่าย เช่น อินเทอร์เน็ตบ้านหรือค่าน้ำไฟ\n4. เมื่อต้องการสั่งซื้อจริงๆ ให้กรอกเลขบัตรหรือเลือกโอนเงินด้วยตัวเองทุกครั้ง\n5. ใช้ช่วงเวลา 1–2 นาทีที่ต้องเดินไปหยิบบัตรมาทบทวนว่ายังอยากได้ของชิ้นนี้จริงหรือไม่",
+    "best_for": "คนที่รู้ตัวว่านิ้วไวกดจ่ายไวกว่าความคิด โดยเฉพาะช่วงโปรโมชันเที่ยงคืนหรือช่วงเบื่อๆ",
+    "limitations": "อาจทำให้เสียสิทธิ์ส่วนลดเฉพาะบัตรที่ผูกไว้ในบางแคมเปญ และลดความสะดวกลงเล็กน้อยเมื่อต้องซื้อของจำเป็นด่วน",
+    "niche_tag_slugs": ["short-time", "frequent-switch", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.5,
+      "reviewCount": 39,
+      "workedCount": 32,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 18, "workedCount": 15, "avgPracticality": 4.4, "avgEase": 4.6 },
+        { "nicheTagSlug": "short-time", "reviewCount": 14, "workedCount": 11, "avgPracticality": 4.2, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "หลักการเพิ่มแรงเสียดทาน (Friction) ให้กับนิสัยที่ต้องการลดลง"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000035",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ยกเลิกจดหมายโปรโมชันและปิดแจ้งเตือนแฟลชเซล",
+    "summary": "ตัดต้นตอสิ่งเร้าที่ชวนให้ซื้อของที่ไม่ได้วางแผนไว้ด้วยการปิดแจ้งเตือนแอปขายของและกด Unsubscribe อีเมลโปรโมชัน",
+    "steps_markdown": "1. เปิดตั้งค่าแจ้งเตือนในมือถือ แล้วปิดเสียงและแบนเนอร์ของแอปช้อปปิ้งและแอปสั่งอาหารทั้งหมด\n2. ค้นหาคำว่า Unsubscribe หรือยกเลิกรับข่าวสารในกล่องอีเมลเพื่อคัดอีเมลโฆษณาออก\n3. กดเลิกติดตามเพจหรือช่องรีวิวที่เน้นป้ายยาของไม่จำเป็นแต่ไม่ได้ให้ประโยชน์กับงานหรือชีวิตจริง\n4. เก็บอีเมลเฉพาะร้านค้าที่จำเป็นต้องใช้ติดตามใบเสร็จหรืออัปเดตสินค้าที่คุณตั้งใจจะซื้ออยู่แล้ว\n5. กลับมาเช็กความเรียบร้อยทุก 2–3 เดือนเพราะอาจมีบริการใหม่สมัครข่าวสารอัตโนมัติ",
+    "best_for": "คนที่ตั้งใจออมเงินแต่หลุดทุกครั้งเมื่อเห็นแบนเนอร์ลด 50% หรือโค้ดส่งฟรีเด้งบนหน้าจอ",
+    "limitations": "อาจพลาดโปรโมชันลดราคาของใช้จำเป็นที่ซื้อประจำอยู่แล้ว จึงควรเข้าไปเช็กเองเฉพาะเวลาที่ของใกล้หมดจริงตามรายการ",
+    "niche_tag_slugs": ["short-time", "beginner", "frequent-switch"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 4.8,
+      "reviewCount": 30,
+      "workedCount": 25,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.0, "avgEase": 4.8 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 11, "workedCount": 9, "avgPracticality": 3.8, "avgEase": 4.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายการทำให้สิ่งเร้าของนิสัยที่ไม่ต้องการมองไม่เห็นเพื่อลดแรงดึงดูด"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000036",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ย้ายแก้วกาแฟประจำวันบางมื้อมาชงเองเพื่อลดรายจ่ายเงียบ",
+    "summary": "ไม่ต้องเลิกดื่มกาแฟหรือเครื่องดื่มที่ชอบ เพียงเปลี่ยนมาชงเองในวันธรรมดาบางวันและเก็บส่วนต่างไว้ให้เห็นผลลัพธ์รายเดือน",
+    "steps_markdown": "1. คำนวณค่าเครื่องดื่มที่ซื้อนอกบ้านต่อเดือนจริงโดยนับเฉพาะวันที่ซื้อเป็นประจำ\n2. ตั้งเป้าง่ายๆ แค่สลับมาชงเองสัปดาห์ละ 3 วัน แทนการหักดิบงดทั้งหมด\n3. เลือกซื้อเมล็ดหรือผงชงที่รสชาติชอบจริงและเตรียมอุปกรณ์พื้นฐานที่ไม่แพงเกินไป\n4. เก็บร้านโปรดไว้วันศุกร์หรือวันนัดเพื่อนเพื่อให้ยังรู้สึกเป็นรางวัลพิเศษ\n5. เช็กส่วนต่างหลังหักค่าวัตถุดิบชงเองเมื่อครบ 30 วันเพื่อนำเงินไปสมทบเป้าหมายอื่น",
+    "best_for": "คนทำงานหรือนักศึกษาที่ซื้อเครื่องดื่มทุกวันเป็นความเคยชินและอยากลดรายจ่ายเล็กๆ ที่สะสมเป็นก้อนใหญ่",
+    "limitations": "ต้องระวังกับดักการซื้อเครื่องชงและอุปกรณ์ราคาแพงเกินไปจนใช้เวลานานกว่าจะคืนทุน รวมถึงต้องใช้เวลาเตรียมล้างอุปกรณ์เพิ่มตอนเช้า",
+    "niche_tag_slugs": ["budget-friendly", "hands-on", "short-time"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.1,
+      "reviewCount": 12,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.2,
+      "expertReviewCount": 1,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 8, "workedCount": 7, "avgPracticality": 4.6, "avgEase": 4.3 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.3, "avgEase": 3.9 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000037",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ทดลองหยุดรายจ่ายประจำ 30 วัน (Cost Test) วัดว่าคุ้มจริงไหม",
+    "summary": "เลือกรายจ่ายประจำที่ลังเลอยู่หนึ่งอย่างมาหยุดชั่วคราวหนึ่งเดือนเต็ม เพื่อพิสูจน์ว่าถ้าไม่มีแล้วคุณภาพชีวิตลดลงจริงหรือไม่",
+    "steps_markdown": "1. เลือกบริการหรือรายจ่ายประจำ 1 อย่างที่รู้สึกว่าไม่ค่อยได้ใช้คุ้ม เช่น แพ็กเกจมือถือแพง แอปเสริม หรือฟิตเนสรายเดือน\n2. ตรวจสอบเงื่อนไขว่าพักหรือยกเลิกได้โดยไม่มีค่าปรับก่อนเริ่มทดลอง\n3. หยุดใช้เป็นเวลา 30 วันและจดบันทึกสั้นๆ เมื่อรู้สึกคิดถึงหรือจำเป็นต้องใช้จริง\n4. ครบ 30 วันประเมินตรงไปตรงมา: ถ้าแทบไม่รู้สึกขาดให้ยกเลิกถาวร ถ้าจำเป็นจริงให้กลับมาสมัครรุ่นคุ้มที่สุด\n5. ทำทีละหนึ่งรายการต่อเดือนเพื่อไม่ให้กระทบกิจวัตรมากเกินไป",
+    "best_for": "คนที่ลังเลไม่กล้ายกเลิกบริการบางอย่างเพราะกลัวพลาดหรือเสียดายสิทธิ์เก่าที่เคยใช้",
+    "limitations": "บริการบางประเภทมีสัญญาผูกมัดรายปีหรือถ้ากลับมาสมัครใหม่ราคาอาจสูงขึ้น จึงควรอ่านข้อตกลงให้ละเอียดก่อนพักการใช้งาน",
+    "niche_tag_slugs": ["hands-on", "solo-learner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 4.0,
+      "reviewCount": 19,
+      "workedCount": 15,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.1, "avgEase": 4.2 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 7, "workedCount": 5, "avgPracticality": 3.8, "avgEase": 3.9 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000038",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "เช็กยืมหรือเช่าก่อนซื้ออุปกรณ์ที่ใช้แค่ปีละไม่กี่ครั้ง",
+    "summary": "ตั้งคำถามก่อนซื้อเครื่องมือเฉพาะกิจ เช่น สว่าน กล้อง หรือชุดออกงาน ว่าสามารถยืมเพื่อน ห้องสมุดเครื่องมือ หรือเช่าระยะสั้นได้ไหม",
+    "steps_markdown": "1. ประเมินความถี่ที่จะใช้ของชิ้นนั้นในหนึ่งปี หากคาดว่าจะใช้น้อยกว่า 3 ครั้งให้ติดป้ายพิจารณายืมหรือเช่า\n2. ถามคนในครอบครัว เพื่อน หรือกลุ่มชุมชนใกล้บ้านก่อน รวมถึงดูร้านเช่าที่ไว้ใจได้และเทียบราคา\n3. เปรียบเทียบค่าเช่าบวกมัดจำกับราคาซื้อจริงและภาระพื้นที่จัดเก็บกับค่าเสื่อมในบ้าน\n4. เมื่อยืมของผู้อื่น ให้กำหนดวันคืนชัดเจนและดูแลรักษาส่งคืนในสภาพเดิมหรือดีกว่าเดิม\n5. ซื้อเองเฉพาะเมื่อพบว่าต้องใช้ซ้ำบ่อยขึ้นจริงหรือราคาเช่ารวมเกินครึ่งหนึ่งของราคาซื้อ",
+    "best_for": "คนที่อาศัยในพื้นที่จำกัดและไม่อยากให้บ้านเต็มไปด้วยอุปกรณ์ราคาแพงที่ใช้แค่งานเดียวแล้วเก็บฝุ่น",
+    "limitations": "ต้องคำนึงถึงความเกรงใจและค่าชดเชยหากของที่ยืมเสียหาย รวมถึงบางงานเร่งด่วนอาจหาเช่าไม่ทันเวลา",
+    "niche_tag_slugs": ["group-work", "budget-friendly", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.8,
+      "avgEase": 3.9,
+      "reviewCount": 16,
+      "workedCount": 13,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 8, "workedCount": 7, "avgPracticality": 4.0, "avgEase": 4.0 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 7, "workedCount": 6, "avgPracticality": 3.9, "avgEase": 3.9 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000039",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "เช็กตลาดมือสองคุณภาพดีก่อนกดซื้อของใหม่เสมอ",
+    "summary": "ฝึกนิสัยค้นหาราคาและสภาพสินค้ามือสองสำหรับหนังสือ เฟอร์นิเจอร์ หรืออุปกรณ์ทั่วไปก่อนจ่ายเต็มราคาของมือหนึ่ง",
+    "steps_markdown": "1. แยกประเภทของที่เหมาะกับมือสอง (เช่น หนังสือ โต๊ะ เก้าอี้ อุปกรณ์งานอดิเรก) ออกจากของที่ควรซื้อมือหนึ่งเพื่อความปลอดภัย\n2. กำหนดงบและเช็กราคากลางของมือหนึ่งไว้ก่อน เพื่อประเมินว่าส่วนลดมือสองคุ้มจริงไหม\n3. ตรวจสอบตำหนิ ประวัติการใช้งาน และรับประกันคงเหลือ รวมถึงตรวจนัดรับหรือตัวกลางที่เชื่อถือได้\n4. นับรวมค่าขนส่งและค่าซ่อมเล็กน้อยเข้าไปในราคารวมก่อนตัดสินใจซื้อ\n5. เลี่ยงการโอนเงินล่วงหน้าให้ผู้ขายที่ไม่มีความน่าเชื่อถือและเก็บหลักฐานการซื้อขายทุกครั้ง",
+    "best_for": "นักศึกษา คนจัดบ้านใหม่ และผู้ชื่นชอบของคุ้มราคาที่ยอมเสียเวลาเปรียบเทียบสินค้าเล็กน้อย",
+    "limitations": "ต้องระวังความเสี่ยงจากการหลอกลวงออนไลน์ สินค้าไม่มีประกันหลังการขาย และอาจเสียเวลาเดินทางตรวจของมากกว่าร้านค้าปกติ",
+    "niche_tag_slugs": ["budget-friendly", "hands-on", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 3.7,
+      "reviewCount": 13,
+      "workedCount": 11,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 9, "workedCount": 8, "avgPracticality": 4.6, "avgEase": 3.8 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.4, "avgEase": 3.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "สรุปเกณฑ์ตรวจสภาพและความปลอดภัยก่อนซื้ออุปกรณ์มือสอง",
+        "authors": "ตัวอย่างเริ่มต้นจากกองบรรณาธิการ TrickWise",
+        "publication_year": 2026,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ตัวอย่างเริ่มต้น)",
+        "url": null,
+        "doi": null,
+        "notes": "ควรกำหนดราคาสูงสุดที่ยอมรับได้ไว้ล่วงหน้าและนัดตรวจของในที่ปลอดภัยเท่านั้น"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000040",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ตั้งกองเงินของขวัญและซองงานสังสรรค์รายปีล่วงหน้า",
+    "summary": "กันงบรายเดือนก้อนเล็กสำหรับวันเกิด เทศกาล และงานแต่ง เพื่อไม่ให้เดือนที่มีหลายงานพร้อมกันทำงบหลักพังทลาย",
+    "steps_markdown": "1. ทบทวนปีที่ผ่านมาว่าจ่ายค่าของขวัญ วันเกิด ซองงานแต่ง หรืองานบวชไปรวมกี่บาท\n2. หารยอดรวมนั้นด้วย 12 เดือนแล้วตั้งกระเป๋าเก็บเฉพาะหมวดสังคมและของขวัญ\n3. กำหนดเพดานมาตรฐานต่อคนหรือต่อโอกาสไว้ในใจเพื่อให้ตัดสินใจง่ายขึ้นและไม่เกรงใจเกินงบ\n4. จดรายการโอกาสสำคัญล่วงหน้าลงปฏิทินเพื่อให้ซื้อของขวัญได้ก่อนวันงานโดยไม่ต้องจ่ายแพงนาทีสุดท้าย\n5. เมื่อมีงานที่ไม่คาดคิด ให้ดึงจากกองนี้แทนการเบียดเงินสำรองฉุกเฉินหรือค่ากินประจำวัน",
+    "best_for": "คนวัยทำงานที่มีสังคมกว้างหรือมีครอบครัวใหญ่และมักเจอซองงานสำคัญติดกันในบางช่วงของปี",
+    "limitations": "ค่าใช้จ่ายทางสังคมบางครั้งเกินคาดการณ์ได้ และควรซื่อสัตย์กับกำลังทรัพย์ของตัวเองแทนการฝืนจ่ายตามแรงกดดันรอบข้าง",
+    "niche_tag_slugs": ["group-work", "writer-notes", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 4.2,
+      "reviewCount": 18,
+      "workedCount": 15,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 10, "workedCount": 9, "avgPracticality": 4.2, "avgEase": 4.3 },
+        { "nicheTagSlug": "beginner", "reviewCount": 7, "workedCount": 6, "avgPracticality": 3.9, "avgEase": 4.1 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000041",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ปรับพฤติกรรมใช้ไฟและแอร์เพื่อลดบิลสาธารณูปโภคหน้าร้อน",
+    "summary": "จัดตารางล้างแผ่นกรองแอร์ ตั้งอุณหภูมิคู่พัดลม และปิดอุปกรณ์กินไฟสแตนด์บาย เพื่อคุมบิลค่าไฟไม่ให้แกว่งแรงเกินงบ",
+    "steps_markdown": "1. บันทึกหน่วยไฟและยอดเงิน 3 เดือนล่าสุดเพื่อดูเครื่องใช้ไฟฟ้าช่วงเวลาใดที่ดันบิลขึ้นสูงสุด\n2. ล้างแผ่นกรองแอร์เป็นประจำและปรับอุณหภูมิเป็นระดับสบายตัว เช่น 26–27 องศาเซลเซียสเปิดคู่พัดลม\n3. ปิดสวิตช์ปลั๊กพ่วงเครื่องใช้ที่ไม่ได้ใช้งานข้ามคืนและดึงม่านกันแดดช่วงบ่าย\n4. รวบงานซักรีดและใช้งานเครื่องกินไฟสูงให้เป็นรอบแทนการเปิดทีละนิดหลายรอบต่อวัน\n5. เทียบหน่วยไฟเดือนถัดไปกับเดือนก่อนหน้าเพื่อประเมินผลลัพธ์จริงโดยคำนึงถึงสภาพอากาศร่วมด้วย",
+    "best_for": "คนอยู่หอ เช่าคอนโด หรือบ้านครอบครัวที่ค่าไฟพุ่งสูงทุกช่วงฤดูร้อนจนกระทบงบประจำเดือน",
+    "limitations": "ในพื้นที่อากาศร้อนจัดหรือบ้านที่มีผู้สูงอายุและเด็กเล็ก สุขภาพและความปลอดภัยจากความร้อนต้องมาก่อนการประหยัดค่าไฟเสมอ",
+    "niche_tag_slugs": ["budget-friendly", "hands-on", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 4.1,
+      "reviewCount": 28,
+      "workedCount": 22,
+      "expertAvgPracticality": 3.8,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 15, "workedCount": 12, "avgPracticality": 4.0, "avgEase": 4.2 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 10, "workedCount": 8, "avgPracticality": 3.9, "avgEase": 4.0 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000042",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "กองกลางค่าใช้จ่ายบ้านสำหรับคู่รักหรือครอบครัว",
+    "summary": "เปิดบัญชีกลางหนึ่งบัญชีสำหรับบิลบ้าน ค่าอาหาร และของใช้ร่วมกัน โดยยังคงบัญชีส่วนตัวไว้ให้แต่ละคนมีอิสระในการใช้จ่าย",
+    "steps_markdown": "1. นั่งคุยโปร่งใสร่วมกันเพื่อแยกระหว่างค่าใช้จ่ายร่วม (บ้าน น้ำไฟ อาหารร่วม) กับค่าใช้จ่ายส่วนตัว\n2. ตกลงสัดส่วนการลงเงินเข้ากองกลางให้เป็นธรรม เช่น หารเท่ากันหรือตามสัดส่วนรายได้จริงของแต่ละฝ่าย\n3. กำหนดวันโอนเข้ากองกลางพร้อมกันทุกเดือนและใช้จ่ายบิลบ้านทั้งหมดผ่านบัญชีนี้\n4. ตกลงเพดานราคาที่ต้องปรึกษากันก่อนดึงจากกองกลาง เช่น รายการเกิน 1,000–2,000 บาท\n5. ทบทวนยอดกองกลางเดือนละครั้งเพื่อปรับให้สอดคล้องกับค่าครองชีพและไม่ให้เกิดความคลุมเครือ",
+    "best_for": "คู่รักที่อยู่ด้วยกัน ครอบครัว หรือรูมเมตที่ต้องรับผิดชอบบิลร่วมกันทุกเดือน",
+    "limitations": "ต้องอาศัยความซื่อสัตย์และการสื่อสารที่ดีหากรายได้ฝ่ายใดฝ่ายหนึ่งเปลี่ยนกะทันหัน รวมถึงควรตกลงเรื่องกรรมสิทธิ์บัญชีให้ชัดเจนตามข้อกำหนดธนาคาร",
+    "niche_tag_slugs": ["group-work", "visual-learner", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 3.6,
+      "reviewCount": 24,
+      "workedCount": 19,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 17, "workedCount": 14, "avgPracticality": 4.5, "avgEase": 3.8 },
+        { "nicheTagSlug": "beginner", "reviewCount": 8, "workedCount": 6, "avgPracticality": 4.1, "avgEase": 3.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "บันทึกการจัดกองกลางคู่รักแบบผสมบัญชีรวมและบัญชีส่วนตัว",
+        "authors": "ตัวอย่างเริ่มต้นจากกองบรรณาธิการ TrickWise",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ตัวอย่างเริ่มต้น)",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยลดข้อโต้แย้งเรื่องรายจ่ายส่วนตัวเล็กน้อยพร้อมทำให้เห็นภาพรวมค่าบ้านชัดเจน"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000043",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "กันถังสำรองภาษีและเดือนเงียบสำหรับคนทำงานฟรีแลนซ์",
+    "summary": "ทุกครั้งที่ลูกค้าจ่ายเงินเข้าบัญชี ให้กันเปอร์เซ็นต์หนึ่งเข้าบัญชีสำรองภาษีและค่าใช้จ่ายจำเป็นล่วงหน้าทันทีก่อนนำไปใช้",
+    "steps_markdown": "1. แยกบัญชีรับรายได้งานออกจากบัญชีใช้จ่ายส่วนตัวให้เด็ดขาดตั้งแต่ต้น\n2. ทุกครั้งที่รับค่าจ้างเข้า ให้หักสัดส่วนประมาณการกันไว้ในถังภาษีและค่าใช้จ่ายคงที่ทางธุรกิจก่อน\n3. หักอีกส่วนเข้าถังกันชนสำหรับเดือนที่งานเงียบหรือลูกค้ารอบจ่ายล่าช้า\n4. เก็บใบกำกับ เอกสารหัก ณ ที่จ่าย และหลักฐานต้นทุนงานให้เป็นโฟลเดอร์รายเดือนตั้งแต่รับงาน\n5. เมื่อถึงเวลายื่นจริง ให้ตรวจอัตราและเงื่อนไขล่าสุดกับกรมสรรพากรหรือนักบัญชีที่มีใบอนุญาตเสมอ",
+    "best_for": "ฟรีแลนซ์ ครีเอเตอร์ และผู้รับงานอิสระที่รายได้มาเป็นก้อนไม่สม่ำเสมอและมักช็อตช่วงจ่ายภาษีประจำปี",
+    "limitations": "สัดส่วนที่กันไว้เป็นเพียงประมาณการเพื่อบริหารสภาพคล่อง ไม่ใช่คำแนะนำภาษีเฉพาะบุคคล และควรขยายเงินสำรองฉุกเฉินมากกว่าคนทำงานประจำ",
+    "niche_tag_slugs": ["solo-learner", "writer-notes", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 3.5,
+      "reviewCount": 10,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 6, "workedCount": 6, "avgPracticality": 4.9, "avgEase": 3.7 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.7, "avgEase": 3.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "สรุปบทเรียนการบริหารกระแสเงินสดของกลุ่มฟรีแลนซ์สายดิจิทัล",
+        "authors": "ตัวอย่างเริ่มต้นจากกองบรรณาธิการ TrickWise",
+        "publication_year": 2026,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ตัวอย่างเริ่มต้น)",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการกันเงินเป็นเปอร์เซ็นต์ต่อใบแจ้งหนี้แทนการรอรวมยอดปลายปี"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000044",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ถังพักรายได้เฉลี่ย (Income-Smoothing) จ่ายเงินเดือนให้ตัวเอง",
+    "summary": "รวบรายได้ที่ไม่แน่นอนทั้งหมดเข้าบัญชีพักก่อน แล้วตั้งจ่ายเข้าบัญชีส่วนตัวเป็นก้อนคงที่เท่ากันทุกเดือนเหมือนมีเงินเดือนประจำ",
+    "steps_markdown": "1. ทบทวนรายได้สุทธิ 6–12 เดือนย้อนหลังแล้วเลือกตัวเลขเดือนต่ำสุดที่ปลอดภัยเป็นฐานเงินเดือนตัวเอง\n2. โอนรายได้ทุกทางที่รับมาเข้าบัญชีพักกลางแทนการใช้จ่ายจากบัญชีรับเงินโดยตรง\n3. กำหนดวันจ่ายเงินเดือนตัวเองคงที่ เช่น ทุกวันที่ 1 ของเดือน ตามฐานงบที่ตั้งไว้\n4. ในเดือนที่รายได้เข้าสูงกว่าปกติ ส่วนเกินจะสะสมอยู่ในบัญชีพักเพื่อพยุงเดือนที่รายได้ต่ำลง\n5. ทบทวนปรับฐานเงินเดือนตัวเองทุก 6 เดือนเมื่อเห็นยอดเงินกันชนในบัญชีพักนิ่งแล้ว",
+    "best_for": "ฟรีแลนซ์ เจ้าของร้านค้า หรือพนักงานขายที่ได้ค่าคอมมิชชันแกว่งขึ้นลงมากทุกเดือน",
+    "limitations": "ต้องใช้เวลาเก็บเงินก้อนกันชนตั้งต้นในบัญชีพักก่อนอย่างน้อย 1–2 เดือนจึงจะเริ่มจ่ายได้ราบรื่นและต้องไม่เผลอเบิกนอกรอบ",
+    "niche_tag_slugs": ["solo-learner", "visual-learner", "hands-on"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 2.9,
+      "reviewCount": 18,
+      "workedCount": 13,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.5, "avgEase": 3.1 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 7, "workedCount": 5, "avgPracticality": 4.2, "avgEase": 2.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "You Need a Budget",
+        "authors": "Mecham, J.",
+        "publication_year": 2017,
+        "source_name": "HarperBusiness",
+        "url": null,
+        "doi": null,
+        "notes": "หลักการสร้างอายุของเงิน (Age Your Money) เพื่อรองรับความผันผวนของรายได้"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000045",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "นัดทบทวนการเงินสั้นๆ 15 นาทีทุก 2 สัปดาห์ (Money Check-In)",
+    "summary": "ตั้งเวลานัดประจำกับตัวเองหรือคู่ชีวิตเพียงครั้งละ 15 นาทีเพื่อเช็กยอดคงเหลือ บิลใกล้ครบกำหนด และปรับงบก่อนหลุดกรอบ",
+    "steps_markdown": "1. ล็อกวันและเวลาซ้ำทุกสองสัปดาห์ลงปฏิทิน เช่น เช้าวันเสาร์พร้อมเครื่องดื่มที่ชอบ\n2. เช็ก 4 รายการสั้นๆ: ยอดบัญชีหลัก ยอดคงเหลือเงินออม บิลที่ต้องจ่ายใน 14 วันหน้า และหมวดที่เริ่มตึง\n3. ปรับโยกงบจากหมวดยืดหยุ่นหากมีรายการจำเป็นเพิ่มกะทันหัน\n4. ตรวจรายการเคลื่อนไหวผิดปกติในแอปธนาคารและบัตรเครดิตไปพร้อมกัน\n5. จดข้อควรปรับเพียง 1 บรรทัดแล้วปิดจบงานตรงเวลาไม่ขยายให้เครียด",
+    "best_for": "คนเวลาน้อยที่ไม่อยากนั่งเครียดเคลียร์ปัญหาการเงินก้อนใหญ่ตอนสิ้นเดือนทีเดียว",
+    "limitations": "หากข้ามรอบติดกันเกินสองครั้งมักเกิดความหลีกเลี่ยงไม่อยากเปิดดูตัวเลข จึงควรทำให้บรรยากาศเบาและจับเวลาไม่เกิน 15 นาทีจริง",
+    "niche_tag_slugs": ["short-time", "beginner", "group-work"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.4,
+      "reviewCount": 8,
+      "workedCount": 7,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.8, "avgEase": 4.6 },
+        { "nicheTagSlug": "group-work", "reviewCount": 3, "workedCount": 3, "avgPracticality": 4.7, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Get Good with Money",
+        "authors": "Aliche, T.",
+        "publication_year": 2021,
+        "source_name": "Rodale Books",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการตรวจเช็กสุขภาพการเงินเป็นรอบสั้นๆ เพื่อแก้ปัญหาได้ตั้งแต่เนิ่นๆ"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000046",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "กฎซื้อเข้า 1 ชิ้นต้องคัดของเดิมออก 1 ชิ้น (One-In-One-Out)",
+    "summary": "ผูกเงื่อนไขการซื้อเสื้อผ้า รองเท้า หรือของใช้ทั่วไปเข้ากับการต้องเลือกคัดของเก่าออก 1 ชิ้น เพื่อชะลอการซื้อซ้ำซ้อน",
+    "steps_markdown": "1. เลือกใช้กฎนี้กับหมวดที่ซื้อซ้ำบ่อยที่สุด เช่น เสื้อผ้า รองเท้า กระเป๋า หรือเครื่องครัว\n2. ก่อนซื้อของใหม่ 1 ชิ้น ให้เดินไปดูพื้นที่เก็บจริงและเลือกของเดิม 1 ชิ้นที่พร้อมบริจาค ขายต่อ หรือปลดระวาง\n3. หากตัดใจคัดของเดิมออกไม่ได้ แสดงว่าของเก่าอาจยังใช้ได้ดีอยู่และยังไม่ต้องซื้อใหม่\n4. นำเงินที่ได้จากการขายต่อของเดิมไปสมทบค่าของใหม่หรือเก็บเข้าเงินออม\n5. เก็บของที่รอปล่อยออกไว้ในกล่องเฉพาะเพื่อไม่ให้วางเกะกะในบ้าน",
+    "best_for": "คนที่ชอบซื้อของหมวดเดิมซ้ำๆ จนตู้เต็มแต่ยังรู้สึกไม่มีของใช้และอยากลดทั้งรายจ่ายและของสะสม",
+    "limitations": "ไม่ควรนำไปใช้กับของใช้จำเป็นพื้นฐานที่ต้องมีสำรองตามฤดูกาล และอาจทำให้เผลอทิ้งของที่ยังใช้ได้เร็วเกินไปหากทำแบบสุดโต่ง",
+    "niche_tag_slugs": ["hands-on", "visual-learner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.6,
+      "avgEase": 3.8,
+      "reviewCount": 20,
+      "workedCount": 15,
+      "expertAvgPracticality": 3.5,
+      "expertReviewCount": 1,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 9, "workedCount": 7, "avgPracticality": 3.8, "avgEase": 3.9 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 8, "workedCount": 6, "avgPracticality": 3.6, "avgEase": 3.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Year of Less",
+        "authors": "Flanders, C.",
+        "publication_year": 2018,
+        "source_name": "Hay House",
+        "url": null,
+        "doi": null,
+        "notes": "เชื่อมโยงการลดข้าวของส่วนเกินในบ้านเข้ากับการชะลอความอยากซื้อของใหม่"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000047",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ตั้งชื่อกระเป๋าออมตามเป้าหมายจริงแทนคำว่าเงินเก็บ",
+    "summary": "เปลี่ยนชื่อบัญชีหรือกระเป๋าออมจากข้อความกว้างๆ ให้เป็นเป้าหมายที่เห็นภาพชัด เช่น เงินสำรอง 3 เดือน หรือทริปเยี่ยมบ้าน เพื่อลดโอกาสแอบถอน",
+    "steps_markdown": "1. เปิดบัญชีหรือกระเป๋าย่อยสำหรับแต่ละเป้าหมายไม่เกิน 3–5 เป้าหมายหลัก เพื่อไม่ให้กระจายจนยอดดูน้อยเกินไป\n2. ตั้งชื่อที่เจาะจงพร้อมตัวเลขและกำหนดเวลา เช่น สำรองฉุกเฉิน 3 เดือน หรือ ซ่อมคอมปีหน้า\n3. เติมยอดตั้งต้นแม้เล็กน้อยเพื่อให้เห็นความคืบหน้าตั้งแต่สัปดาห์แรก\n4. จัดลำดับความสำคัญให้เงินสำรองฉุกเฉินและภาระจำเป็นเต็มก่อนเป้าหมายท่องเที่ยว\n5. เมื่อเกิดความอยากถอนเงินไปซื้อของตามอารมณ์ ให้เห็นชื่อเป้าหมายเตือนสติก่อนกดยืนยันเสมอ",
+    "best_for": "สายภาพและมือใหม่ที่ถอนเงินเก็บออกมาใช้ซ้ำๆ เพราะมองว่าเงินก้อนรวมยังไม่รู้จะเก็บไปทำอะไร",
+    "limitations": "การแบ่งเป้าหมายมากเกินไปอาจทำให้ดูยุ่งยากและขาดแรงจูงใจเพราะแต่ละกระเป๋าโตช้า จึงควรโฟกัสทีละเป้าหมายหลัก",
+    "niche_tag_slugs": ["visual-learner", "beginner", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.8,
+      "reviewCount": 47,
+      "workedCount": 42,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 24, "workedCount": 22, "avgPracticality": 4.6, "avgEase": 4.9 },
+        { "nicheTagSlug": "beginner", "reviewCount": 19, "workedCount": 17, "avgPracticality": 4.4, "avgEase": 4.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Nudge: Improving Decisions About Health, Wealth, and Happiness",
+        "authors": "Thaler, R. H., & Sunstein, C. R.",
+        "publication_year": 2008,
+        "source_name": "Yale University Press",
+        "url": null,
+        "doi": null,
+        "notes": "สอดคล้องกับแนวคิดบัญชีในใจ (Mental Accounting) ที่ช่วยให้คนหวงแหนเงินที่ระบุเป้าหมายชัด"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000048",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "ปฏิทินรายจ่ายประจำปีเตือนล่วงหน้า 30 วันก่อนครบกำหนด",
+    "summary": "รวบรวมวันครบกำหนดบิลรายปีทั้งหมดใส่ปฏิทินมือถือพร้อมแจ้งเตือนก่อน 1 เดือน เพื่อให้มีเวลาเปรียบเทียบราคาหรือเตรียมเงินทัน",
+    "steps_markdown": "1. เปิดรายการเดินบัญชีย้อนหลัง 12 เดือนเพื่อเก็บตกบิลที่ตัดปีละครั้งทั้งหมด เช่น โดเมน โปรแกรมรายปี ประกัน และภาษีรถ\n2. บันทึกลงปฏิทินมือถือเป็นกิจกรรมเกิดซ้ำทุกปีพร้อมระบุยอดจ่ายครั้งล่าสุดไว้ในช่องรายละเอียด\n3. ตั้งแจ้งเตือนล่วงหน้า 30 วันเพื่อมีเวลาเทียบทางเลือก ต่อรอง หรือยกเลิกหากไม่ใช้แล้ว\n4. ตั้งแจ้งเตือนซ้ำอีกครั้งก่อนครบกำหนด 3 วันเพื่อเช็กความพร้อมของยอดเงินในบัญชี\n5. อัปเดตยอดจริงทุกครั้งที่จ่ายเสร็จเพื่อใช้ประมาณการในปีต่อไป",
+    "best_for": "คนขี้ลืมหรือคนเวลาน้อยที่มักโดนตัดต่ออายุบริการรายปีอัตโนมัติโดยไม่ตั้งใจ",
+    "limitations": "ต้องใช้เวลาเก็บข้อมูลครั้งแรกจากสเตตเมนต์ทั้งปี และหากไม่ผูกเข้ากับกองทุนรอจ่ายรายเดือน ก็อาจยังต้องหาเงินก้อนในเดือนที่แจ้งเตือน",
+    "niche_tag_slugs": ["short-time", "writer-notes", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.6,
+      "reviewCount": 7,
+      "workedCount": 7,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.8, "avgEase": 4.7 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 3, "workedCount": 3, "avgPracticality": 4.6, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "บันทึกการใช้ปฏิทินเตือนล่วงหน้า 30 วันลดบิลต่ออายุอัตโนมัติ",
+        "authors": "ตัวอย่างเริ่มต้นจากกองบรรณาธิการ TrickWise",
+        "publication_year": 2026,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ตัวอย่างเริ่มต้น)",
+        "url": null,
+        "doi": null,
+        "notes": "ให้เวลาเพียงพอในการทบทวนความจำเป็นก่อนถูกตัดยอดรายปี"
+      }
+    ]
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000049",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "รวมรอบโอนและจ่ายบิลในระบบเดียวเพื่อลดต้นทุนและเวลาแฝง",
+    "summary": "จัดตารางจ่ายบิลประจำทั้งหมดให้อยู่ในวันเดียวกันเดือนละ 1–2 รอบ ผ่านช่องทางหลักที่ตรวจสอบง่ายและไม่มีค่าธรรมเนียม",
+    "steps_markdown": "1. รวบรวมรายชื่อบิลประจำทุกใบพร้อมวันครบกำหนดจ่ายในแต่ละเดือน\n2. หากเป็นไปได้ให้ขอปรับรอบบิลหรือยึดวันจ่ายเป็น 2 รอบหลัก (เช่น วันที่ 1 และวันที่ 16) ให้ตรงจังหวะเงินเข้า\n3. จ่ายผ่านแอปธนาคารหลักที่ไม่มีค่าธรรมเนียมและบันทึกรายการโปรดไว้ลดการกรอกเลขผิด\n4. แคปสลิปหรือเปิดเก็บหลักฐานในโฟลเดอร์เดือนนั้นเพื่อใช้ตรวจย้อนหลังได้ทันที\n5. ช่วยลดทั้งค่าปรับจ่ายช้าและลดความเสี่ยงลืมบิลที่กระจายอยู่คนละแอป",
+    "best_for": "ผู้ที่มีบิลหลายใบกระจายตลอดทั้งเดือน เช่น ค่าเช่า ค่าน้ำไฟ บัตรเครดิต และค่าบริการบ้าน",
+    "limitations": "ต้องเช็กวันตัดรอบของแต่ละผู้ให้บริการอย่างรอบคอบเพื่อไม่ให้จ่ายช้ากว่ากำหนดจริงขณะปรับรอบจ่ายใหม่",
+    "niche_tag_slugs": ["short-time", "beginner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.8,
+      "avgEase": 4.3,
+      "reviewCount": 15,
+      "workedCount": 12,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 8, "workedCount": 7, "avgPracticality": 4.0, "avgEase": 4.4 },
+        { "nicheTagSlug": "beginner", "reviewCount": 6, "workedCount": 5, "avgPracticality": 3.7, "avgEase": 4.2 }
+      ]
+    },
+    "references": []
+  },
+  {
+    "id": "05000000-0000-4000-8000-000000000050",
+    "category_slug": "personal-finance",
+    "topic_slug": "budgeting",
+    "title": "กฎเช็กซ่อมแซมและบำรุงรักษาก่อนตัดใจซื้อของใหม่",
+    "summary": "เมื่อเสื้อผ้า รองเท้า หรืออุปกรณ์ไฟฟ้าชำรุด ให้ประเมินค่าซ่อมเทียบกับราคาของใหม่และอายุใช้งานที่คาดว่าจะยืดออกไปก่อนเปลี่ยน",
+    "steps_markdown": "1. เมื่อของชำรุด อย่าเพิ่งกดสั่งของใหม่ทันที ให้หาข้อมูลวิธีซ่อมเบื้องต้นหรือสอบถามราคาช่างอย่างน้อย 1–2 ร้าน\n2. เปรียบเทียบค่าซ่อมกับราคาของใหม่โดยใช้เกณฑ์คร่าวๆ ว่าถ้าค่าซ่อมไม่เกินครึ่งหนึ่งของราคาซื้อใหม่และใช้งานต่อได้นานมักคุ้มซ่อม\n3. เช็กสิทธิ์ประกันสินค้าหรือบริการซ่อมจากศูนย์เดิมที่อาจยังเหลืออยู่ก่อนจ่ายเอง\n4. เลิกมองข้ามการดูแลเล็กน้อย เช่น หยอดน้ำมัน ปะตะเข็บ หรือเปลี่ยนแผ่นรองเท้าที่ช่วยยืดอายุของได้หลายปี\n5. ตัดสินใจซื้อใหม่ทันทีหากการซ่อมกระทบความปลอดภัย เช่น สายไฟฉนวนแตกหรืออุปกรณ์ทำความร้อนชำรุด",
+    "best_for": "คนที่ชอบใช้ของคุ้มค่าและอยากลดรายจ่ายก้อนใหญ่จากการเปลี่ยนอุปกรณ์ที่ยังซ่อมได้",
+    "limitations": "ต้องให้ความสำคัญกับความปลอดภัยด้านไฟฟ้าและโครงสร้างก่อนเสมอ และไม่คุ้มซ่อมหากอะไหล่แพงมากหรือต้องซ่อมซ้ำบ่อยๆ จนเสียเวลาทำงาน",
+    "niche_tag_slugs": ["budget-friendly", "hands-on", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 3.8,
+      "reviewCount": 6,
+      "workedCount": 5,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 1,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.6, "avgEase": 4.0 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 3, "workedCount": 2, "avgPracticality": 4.3, "avgEase": 3.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Art of Frugal Hedonism",
+        "authors": "Raser-Rowland, A., & Grubb, A.",
+        "publication_year": 2016,
+        "source_name": "Melliodora Publishing",
+        "url": null,
+        "doi": null,
+        "notes": "สนับสนุนทักษะการดูแลและซ่อมแซมเพื่อยืดอายุสิ่งของและลดการซื้อซ้ำโดยไม่จำเป็น"
+      }
+    ]
+  }
+]

@@ -393,6 +393,28 @@ async function loadSafeProfilesMap(userIds: ReadonlyArray<string>): Promise<Map<
   return result;
 }
 
+const POST_FETCH_BATCH_SIZE = 500;
+const POST_FETCH_MAX_ROWS = 2500;
+const IN_FILTER_CHUNK_SIZE = 100;
+
+async function fetchInChunks<T>(
+  ids: ReadonlyArray<string>,
+  fetchChunk: (chunk: string[]) => Promise<{ data: T[] | null; error: { message: string } | null }>,
+): Promise<T[]> {
+  if (ids.length === 0) return [];
+  const chunks: string[][] = [];
+  for (let i = 0; i < ids.length; i += IN_FILTER_CHUNK_SIZE) {
+    chunks.push(ids.slice(i, i + IN_FILTER_CHUNK_SIZE));
+  }
+  const results = await Promise.all(chunks.map((chunk) => fetchChunk(chunk)));
+  const rows: T[] = [];
+  for (const res of results) {
+    if (res.error) throw new Error(res.error.message);
+    if (res.data) rows.push(...res.data);
+  }
+  return rows;
+}
+
 export async function loadRankablePosts(): Promise<{
   posts: RankablePost[];
   settings: SiteSettings;
@@ -408,23 +430,31 @@ export async function loadRankablePosts(): Promise<{
 
   const admin = createAdminSupabaseClient();
 
-  const [catRes, topicRes, tagRes, settingsRes, postsRes, domainsRes] = await Promise.all([
+  const [catRes, topicRes, tagRes, settingsRes, domainsRes] = await Promise.all([
     admin.from("categories").select("*"),
     admin.from("topics").select("*"),
     admin.from("niche_tags").select("*"),
     admin.from("site_settings").select("*").eq("id", 1).maybeSingle(),
-    admin
+    admin.from("expert_domains").select("user_id, category_id").eq("is_active", true),
+  ]);
+
+  const postRows: PostRecord[] = [];
+  for (let offset = 0; offset < POST_FETCH_MAX_ROWS; offset += POST_FETCH_BATCH_SIZE) {
+    const { data: batch, error: batchError } = await admin
       .from("posts")
       .select(
         "id, topic_id, category_id, author_id, title, summary, steps_markdown, best_for, limitations, status, moderation_note, is_demo, demo_seed_stats, created_at, updated_at",
       )
       .eq("status", "published")
       .order("created_at", { ascending: false })
-      .limit(200),
-    admin.from("expert_domains").select("user_id, category_id").eq("is_active", true),
-  ]);
+      .order("id", { ascending: true })
+      .range(offset, offset + POST_FETCH_BATCH_SIZE - 1);
 
-  if (postsRes.error) throw new Error(`Failed to load posts: ${postsRes.error.message}`);
+    if (batchError) throw new Error(`Failed to load posts: ${batchError.message}`);
+    const rows = (batch ?? []) as PostRecord[];
+    postRows.push(...rows);
+    if (rows.length < POST_FETCH_BATCH_SIZE) break;
+  }
 
   const settings = normalizeSiteSettings(settingsRes.data as Partial<SiteSettings> | null);
   const categoriesById = new Map<string, Category>(
@@ -446,7 +476,6 @@ export async function loadRankablePosts(): Promise<{
     expertSet.add(`${row.user_id}:${row.category_id}`);
   }
 
-  const postRows = (postsRes.data ?? []) as PostRecord[];
   if (postRows.length === 0) {
     return { posts: [], settings, demoMode: false };
   }
@@ -456,31 +485,48 @@ export async function loadRankablePosts(): Promise<{
     .map((p) => p.author_id)
     .filter((id): id is string => Boolean(id));
 
-  const [imagesRes, postTagsRes, refsRes, reviewsRes, notesRes, profilesMap] =
+  const [imagesRows, postTagsRows, refsRows, reviewsRows, notesRows, profilesMap] =
     await Promise.all([
-      admin
-        .from("post_images")
-        .select("*")
-        .in("post_id", postIds)
-        .order("sort_order", { ascending: true }),
-      admin.from("post_niche_tags").select("post_id, niche_tag_id").in("post_id", postIds),
-      admin
-        .from("post_references")
-        .select("*")
-        .in("post_id", postIds)
-        .order("sort_order", { ascending: true }),
-      admin
-        .from("reviews")
-        .select(
-          "post_id, user_id, practicality_score, ease_score, tried_and_worked, reviewer_niche_tag_ids",
-        )
-        .in("post_id", postIds),
-      admin.from("expert_notes").select("post_id").in("post_id", postIds),
+      fetchInChunks<PostImage>(postIds, async (chunk) =>
+        admin
+          .from("post_images")
+          .select("*")
+          .in("post_id", chunk)
+          .order("sort_order", { ascending: true }),
+      ),
+      fetchInChunks<{ post_id: string; niche_tag_id: string }>(postIds, async (chunk) =>
+        admin.from("post_niche_tags").select("post_id, niche_tag_id").in("post_id", chunk),
+      ),
+      fetchInChunks<PostReference>(postIds, async (chunk) =>
+        admin
+          .from("post_references")
+          .select("*")
+          .in("post_id", chunk)
+          .order("sort_order", { ascending: true }),
+      ),
+      fetchInChunks<{
+        post_id: string;
+        user_id: string;
+        practicality_score: number;
+        ease_score: number;
+        tried_and_worked: boolean;
+        reviewer_niche_tag_ids: string[];
+      }>(postIds, async (chunk) =>
+        admin
+          .from("reviews")
+          .select(
+            "post_id, user_id, practicality_score, ease_score, tried_and_worked, reviewer_niche_tag_ids",
+          )
+          .in("post_id", chunk),
+      ),
+      fetchInChunks<{ post_id: string }>(postIds, async (chunk) =>
+        admin.from("expert_notes").select("post_id").in("post_id", chunk),
+      ),
       loadSafeProfilesMap(authorIds),
     ]);
 
   const imagesByPost = new Map<string, PostImage[]>();
-  for (const raw of (imagesRes.data ?? []) as PostImage[]) {
+  for (const raw of imagesRows) {
     const url = resolvePostImageUrl(raw.storage_path);
     const img: PostImage = { ...raw, ...(url ? { url } : {}) };
     const list = imagesByPost.get(raw.post_id) ?? [];
@@ -489,7 +535,7 @@ export async function loadRankablePosts(): Promise<{
   }
 
   const tagsByPost = new Map<string, NicheTag[]>();
-  for (const row of (postTagsRes.data ?? []) as Array<{ post_id: string; niche_tag_id: string }>) {
+  for (const row of postTagsRows) {
     const tag = nicheTagsById.get(row.niche_tag_id);
     if (!tag) continue;
     const list = tagsByPost.get(row.post_id) ?? [];
@@ -498,7 +544,7 @@ export async function loadRankablePosts(): Promise<{
   }
 
   const refsByPost = new Map<string, PostReference[]>();
-  for (const raw of (refsRes.data ?? []) as PostReference[]) {
+  for (const raw of refsRows) {
     const list = refsByPost.get(raw.post_id) ?? [];
     list.push(sanitizeReferenceRecord(raw));
     refsByPost.set(raw.post_id, list);
@@ -514,21 +560,14 @@ export async function loadRankablePosts(): Promise<{
       reviewer_niche_tag_ids: string[];
     }>
   >();
-  for (const raw of (reviewsRes.data ?? []) as Array<{
-    post_id: string;
-    user_id: string;
-    practicality_score: number;
-    ease_score: number;
-    tried_and_worked: boolean;
-    reviewer_niche_tag_ids: string[];
-  }>) {
+  for (const raw of reviewsRows) {
     const list = reviewsByPost.get(raw.post_id) ?? [];
     list.push(raw);
     reviewsByPost.set(raw.post_id, list);
   }
 
   const notesCountByPost = new Map<string, number>();
-  for (const raw of (notesRes.data ?? []) as Array<{ post_id: string }>) {
+  for (const raw of notesRows) {
     notesCountByPost.set(raw.post_id, (notesCountByPost.get(raw.post_id) ?? 0) + 1);
   }
 
@@ -587,9 +626,13 @@ export async function listRankedPosts(query: {
   hasResearch?: boolean;
   q?: string | null;
   limit?: number | null;
+  offset?: number | null;
 }): Promise<{
   items: RankedPostItem[];
   total: number;
+  limit: number;
+  offset: number;
+  hasMore: boolean;
   demoMode: boolean;
 }> {
   const { posts, settings, demoMode } = await loadRankablePosts();
@@ -611,10 +654,17 @@ export async function listRankedPosts(query: {
     query.limit && Number.isFinite(query.limit)
       ? Math.min(APP_LIMITS.MAX_PAGE_SIZE, Math.max(1, Math.floor(query.limit)))
       : APP_LIMITS.MAX_PAGE_SIZE;
+  const safeOffset =
+    query.offset && Number.isFinite(query.offset)
+      ? Math.max(0, Math.floor(query.offset))
+      : 0;
 
   return {
-    items: ranked.slice(0, safeLimit),
+    items: ranked.slice(safeOffset, safeOffset + safeLimit),
     total: ranked.length,
+    limit: safeLimit,
+    offset: safeOffset,
+    hasMore: safeOffset + safeLimit < ranked.length,
     demoMode,
   };
 }

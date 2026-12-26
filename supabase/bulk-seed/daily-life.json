@@ -1,0 +1,1812 @@
+[
+  {
+    "id": "02000000-0000-4000-8000-000000000001",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "เตรียมชุดทำงานและจัดกระเป๋าตั้งแต่ก่อนนอน",
+    "summary": "ตัดการตัดสินใจจุกจิกตอนยังงัวเงียด้วยการเลือกเสื้อผ้า รีดเตรียม และเช็กของในกระเป๋าให้เสร็จตั้งแต่มื้อค่ำ",
+    "steps_markdown": "1. ก่อนเข้านอน 10 นาที ให้เช็กตารางนัดของวันพรุ่งนี้ว่ามีประชุมสำคัญหรือต้องเดินทางไกลหรือไม่\n2. เลือกเสื้อ กางเกง ชุดชั้นใน ถุงเท้า และรองเท้าวางเรียงไว้จุดเดียวใกล้ตู้เสื้อผ้า\n3. เช็กของที่ต้องใช้ในกระเป๋า เช่น บัตรพนักงาน สายชาร์จ กระเป๋าสตางค์ และเอกสารสำคัญ\n4. รูดซิปกระเป๋าและวางไว้ข้างประตูทางออก เพื่อให้ตอนเช้าหยิบแล้วออกจากบ้านได้ทันที",
+    "best_for": "คนทำงานหรือนักศึกษาที่มักหาของไม่เจอตอนเช้าและตื่นสายเพราะเสียเวลาเลือกชุด",
+    "limitations": "วันที่เปลี่ยนใจกะทันหันเรื่องสภาพอากาศอาจต้องหยิบเสื้อคลุมหรือร่มเพิ่มหน้าประตู",
+    "niche_tag_slugs": ["short-time", "beginner", "budget-friendly"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.5,
+      "reviewCount": 54,
+      "workedCount": 49,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 24, "workedCount": 22, "avgPracticality": 4.8, "avgEase": 4.6 },
+        { "nicheTagSlug": "beginner", "reviewCount": 18, "workedCount": 16, "avgPracticality": 4.6, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "หลักการออกแบบสภาพแวดล้อม (Environment Design) เพื่อลดแรงเสียดทานของพฤติกรรมที่อยากทำตอนเช้า"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000002",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "วางมือถือไว้นอกห้องนอนแล้วใช้นาฬิกาปลุกจริง",
+    "summary": "แก้ปัญหากดเลื่อนปลุกและไถฟีดบนเตียงด้วยการย้ายสายชาร์จมือถือไปไว้อีกห้อง แล้วใช้นาฬิกาปลุกตั้งโต๊ะราคาไม่แพงแทน",
+    "steps_markdown": "1. ซื้อนาฬิกาปลุกตั้งโต๊ะเสียงดังพอดีๆ แบบไม่ต้องเชื่อมต่อมือถือ วางไว้ให้พ้นระยะเอื้อมจากเตียง\n2. ย้ายแท่นชาร์จโทรศัพท์ไปไว้ที่โต๊ะทำงานหรือห้องนั่งเล่นนอกห้องนอน\n3. กำหนดเวลาเสียบชาร์จมือถือก่อนเข้านอน 30 นาทีและเปิดโหมดห้ามรบกวนไว้\n4. เมื่อเสียงนาฬิกาปลุกดังตอนเช้า ต้องลุกเดินออกจากเตียงมากดปิด ทำให้ร่างกายตื่นตัวกว่าเดิมมาก",
+    "best_for": "คนที่เผลอไถมือถือหลังตื่นนอนนานกว่า 20–30 นาทีหรือกด Snooze จนไปทำงานสาย",
+    "limitations": "ไม่เหมาะหากต้องสแตนด์บายรับสายฉุกเฉินจากครอบครัวหรือเวรงานกลางดึก (ควรใช้โหมดอนุญาตเฉพาะเบอร์สำคัญ)",
+    "niche_tag_slugs": ["hands-on", "budget-friendly", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 3.8,
+      "reviewCount": 48,
+      "workedCount": 41,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 19, "workedCount": 17, "avgPracticality": 4.7, "avgEase": 3.9 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 15, "workedCount": 13, "avgPracticality": 4.6, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Indistractable",
+        "authors": "Eyal, N.",
+        "publication_year": 2019,
+        "source_name": "BenBella Books",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายการใช้ข้อผูกมัดเชิงสถานที่และอุปกรณ์เพื่อลดตัวกระตุ้นจากหน้าจอก่อนนอนและหลังตื่น"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000003",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "ดื่มน้ำเปล่าหนึ่งแก้วทันทีที่เท้าแตะพื้น",
+    "summary": "วางแก้วน้ำหรือขวดน้ำอุณหภูมิห้องเตรียมไว้ข้างเตียง เพื่อให้ร่างกายสดชื่นเร็วขึ้นก่อนดื่มกาแฟแก้วแรก",
+    "steps_markdown": "1. ก่อนนอนให้กรอกน้ำเปล่าใส่ขวดมีฝาปิดวางไว้บนโต๊ะข้างเตียงทุกคืน\n2. หลังลุกขึ้นนั่งบนเตียงในตอนเช้า ให้จิบน้ำเปล่าประมาณ 250–350 มล. ช้าๆ จนหมด\n3. เว้นช่วงอย่างน้อย 15–30 นาทีก่อนดื่มกาแฟหรือกินอาหารเช้า\n4. นำขวดไปล้างและกรอกเติมไว้ทันทีตอนค่ำของวันเดียวกันเพื่อให้ทำต่อเนื่องได้ทุกวัน",
+    "best_for": "มือใหม่ที่อยากเริ่มดูแลกิจวัตรตอนเช้าแบบง่ายที่สุด ใช้เวลาไม่ถึง 1 นาที และไม่ต้องซื้ออะไรเพิ่ม",
+    "limitations": "ไม่ได้ช่วยแก้ความง่วงจากอาการอดนอนสะสมโดยตรง และควรใช้ขวดที่มีฝาปิดเพื่อป้องกันฝุ่นตอนกลางคืน",
+    "niche_tag_slugs": ["beginner", "short-time", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.9,
+      "reviewCount": 62,
+      "workedCount": 57,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 26, "workedCount": 24, "avgPracticality": 4.6, "avgEase": 4.9 },
+        { "nicheTagSlug": "short-time", "reviewCount": 21, "workedCount": 19, "avgPracticality": 4.5, "avgEase": 4.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Tiny Habits: The Small Changes That Change Everything",
+        "authors": "Fogg, B. J.",
+        "publication_year": 2019,
+        "source_name": "Houghton Mifflin Harcourt",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นเริ่มจากพฤติกรรมขนาดเล็กมากจนทำได้แม้ในวันที่พลังใจต่ำ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000004",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "กฎนับถอยหลัง 5-4-3-2-1 เพื่อลุกจากเตียงทันที",
+    "summary": "ตัดวงจรคิดลังเลตอนตื่นด้วยการนับถอยหลัง 5 วินาทีในใจแล้วดีดผ้าห่มลุกนั่งก่อนสมองจะหาข้ออ้างนอนต่อ",
+    "steps_markdown": "1. ทันทีที่รู้ตัวว่านาฬิกาปลุกดัง ให้หยุดต่อรองกับตัวเองเรื่องขออีก 5 นาที\n2. นับถอยหลังในใจเสียงชัดๆ ว่า 5 – 4 – 3 – 2 – 1\n3. เมื่อถึงเลข 1 ให้ขยับตัวทันที เช่น ดันผ้าห่มออกและวางเท้าลงพื้น\n4. เดินตรงเข้าห้องน้ำเพื่อล้างหน้าหรือเปิดไฟสว่าง เพื่อไม่ให้กลับไปนั่งพิงหมอนอีกครั้ง",
+    "best_for": "คนที่ตื่นแล้วแต่ชอบนอนคิดข้ออ้างต่อใต้ผ้าห่มนานๆ จนเริ่มวันช้ากว่าแผน",
+    "limitations": "ต้องอาศัยความตื่นตัวเล็กน้อยในช่วงสัปดาห์แรก และอาจไม่ได้ผลถ้านอนน้อยกว่า 5 ชั่วโมงติดต่อกัน",
+    "niche_tag_slugs": ["short-time", "beginner", "frequent-switch"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.1,
+      "avgEase": 4.0,
+      "reviewCount": 19,
+      "workedCount": 14,
+      "expertAvgPracticality": 3.7,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 8, "workedCount": 6, "avgPracticality": 4.2, "avgEase": 4.1 },
+        { "nicheTagSlug": "beginner", "reviewCount": 7, "workedCount": 5, "avgPracticality": 4.0, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The 5 Second Rule",
+        "authors": "Robbins, M.",
+        "publication_year": 2017,
+        "source_name": "Savio Republic",
+        "url": null,
+        "doi": null,
+        "notes": "นำเสนอเทคนิคการนับถอยหลังเพื่อขัดจังหวะความลังเลก่อนลงมือทำ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000005",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "แผ่นเช็กลิสต์กิจวัตรเช้าติดผนังห้องน้ำหรือประตู",
+    "summary": "แปะขั้นตอนเช้า 4–6 ข้อด้วยตัวอักษรใหญ่และไอคอนง่ายๆ ไว้ในจุดที่เดินผ่านจริง จะได้ไม่ต้องคอยนึกว่าลืมอะไรไปหรือยัง",
+    "steps_markdown": "1. เขียนเฉพาะขั้นตอนที่จำเป็นต้องจบในตอนเช้าไม่เกิน 6 ข้อ เช่น ดื่มน้ำ แปรงฟัน กินยา หยิบบัตร ปิดไฟห้อง\n2. ใช้ปากกาเมจิกตัวใหญ่หรือการ์ดสีใส่ซองพลาสติกใส ติดไว้ข้างกระจกห้องน้ำหรือบานประตูทางออก\n3. กำหนดลำดับตามเส้นทางเดินจริงจากเตียงไปสู่ประตูเพื่อไม่ให้เดินย้อนไปมา\n4. ปรับแก้รายการหลังลองใช้จริง 1 สัปดาห์ โดยตัดข้อที่ไม่จำเป็นออกให้เหลือน้อยที่สุด",
+    "best_for": "สายภาพหรือคนที่ขี้ลืมตอนเช้า ง่วงง่าย หรือต้องรีบออกจากบ้านแข่งกับเวลา",
+    "limitations": "หากอยู่ร่วมบ้านกับคนอื่นอาจต้องตกลงตำแหน่งติดแผ่นการ์ดให้เรียบร้อยไม่เกะกะ",
+    "niche_tag_slugs": ["visual-learner", "frequent-switch", "budget-friendly"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.7,
+      "reviewCount": 9,
+      "workedCount": 8,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 6, "workedCount": 6, "avgPracticality": 4.8, "avgEase": 4.8 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 4, "workedCount": 3, "avgPracticality": 4.5, "avgEase": 4.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Checklist Manifesto",
+        "authors": "Gawande, A.",
+        "publication_year": 2009,
+        "source_name": "Metropolitan Books",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายเหตุผลที่เช็กลิสต์สั้นและชัดเจนช่วยลดความผิดพลาดจากความล้าและงานประจำ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000006",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "แท่นวางกุญแจ กระเป๋าสตางค์ และบัตรจุดเดียวหน้าประตู",
+    "summary": "กำหนดถาดหรือตะขอแขวนถาวรหนึ่งจุดใกล้ประตูเข้า-ออกบ้าน เพื่อตัดปัญหาเดินวนหากุญแจรถหรือคีย์การ์ดทุกเช้า",
+    "steps_markdown": "1. เลือกตำแหน่งที่เดินผ่านทันทีเมื่อเปิดประตูเข้าบ้าน เช่น ชั้นวางรองเท้าหรือโต๊ะแคบข้างประตู\n2. วางถาดเล็กหรือติดตะขอแขวนแยกเป็นสัดส่วนสำหรับกุญแจบ้าน กุญแจรถ คีย์การ์ด และกระเป๋าสตางค์\n3. ฝึกนิสัยวางของทั้งหมดลงถาดนี้ทันทีที่กลับถึงบ้านโดยไม่วางแวะบนโต๊ะกินข้าวหรือเตียง\n4. ตอนเช้าก่อนออกบ้านให้กวาดตาดูถาดเพียงจุดเดียวเพื่อยืนยันว่าหยิบครบทุกชิ้นแล้ว",
+    "best_for": "ทุกคนในบ้านที่เคยเสียเวลา 5–15 นาทีตอนเช้าเพื่อวิ่งหากุญแจ หูฟัง หรือบัตรผ่าน",
+    "limitations": "ต้องอาศัยวินัยตอนกลับเข้าบ้านช่วงเหนื่อยๆ และหากอยู่หลายคนควรติดป้ายชื่อหรือแยกสีถาด",
+    "niche_tag_slugs": ["hands-on", "beginner", "budget-friendly", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.6,
+      "reviewCount": 38,
+      "workedCount": 35,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 16, "workedCount": 15, "avgPracticality": 4.8, "avgEase": 4.7 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 14, "workedCount": 13, "avgPracticality": 4.9, "avgEase": 4.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "บันทึกการจัดจุด Launch Pad หน้าประตูเพื่อลดอาการลืมของก่อนออกจากบ้าน",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "ผู้ใช้ส่วนใหญ่ระบุว่าช่วง 7 วันแรกต้องติดสติกเกอร์เตือนไว้บนประตูจนกว่าการวางคืนจุดเดิมจะอัตโนมัติ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000007",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "จับคู่กิจกรรมเช้าที่ไม่อยากทำกับความบันเทิงที่ชอบ",
+    "summary": "ใช้เทคนิค Temptation Bundling เปิดพอดแคสต์ตอนโปรดหรือดื่มกาแฟพิเศษเฉพาะช่วงที่กำลังพับผ้า เก็บห้อง หรือยืดเหยียดตอนเช้า",
+    "steps_markdown": "1. ระบุกิจกรรมเช้าที่มักผัดวันประกันพรุ่ง เช่น เดินสายพาน เตรียมอาหารเช้า หรือเก็บจานแห้ง\n2. เลือกสิ่งที่อยากเสพมากที่สุด 1 อย่าง เช่น นิยายเสียงตอนใหม่ หรือเพลงโปรดที่ฟังได้เฉพาะเวลานี้\n3. ตั้งกติกาชัดๆ ว่าอนุญาตให้กดฟังหรือดื่มเฉพาะระหว่างลงมือทำกิจกรรมนั้นเท่านั้น\n4. เมื่อทำกิจกรรมเสร็จให้กดหยุดทันที เพื่อสร้างแรงอยากกลับมาทำต่อในเช้าวันถัดไป",
+    "best_for": "คนที่รู้ว่าควรทำกิจวัตรดีๆ ตอนเช้าแต่เบื่อง่ายและขาดแรงจูงใจช่วงเริ่มต้น",
+    "limitations": "ไม่เหมาะกับงานที่ต้องใช้สมาธิอ่านหรือคำนวณหนักๆ เพราะเสียงพูดในพอดแคสต์จะรบกวนความเข้าใจ",
+    "niche_tag_slugs": ["frequent-switch", "solo-learner", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.4,
+      "reviewCount": 11,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.6, "avgEase": 4.5 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.5, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายแนวคิด Temptation Bundling การผูกสิ่งที่อยากทำกับสิ่งที่จำเป็นต้องทำ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000008",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "กฎไม่แตะหน้าจอมือถือ 30 นาทีแรกหลังตื่น",
+    "summary": "ป้องกันสมองตื่นมาเจอข่าวดราม่าหรือแชตงานเร่งด่วนทันที ด้วยการล็อกช่วงครึ่งชั่วโมงแรกไว้จัดการตัวเองอย่างเงียบๆ ก่อน",
+    "steps_markdown": "1. เปิดโหมด Sleep/Focus บนโทรศัพท์ให้ปิดการแจ้งเตือนแอปโซเชียลและแชตงานจนเลยเวลาตื่น 30 นาที\n2. หลังตื่นนอนให้ทำงานทางกายภาพเป็นหลัก เช่น ดื่มน้ำ แปรงฟัน แต่งตัว และเตรียมอาหารเช้า\n3. หากจำเป็นต้องดูเวลา ให้ใช้นาฬิกาข้อมือหรือนาฬิกาตั้งโต๊ะแทนการหยิบมือถือ\n4. หลังครบ 30 นาทีหรือหลังกินมื้อเช้าเสร็จค่อยเปิดดูข้อความสำคัญและเริ่มตอบแชตตามลำดับ",
+    "best_for": "คนที่ตื่นมาแล้วรู้สึกเครียดหรือใจเต้นเร็วทันทีหลังเปิดอ่านไลน์งานและโซเชียลมีเดีย",
+    "limitations": "วันที่รอข่าวด่วนหรือประกาศสำคัญอาจต้องตั้งค่ายกเว้นเฉพาะเบอร์โทรศัพท์ของคนใกล้ชิด",
+    "niche_tag_slugs": ["solo-learner", "budget-friendly", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 3.5,
+      "reviewCount": 44,
+      "workedCount": 36,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 18, "workedCount": 15, "avgPracticality": 4.6, "avgEase": 3.6 },
+        { "nicheTagSlug": "beginner", "reviewCount": 15, "workedCount": 12, "avgPracticality": 4.4, "avgEase": 3.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Digital Minimalism",
+        "authors": "Newport, C.",
+        "publication_year": 2019,
+        "source_name": "Portfolio",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการสร้างขอบเขตเวลาสำหรับการใช้หน้าจอเพื่อรักษาสมาธิและสุขภาวะจิตช่วงเริ่มวัน"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000009",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "พูดอัดเสียงเคลียร์สมองตอนเช้า 2 นาที",
+    "summary": "แทนการฝืนนั่งเขียนไดอารี่ตอนยังไม่ตื่นเต็มที่ ให้กดอัดเสียงพูดสิ่งที่ค้างคาและงานสำคัญตอนแต่งตัวหรือชงกาแฟ",
+    "steps_markdown": "1. เปิดแอปบันทึกเสียงในมือถือหรือสมาร์ตวอตช์ระหว่างแต่งตัวหรือเดินไปป้ายรถเมล์\n2. พูดเรียงง่ายๆ 3 ประเด็น: วันนี้กังวลเรื่องอะไร / ต้องทำให้จบหนึ่งอย่างคืออะไร / อย่าลืมทักใคร\n3. จำกัดเวลาแค่ 1–2 นาที ไม่ต้องเรียงประโยคให้สวยเหมือนการเขียนรายงาน\n4. เมื่อถึงโต๊ะทำงานให้ฟังทวนเร็วๆ หนึ่งรอบแล้วคัดแยกเฉพาะงานจริงลงรายการสิ่งที่ต้องทำ",
+    "best_for": "คนที่หัวเต็มไปด้วยความคิดตอนตื่นแต่ไม่ถนัดนั่งเขียนสมุดบันทึกนานๆ ในช่วงเช้าเร่งรีบ",
+    "limitations": "ต้องอาศัยความเงียบส่วนตัวเล็กน้อย และถ้าไม่อ่านหรือฟังทวนเมื่อถึงโต๊ะทำงานก็จะไม่เกิดการลงมือ",
+    "niche_tag_slugs": ["short-time", "frequent-switch", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.6,
+      "reviewCount": 7,
+      "workedCount": 6,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 4.7 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 3, "workedCount": 3, "avgPracticality": 4.4, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "ทดลองแทนที่ Morning Pages ด้วยการอัดเสียง 2 นาทีระหว่างเดินทางตอนเช้า",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "เหมาะกับวันทำงานที่ต้องออกจากบ้านเร็วและไม่มีเวลานั่งเขียนลงสมุดก่อนเดินทาง"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000010",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "เก็บที่นอนทันทีหลังลุกภายใน 90 วินาที",
+    "summary": "ดึงผ้าห่มให้เรียบและจัดหมอนเข้าที่ทันทีที่ลุกออกจากเตียง เพื่อลดแรงอยากกลับลงไปนอนต่อและได้ชัยชนะแรกของวัน",
+    "steps_markdown": "1. หลังลุกจากเตียงและเดินไปเปิดม่านให้ลมถ่ายเทสักครู่ ให้หันกลับมาที่เตียงทันที\n2. สะบัดผ้าห่มเล็กน้อยและดึงขอบให้คลุมเตียงเรียบ โดยไม่ต้องเสียเวลาจัดหมอนอิงหลายใบ\n3. ตั้งกฎไม่หวนกลับขึ้นไปนั่งทำงานหรือเล่นมือถือบนเตียงที่เก็บเรียบร้อยแล้ว\n4. ปรับเตียงให้จัดง่ายที่สุด เช่น ใช้ผ้านวมผืนเดียวแทนผ้าปูหลายชั้น",
+    "best_for": "คนที่ทำงานในห้องนอนและอยากแยกบรรยากาศระหว่างเวลาพักผ่อนกับเวลาเริ่มวันทำงาน",
+    "limitations": "ในห้องที่อับชื้นหรือเหงื่อออกมากอาจควรพับผ้าห่มเปิดระบายความชื้นไว้ 15 นาทีก่อนคลุมปิด",
+    "niche_tag_slugs": ["beginner", "short-time", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 4.6,
+      "reviewCount": 18,
+      "workedCount": 15,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 9, "workedCount": 8, "avgPracticality": 4.1, "avgEase": 4.7 },
+        { "nicheTagSlug": "short-time", "reviewCount": 8, "workedCount": 7, "avgPracticality": 4.0, "avgEase": 4.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Power of Habit",
+        "authors": "Duhigg, C.",
+        "publication_year": 2012,
+        "source_name": "Random House",
+        "url": null,
+        "doi": null,
+        "notes": "ยกตัวอย่าง Keystone Habit อย่างการเก็บที่นอนซึ่งช่วยกระตุ้นความเป็นระเบียบในพฤติกรรมอื่นต่อเนื่อง"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000011",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "แคปซูลอาหารเช้า 3 เมนูสลับวนไม่ต้องคิด",
+    "summary": "กำหนดเมนูเช้าที่ทำง่ายและสารอาหารครบไว้เพียง 3 สูตรหมุนเวียนทั้งสัปดาห์ เพื่อลดเวลาคิดและซื้อของสดเหลือทิ้ง",
+    "steps_markdown": "1. เลือกเมนูเช้าที่เตรียมเสร็จได้ใน 5–10 นาทีมา 3 เมนู เช่น โจ๊กไข่ลวก ขนมปังโฮลวีตเนยถั่วกล้วย และโยเกิร์ตข้าวโอ๊ต\n2. จดรายการวัตถุดิบคงที่ของทั้ง 3 เมนูไว้ในมือถือเพื่อซื้อเติมสัปดาห์ละครั้ง\n3. เขียนเมนูสลับไว้บนตู้เย็น เช่น วันจันทร์–พุธ–ศุกร์กินเมนูเดียวกัน ไม่ต้องคิดใหม่ทุกเช้า\n4. ทบทวนเปลี่ยนชุดเมนูใหม่เดือนละครั้งเพื่อลดความจำเจโดยไม่เพิ่มภาระการตัดสินใจ",
+    "best_for": "คนเวลาน้อยที่มักงดมื้อเช้าหรือเสียเงินสั่งเดลิเวอรีเพราะนึกไม่ออกว่าจะกินอะไร",
+    "limitations": "คนชอบความหลากหลายของอาหารทุกมื้ออาจรู้สึกเบื่อได้ง่ายหากไม่สลับเครื่องปรุงหรือผลไม้",
+    "niche_tag_slugs": ["short-time", "budget-friendly", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.3,
+      "reviewCount": 12,
+      "workedCount": 11,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.7, "avgEase": 4.4 },
+        { "nicheTagSlug": "short-time", "reviewCount": 6, "workedCount": 6, "avgPracticality": 4.6, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Essentialism: The Disciplined Pursuit of Less",
+        "authors": "McKeown, G.",
+        "publication_year": 2014,
+        "source_name": "Crown Business",
+        "url": null,
+        "doi": null,
+        "notes": "สอดคล้องกับแนวคิดการตัดทางเลือกส่วนเกินเพื่อให้มีพลังใจเหลือสำหรับเรื่องสำคัญ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000012",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "ยืดเหยียดคอบ่าไหล่ 3 ท่าข้างเตียงก่อนอาบน้ำ",
+    "summary": "ปลุกร่างกายที่ตึงจากการนอนด้วยท่าเหยียดสั้นๆ 3 นาทีข้างเตียงโดยไม่ต้องปูเสื่อหรือเปลี่ยนเป็นชุดออกกำลังกาย",
+    "steps_markdown": "1. หลังลุกขึ้นยืนข้างเตียงและดื่มน้ำแล้ว ให้หายใจเข้าออกลึกๆ 3 รอบพร้อมหมุนหัวไหล่ช้าๆ\n2. เอียงคอซ้าย–ขวาค้างด้านละ 15 วินาทีเพื่อคลายกล้ามเนื้อต้นคอจากหมอน\n3. ประสานมือชูขึ้นเหนือศีรษะยืดลำตัว แล้วก้มแตะหน้าแข้งเบาๆ เท่าที่ตึงสบาย 20 วินาที\n4. จบด้วยท่าหมุนข้อเท้าและเขย่งปลายเท้า 10 ครั้งก่อนเดินเข้าห้องน้ำ",
+    "best_for": "คนทำงานนั่งหน้าจอที่ตื่นมาแล้วปวดเมื่อยบ่าไหล่แต่ไม่มีเวลาไปออกกำลังกายเต็มชั่วโมงตอนเช้า",
+    "limitations": "ไม่ใช่การทดแทนการออกกำลังกายแบบคาร์ดิโอหรือเวทเทรนนิง และไม่ควรยืดแรงเกินไปหากมีอาการหมอนรองกระดูก",
+    "niche_tag_slugs": ["short-time", "beginner", "hands-on", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.5,
+      "reviewCount": 16,
+      "workedCount": 13,
+      "expertAvgPracticality": 4.0,
+      "expertReviewCount": 1,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 8, "workedCount": 7, "avgPracticality": 4.3, "avgEase": 4.6 },
+        { "nicheTagSlug": "short-time", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.2, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "สรุปการยืดเหยียด 3 นาทีหลังตื่นสำหรับกลุ่มคนทำงานออฟฟิศ",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "ควรเคลื่อนไหวเบาๆ ไม่กระชาก เพราะช่วงเพิ่งตื่นร่างกายยังตึงและอุณหภูมิกล้ามเนื้อต่ำ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000013",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "จัดชั้นหยิบด่วนหน้าตู้เย็นสำหรับกล่องข้าวและขวดน้ำ",
+    "summary": "เคลียร์มุมชั้นสายตาในตู้เย็นไว้หนึ่งตะกร้าสำหรับวางกล่องมื้อเที่ยง ขวดน้ำ และผลไม้ตัดแต่งที่ต้องหยิบตอนเช้า",
+    "steps_markdown": "1. แยกตะกร้าพลาสติกใสหรือพื้นที่มุมขวาบนระดับสายตาในตู้เย็นสำหรับของกินประจำวันทำงานเท่านั้น\n2. ตอนค่ำหลังทำกับข้าวหรือเก็บของเข้าตู้เย็น ให้ย้ายกล่องข้าวและขวดน้ำเย็นเข้ามาไว้ในโซนนี้ทันที\n3. หากกลัวลืมของในตู้เย็น ให้ติดโน้ตแผ่นเล็กที่ประตูทางออกหรือวางกุญแจคู่กับกระเป๋าเก็บความเย็น\n4. ตอนเช้าแค่เปิดตู้เย็นกวาดใส่ถุงเก็บความเย็นทีเดียวใน 10 วินาทีโดยไม่ต้องรื้อค้น",
+    "best_for": "คนที่ทำกับข้าวหรือเตรียมผลไม้ไว้แล้วแต่ชอบลืมทิ้งไว้ในตู้เย็นจนต้องเสียเงินซื้อซ้ำนอกบ้าน",
+    "limitations": "ต้องทำความสะอาดตะกร้าสัปดาห์ละครั้งและไม่ควรวางกล่องที่ยังไม่ปิดสนิทซ้อนทับกัน",
+    "niche_tag_slugs": ["visual-learner", "budget-friendly", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.4,
+      "reviewCount": 14,
+      "workedCount": 12,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.5, "avgEase": 4.5 },
+        { "nicheTagSlug": "visual-learner", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.3, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "วิธีแก้ลืมกล่องข้าวในตู้เย็นก่อนออกไปเรียนและทำงาน",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "การจัดสายตาและการวางจุดเชื่อมอย่างกุญแจรถช่วยให้ไม่ลืมหยิบของเย็นก่อนปิดประตูบ้าน"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000014",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "วางชุดและรองเท้าออกกำลังกายดักทางไว้ข้างเตียง",
+    "summary": "ลดแรงต้านตอนเช้าวันออกกำลังกายด้วยการวางกางเกง เสื้อ ถุงเท้า และรองเท้าวิ่งให้อยู่ในจุดที่ต้องเห็นก่อนเข้าห้องน้ำ",
+    "steps_markdown": "1. เย็นวันก่อนออกกำลังกาย ให้ตรวจดูสภาพอากาศและเลือกชุดที่แห้งสบายพร้อมใช้งาน\n2. วางชุดทับบนเก้าอี้ข้างเตียงและวางรองเท้าคู่ถุงเท้าไว้ใกล้ประตูห้องนอน\n3. กำหนดกติกาขั้นต่ำแค่เปลี่ยนชุดแล้วออกไปเดินนอกบ้าน 5 นาที ถ้าไม่ไหวจริงๆ ค่อยกลับ\n4. หลังออกกำลังกายเสร็จให้แยกชุดเปียกลงตะกร้าซักทันทีและเติมน้ำกลับใส่ขวดไว้ใช้รอบต่อไป",
+    "best_for": "คนที่ตั้งใจจะวิ่งหรือออกกำลังกายตอนเช้าแต่มักล้มเลิกเพราะขี้เกียจไปคุ้ยหาเสื้อผ้า",
+    "limitations": "ในห้องนอนขนาดเล็กอาจต้องวางรองเท้าด้านนอกประตูห้องเพื่อรักษาความสะอาดและกลิ่นอากาศ",
+    "niche_tag_slugs": ["hands-on", "beginner", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.1,
+      "reviewCount": 15,
+      "workedCount": 12,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.3, "avgEase": 4.2 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.2, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "สอดคล้องกับกฎข้อที่ 1 และ 3 ของการสร้างนิสัย คือทำให้เห็นชัดและลดขั้นตอนการเริ่มต้น"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000015",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "ออกแบบตารางเช้า 3 ระดับ: เต็ม ปกติ และฉุกเฉิน",
+    "summary": "กันกิจวัตรพังเวลาตื่นสายด้วยการมีชุดคำสั่งเช้าไว้ 3 ขนาด เพื่อรักษาความต่อเนื่องแม้ในวันที่เหลือเวลาแค่ 10 นาที",
+    "steps_markdown": "1. ออกแบบโหมดเต็ม (45–60 นาที) สำหรับวันที่ตื่นทัน เช่น ดื่มน้ำ ยืดเหยียด กินข้าวทำเอง เขียนเป้าหมาย\n2. ออกแบบโหมดปกติ (20–25 นาที) เหลือแกนหลัก เช่น ดื่มน้ำ อาบน้ำ กาแฟด่วน และดู 3 งานสำคัญ\n3. ออกแบบโหมดฉุกเฉิน (5–10 นาที) เหลือแค่ดื่มน้ำ ล้างหน้าแปรงฟัน หยิบกระเป๋าแล้วออกบ้านทันที\n4. แปะตาราง 3 ระดับไว้หน้ากระจก เวลาตื่นสายแค่สลับโหมดโดยไม่ต้องรู้สึกผิดและทิ้งแผนทั้งสัปดาห์",
+    "best_for": "คนที่ชอบคิดแบบทำไม่ได้ร้อยเปอร์เซ็นต์ก็เลิกเลย หรือมีตารางงานและเวลานอนที่ไม่แน่นอน",
+    "limitations": "ต้องเตือนตัวเองไม่ให้เผลอใช้โหมดฉุกเฉินติดต่อกันทุกวันจนละเลยการพักผ่อนและอาหารเช้า",
+    "niche_tag_slugs": ["short-time", "frequent-switch", "writer-notes", "exam-sprint"],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.4,
+      "reviewCount": 10,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.9, "avgEase": 4.5 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.8, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Tiny Habits: The Small Changes That Change Everything",
+        "authors": "Fogg, B. J.",
+        "publication_year": 2019,
+        "source_name": "Houghton Mifflin Harcourt",
+        "url": null,
+        "doi": null,
+        "notes": "รองรับความยืดหยุ่นของพลังงานในแต่ละวันด้วยเวอร์ชันย่อที่ยังคงจังหวะความต่อเนื่องของนิสัยไว้ได้"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000016",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "ใช้เพลย์ลิสต์เพลงจับจังหวะอาบน้ำและแต่งตัว 15 นาที",
+    "summary": "จัดเพลงที่คุ้นเคยความยาวรวม 15 นาทีเป็นตัวบอกเวลาแทนการคอยหยิบมือถือมาดูนาฬิกาซ้ำๆ จนหลงเปิดแอปอื่น",
+    "steps_markdown": "1. เลือกเพลงที่ชอบ 4–5 เพลงเรียงต่อกันให้มีความยาวรวมเท่ากับเวลาแต่งตัวที่ต้องการ เช่น 15 นาที\n2. ผูกเพลงแต่ละลำดับเข้ากับขั้นตอน เช่น เพลง 1–2 อาบน้ำสระผม เพลง 3 เช็ดตัวทาครีม เพลง 4 แต่งตัวเสร็จ\n3. เปิดเล่นผ่านลำโพงบลูทูธเมื่อก้าวเข้าห้องน้ำ เพื่อให้รู้เวลาทันทีจากท่อนเพลงโดยไม่ต้องจ้องนาฬิกา\n4. ปรับเพิ่มหรือลดเพลงสุดท้ายหากพบว่าตัวเองมักเสร็จช้ากว่ากำหนดไป 2–3 นาที",
+    "best_for": "คนกะเวลาตัวเองตอนเช้าไม่แม่น ชอบยืนเพลินในห้องน้ำ หรือเผลอเปิดดูแจ้งเตือนตอนเช็กเวลา",
+    "limitations": "ต้องคุมระดับเสียงไม่ให้รบกวนคนในบ้านหรือห้องข้างเคียงช่วงเช้าตรู่",
+    "niche_tag_slugs": ["frequent-switch", "short-time", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.6,
+      "reviewCount": 8,
+      "workedCount": 7,
+      "expertAvgPracticality": 4.2,
+      "expertReviewCount": 1,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 4.8 },
+        { "nicheTagSlug": "short-time", "reviewCount": 4, "workedCount": 3, "avgPracticality": 4.4, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "ประสบการณ์ใช้ Sound Cue แทนนาฬิกาปลุกซ้ำในกลุ่มคนเวลากะคลาดเคลื่อนตอนเช้า",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "เพลงที่มีความคุ้นเคยช่วยให้รับรู้ช่วงเวลาผ่านไปได้แม่นกว่าการตั้งเสียงเตือนครั้งเดียวตอนสายแล้ว"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000017",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "เช็กพยากรณ์อากาศและแผนการเดินทางตั้งแต่ค่ำก่อนนอน",
+    "summary": "ตรวจแนวโน้มฝนและเวลาเผื่อรถติดตั้งแต่สองทุ่ม เพื่อเตรียมร่ม รองเท้ากันน้ำ หรือขยับเวลาปลุกให้พอดีโดยไม่ตื่นตระหนก",
+    "steps_markdown": "1. เปิดแอปพยากรณ์อากาศเช็กช่วงเวลา 06:00–10:00 น. และช่วงเย็นของวันถัดไป\n2. ตรวจสอบข่าวซ่อมถนน งานวิ่งปิดทาง หรือกำหนดนัดนอกสถานที่ในปฏิทิน\n3. หากมีโอกาสฝนตกเกิน 40% ให้แขวนร่ม เสื้อกันฝน และถุงกันเปียกไว้กับกระเป๋าทันที\n4. ปรับนาฬิกาปลุกเร็วขึ้น 15–20 นาทีตั้งแต่ตอนค่ำแทนการตื่นมาเห็นฝนตกแล้วสายทันที",
+    "best_for": "คนที่ต้องเดินทางข้ามเมืองหรือพึ่งพาขนส่งสาธารณะในช่วงฤดูฝนและการจราจรหนาแน่น",
+    "limitations": "สภาพอากาศเมืองร้อนอาจเปลี่ยนแปลงกะทันหันในช่วงเช้า จึงควรพกร่มพับเล็กติดกระเป๋าสำรองเสมอ",
+    "niche_tag_slugs": ["short-time", "beginner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.6,
+      "reviewCount": 14,
+      "workedCount": 12,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.3, "avgEase": 4.7 },
+        { "nicheTagSlug": "beginner", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.1, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "แนวทางเตรียมพร้อมการเดินทางล่วงหน้าช่วงฤดูมรสุมสำหรับคนทำงานในเมือง",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยลดทั้งความเครียดก่อนออกจากบ้านและค่าใช้จ่ายฉุกเฉินจากรถติดหรือฝนตก"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000018",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "เขียนเช็กอินตอนเช้า 3 บรรทัด: ขอบคุณ โฟกัส และอุปสรรค",
+    "summary": "สรุปใจก่อนเริ่มวันด้วยสมุดโน้ตขนาดพกพาเพียง 3 บรรทัด เพื่อตั้งเข็มทิศทางอารมณ์และรู้ตัวว่าวันนี้อะไรสำคัญที่สุด",
+    "steps_markdown": "1. เตรียมสมุดเล่มเล็กคู่ปากกาวางไว้ที่โต๊ะกินข้าวหรือโต๊ะทำงาน ใช้เวลาไม่เกิน 3 นาที\n2. บรรทัดที่ 1: เขียนเรื่องเล็กๆ 1 อย่างที่รู้สึกขอบคุณหรือพร้อมเริ่มวันนี้\n3. บรรทัดที่ 2: เขียนผลลัพธ์สำคัญที่สุด 1 ข้อที่ถ้าทำเสร็จถือว่าวันนี้คุ้มแล้ว\n4. บรรทัดที่ 3: เขียนสิ่งรบกวน 1 อย่างที่อาจทำให้หลุดโฟกัสพร้อมวิธีกันเอาไว้ล่วงหน้า",
+    "best_for": "สายเขียนและสรุปที่อยากจัดระเบียบความคิดตอนเช้าแบบไม่กินเวลาเหมือนเขียนเรียงความ",
+    "limitations": "หากเขียนยาวเกินไปจนกินเวลาเดินทางตอนเช้า อาจกลายเป็นการผลัดวันก่อนลงมือทำงานจริง",
+    "niche_tag_slugs": ["writer-notes", "solo-learner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.1,
+      "avgEase": 4.2,
+      "reviewCount": 17,
+      "workedCount": 14,
+      "expertAvgPracticality": 4.0,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 10, "workedCount": 9, "avgPracticality": 4.4, "avgEase": 4.3 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.1, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Bullet Journal Method",
+        "authors": "Carroll, R.",
+        "publication_year": 2018,
+        "source_name": "Portfolio",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการสะท้อนและจดสั้นๆ เพื่อกำหนดเจตนาของวันก่อนเริ่มตอบสนองต่อสิ่งรบกวนภายนอก"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000019",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "จัดมุมกาแฟหรือชงเครื่องดื่มให้พร้อมกดตั้งแต่มื้อค่ำ",
+    "summary": "เติมน้ำในกาต้มน้ำ วางแก้ว และเตรียมผงกาแฟหรือถุงชาไว้ในตำแหน่งเดียว เพื่อลดความหงุดหงิดในนาทีแรกของวัน",
+    "steps_markdown": "1. หลังล้างจานมื้อค่ำเสร็จ ให้เติมน้ำสะอาดใส่กาต้มน้ำไฟฟ้าหรือเครื่องชงกาแฟทิ้งไว้\n2. วางแก้วประจำตัว ช้อน และโถกาแฟหรือถุงชาเรียงตามลำดับการใช้ไว้ข้างกาต้มน้ำ\n3. หากเป็นกาแฟดริปหรือบดเอง ให้ตวงปริมาณใส่กระปุกเล็กปิดฝาไว้เพื่อตื่นมาเทได้เลย\n4. ตอนเช้าแค่เดินมากดปุ่มต้มน้ำแล้วไปแปรงฟัน กลับมาถึงน้ำร้อนพอดีพร้อมชง",
+    "best_for": "คอกาแฟหรือคนดื่มชาตอนเช้าที่อยากประหยัดเงินซื้อนอกบ้านและเริ่มต้นวันอย่างผ่อนคลาย",
+    "limitations": "ไม่ควรเสียบปลั๊กเครื่องทำความร้อนเปิดรอไว้ทั้งคืน และหลีกเลี่ยงบดเมล็ดกาแฟค้างคืนหากเน้นความหอมสดมาก",
+    "niche_tag_slugs": ["hands-on", "budget-friendly", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.8,
+      "reviewCount": 31,
+      "workedCount": 29,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 14, "workedCount": 13, "avgPracticality": 4.7, "avgEase": 4.9 },
+        { "nicheTagSlug": "short-time", "reviewCount": 11, "workedCount": 10, "avgPracticality": 4.6, "avgEase": 4.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "สรุปผลการจัดมุมเครื่องดื่มเช้าแบบ Mise en Place เพื่อลดรายจ่ายร้านกาแฟ",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "การเตรียมอุปกรณ์ตั้งแต่ก่อนนอนทำให้คนส่วนใหญ่เลือกชงเองแทนแวะซื้อที่ร้านได้มากขึ้น"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000020",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "เดินช้าๆ นอกบ้าน 5 นาทีแบบไม่ใส่หูฟัง",
+    "summary": "ปล่อยสมองว่างจากข้อมูลและการแจ้งเตือนด้วยการเดินรอบซอยหรือระเบียงช่วงเช้าโดยสังเกตสิ่งรอบตัวอย่างสงบ",
+    "steps_markdown": "1. สวมรองเท้าแตะที่ใส่เดินสบายแล้วก้าวออกจากตัวบ้านหรือห้องพักหลังแปรงฟันเสร็จ\n2. วางหูฟังและเก็บโทรศัพท์ไว้ในกระเป๋าหรือห้อง ไม่เปิดเพลงหรือพอดแคสต์ระหว่างเดิน\n3. เดินเรื่อยๆ 5 นาทีพร้อมสังเกตลมหายใจ เสียงรอบตัว หรือต้นไม้ข้างทาง\n4. กลับเข้ามาแล้วค่อยลงมือวางแผนงานของวัน จะสังเกตได้ว่าหัวโล่งขึ้นกว่าเดิม",
+    "best_for": "คนที่รู้สึกสมองอื้อ คิดอะไรไม่ออก หรือเครียดสะสมจากหน้าจอตั้งแต่ก่อนเริ่มงาน",
+    "limitations": "ในวันที่อากาศร้อนจัด ฝนตกหนัก หรือค่าฝุ่น PM2.5 สูง ควรเปลี่ยนเป็นเดินเงียบๆ ในตัวบ้านแทน",
+    "niche_tag_slugs": ["solo-learner", "budget-friendly", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.4,
+      "reviewCount": 13,
+      "workedCount": 11,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.4, "avgEase": 4.5 },
+        { "nicheTagSlug": "short-time", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.2, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Do Nothing",
+        "authors": "Headlee, C.",
+        "publication_year": 2020,
+        "source_name": "Harmony",
+        "url": null,
+        "doi": null,
+        "notes": "กล่าวถึงประโยชน์ของการเว้นจังหวะพักจากสิ่งเร้าข้อมูลเพื่อฟื้นฟูความคิดและความสงบใจ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000021",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "ตั้งเวลาออกจากบ้านย้อนกลับจากเวลานัดจริง 15 นาที",
+    "summary": "คำนวณเวลาเช้าแบบย้อนกลับโดยตั้งเป้าให้ถึงที่หมายก่อนเวลานัด 15 นาที แล้วเปลี่ยนเสียงปลุกสุดท้ายเป็นเวลาต้องก้าวพ้นประตู",
+    "steps_markdown": "1. เริ่มจากเวลานัดจริง เช่น 09:00 น. แล้วหักเวลาเผื่อเดินขึ้นตึกหรือเข้าห้องน้ำออก 15 นาที เหลือเป้าถึง 08:45 น.\n2. หักเวลาเดินทางจริงรวมช่วงรถติดออก เช่น 45 นาที จะได้เส้นตายก้าวออกจากประตูคือ 08:00 น.\n3. หักเวลาอาบน้ำ แต่งตัว และกินข้าวออกตามเวลาที่วัดจริง (ไม่ใช่เวลาที่เดาเองในใจ)\n4. ตั้งเสียงเตือนพิเศษ 1 ครั้งที่ 07:55 น. เพื่อเตือนให้ใส่รองเท้าและออกจากบ้านทันที",
+    "best_for": "คนที่ชอบคำนวณเวลาเข้าข้างตัวเองจนมาถึงสายเฉียดฉิวทุกครั้ง หรือต้องนัดเจอกลุ่มเพื่อนตอนเช้า",
+    "limitations": "หากปรับแต่เวลาออกบ้านโดยไม่เขยิบเวลานอนให้เร็วขึ้นด้วยจะกลายเป็นนอนไม่พอแทน",
+    "niche_tag_slugs": ["hands-on", "group-work", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.2,
+      "reviewCount": 16,
+      "workedCount": 13,
+      "expertAvgPracticality": 4.1,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.4, "avgEase": 4.2 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.3, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "168 Hours: You Have More Time Than You Think",
+        "authors": "Vanderkam, L.",
+        "publication_year": 2010,
+        "source_name": "Portfolio",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการใช้ตัวเลขเวลาจริงในการจัดตารางแทนการคาดเดาอย่างประเมินต่ำเกินจริง"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000022",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "ขยับเวลาตื่นเช้าขึ้นทีละ 10 นาทีทุก 3 วัน",
+    "summary": "ปรับตารางตื่นแบบขั้นบันไดแทนการหักดิบตื่นเร็วขึ้น 1 ชั่วโมงทันที เพื่อให้ร่างกายและเวลานอนค่อยๆ ตามทันโดยไม่ล้า",
+    "steps_markdown": "1. บันทึกเวลาตื่นเฉลี่ยจริงในสัปดาห์ที่ผ่านมาเป็นจุดตั้งต้น เช่น 07:30 น.\n2. ขยับนาฬิกาปลุกเร็วขึ้นเพียง 10 นาที (เป็น 07:20 น.) พร้อมเขยิบเวลาปิดไฟนอนเร็วขึ้น 10 นาทีเช่นกัน\n3. คงเวลานี้ไว้อย่างน้อย 3 วันติดต่อกันเพื่อให้รู้สึกชินและไม่งัวเงียหนัก\n4. ค่อยขยับเพิ่มอีก 10 นาทีจนถึงเวลาเป้าหมาย แล้วล็อกเวลานั้นไว้ให้สม่ำเสมอ",
+    "best_for": "คนนอนดึกที่อยากตื่นเช้าขึ้นแต่เคยหักดิบตั้งปลุกตีห้าแล้วหลับต่อหรืออ่อนเพลียทั้งวัน",
+    "limitations": "ต้องใช้เวลาหลายสัปดาห์กว่าจะขยับได้ครบ 1 ชั่วโมง และไม่เหมาะหากเวลาทำงานเปลี่ยนกะทุกสัปดาห์",
+    "niche_tag_slugs": ["beginner", "solo-learner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.5,
+      "reviewCount": 14,
+      "workedCount": 12,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 8, "workedCount": 7, "avgPracticality": 4.4, "avgEase": 4.6 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.3, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Why We Sleep",
+        "authors": "Walker, M.",
+        "publication_year": 2017,
+        "source_name": "Scribner",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายเหตุผลที่การปรับจังหวะเวลาตื่นควรควบคู่กับการรักษาปริมาณการนอนให้เพียงพอ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000023",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "สูตรตื่นตีห้าทำครบ 6 กิจกรรมรวดใน 60 นาที",
+    "summary": "จัดชั่วโมงทองช่วงตีห้าถึงหกโมงเช้าให้ครบทั้งความเงียบ คำยืนยัน จินตภาพ ออกกำลังกาย อ่านหนังสือ และเขียนบันทึก",
+    "steps_markdown": "1. ตั้งปลุกเวลา 05:00 น. แล้วลุกมาล้างหน้าทันทีโดยไม่เปิดดูโซเชียลมีเดีย\n2. แบ่งเวลาชั่วโมงแรกเป็นช่วงย่อย: นั่งเงียบ 5 นาที ทบทวนเป้าหมายและนึกภาพความสำเร็จ 10 นาที\n3. ออกกำลังกายให้เหงื่อซึม 20 นาที จากนั้นอ่านหนังสือพัฒนาตนเอง 15 นาที\n4. ปิดท้ายด้วยการเขียนบันทึกความคิดลงสมุด 10 นาที ก่อนอาบน้ำเตรียมตัวเริ่มวันงาน",
+    "best_for": "คนมีเป้าหมายชัดที่เข้านอนก่อน 21:30 น. ได้จริงและต้องการเวลาส่วนตัวเงียบสนิทก่อนคนทั้งบ้านตื่น",
+    "limitations": "ทำได้ยากมากสำหรับคนนอนดึก มีลูกเล็ก หรือทำงานเลิกดึก และอาจทำให้เพลียช่วงบ่ายหากฝืนลดเวลานอน",
+    "niche_tag_slugs": ["solo-learner", "writer-notes", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.2,
+      "avgEase": 2.6,
+      "reviewCount": 22,
+      "workedCount": 11,
+      "expertAvgPracticality": 3.3,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 11, "workedCount": 6, "avgPracticality": 3.4, "avgEase": 2.7 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 8, "workedCount": 4, "avgPracticality": 3.2, "avgEase": 2.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "เสียงสะท้อนจากผู้ทดลองกิจวัตรตื่นตีห้า 6 ขั้นตอนต่อเนื่อง 30 วัน",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "ผู้ทดลองกว่าครึ่งพบว่าต้องย่อจาก 6 ขั้นตอนเหลือเพียง 2–3 อย่างหลักและขยับเวลานอนเร็วขึ้นจริงจึงจะทำต่อได้"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000024",
+    "category_slug": "daily-life",
+    "topic_slug": "morning-routine",
+    "title": "จัดเรียงของใช้ตอนเช้าแบบสายพานเดินทางเดียว",
+    "summary": "วางแปรงสีฟัน สกินแคร์ ผ้าเช็ดตัว และของแต่งตัวเรียงจากซ้ายไปขวาตามลำดับที่ใช้จริง เพื่อไม่ต้องเดินวนย้อนไปมาตอนง่วง",
+    "steps_markdown": "1. สังเกตตัวเองหนึ่งเช้าว่าใช้ของชิ้นใดก่อน–หลังตั้งแต่เข้าห้องน้ำจนเดินออกจากห้องนอน\n2. ย้ายของใช้ทั้งหมดให้เรียงติดกันตามลำดับจริง เช่น โฟมล้างหน้า ข้างแปรงสีฟัน ถัดไปเป็นผ้าเช็ดหน้าและครีมกันแดด\n3. กำจัดของที่ไม่ได้ใช้ในตอนเช้าออกจากชั้นระดับสายตาเพื่อลดความสับสน\n4. ทำให้การเดินหนึ่งรอบจบครบทุกขั้นตอนเหมือนสายพาน โดยไม่ต้องเดินกลับเข้าห้องน้ำรอบสอง",
+    "best_for": "คนขี้ลืมของเล็กๆ อย่างครีมกันแดด ยาประจำตัว หรือมักเดินวนไปมาระหว่างห้องน้ำกับโต๊ะเครื่องแป้ง",
+    "limitations": "ในห้องน้ำแคบหรืออยู่รวมกันหลายคน อาจใช้ถาดแบ่งช่องส่วนตัวแทนการเรียงยาวบนอ่างล้างหน้า",
+    "niche_tag_slugs": ["visual-learner", "hands-on", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.5,
+      "reviewCount": 9,
+      "workedCount": 8,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.4, "avgEase": 4.6 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 4, "workedCount": 3, "avgPracticality": 4.1, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การลดจังหวะเดินวนตอนเช้าด้วยการจัดของใช้เรียงตามลำดับการใช้งาน",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "ได้ผลดีเป็นพิเศษในเช้าวันเร่งด่วนที่สมองยังประมวลผลช้า"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000025",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "Ivy Lee Method เขียน 6 งานก่อนนอนแล้วทำทีละข้อ",
+    "summary": "วิธีจัดลำดับงานสุดคลาสสิกที่ใช้เวลาเพียง 5 นาทีตอนเย็น โดยบังคับเลือกไม่เกิน 6 งานและห้ามข้ามไปข้อถัดไปจนกว่าข้อแรกจะจบ",
+    "steps_markdown": "1. ก่อนเลิกงานหรือก่อนนอน ให้เขียนรายการงานสำคัญที่สุดของวันพรุ่งนี้เพียง 6 ข้อเท่านั้น\n2. เรียงลำดับจากสำคัญที่สุดข้อ 1 ลงไปถึงข้อ 6 อย่างซื่อสัตย์\n3. เช้าวันถัดไปให้เริ่มลงมือทำข้อ 1 ทันทีและทำต่อจนเสร็จจริงก่อนแตะข้อ 2\n4. สิ้นวันหากมีงานค้าง ให้ย้ายไปตั้งต้นในรายการ 6 ข้อของวันถัดไปโดยไม่เก็บสะสมหลายสิบรายการ",
+    "best_for": "คนที่จด To-Do List ยาวเหยียดแล้วเลือกไม่ถูกว่าจะเริ่มตรงไหนหรือทำค้างหลายอย่างพร้อมกัน",
+    "limitations": "ในงานที่มีลูกค้าหรือเหตุฉุกเฉินแทรกตลอดเวลาอาจต้องปรับเปลี่ยนลำดับกลางวันได้ตามสถานการณ์จริง",
+    "niche_tag_slugs": ["writer-notes", "beginner", "short-time", "budget-friendly"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.7,
+      "reviewCount": 46,
+      "workedCount": 41,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 19, "workedCount": 17, "avgPracticality": 4.7, "avgEase": 4.8 },
+        { "nicheTagSlug": "beginner", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.5, "avgEase": 4.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "กล่าวถึงและยกตัวอย่างประสิทธิผลของวิธี Ivy Lee ในการลดความลังเลและเพิ่มความต่อเนื่องของการทำงาน"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000026",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "Eisenhower Matrix แยกงานด่วนกับงานสำคัญออกเป็น 4 ช่อง",
+    "summary": "ตีกรอบกากบาท 4 ช่องบนกระดาษเพื่อหยุดการวิ่งดับไฟตลอดวัน โดยแยกชัดเจนว่าอะไรต้องทำทันที นัดเวลา มอบหมาย หรือตัดทิ้ง",
+    "steps_markdown": "1. วาดตาราง 2×2 แกนนอนคือ ด่วน / ไม่ด่วน และแกนตั้งคือ สำคัญ / ไม่สำคัญ\n2. ใส่ทุกงานที่วนอยู่ในหัวลงในช่องที่ตรงที่สุดอย่างไม่หลอกตัวเอง\n3. จัดการแต่ละช่อง: ด่วนและสำคัญ (ทำทันที), ไม่ด่วนแต่สำคัญ (ล็อกเวลาในปฏิทิน), ด่วนแต่ไม่สำคัญ (มอบหมายหรือลดสเปก), ไม่ด่วนไม่สำคัญ (ตัดทิ้ง)\n4. ใช้เวลาทุกเช้าจัดกล่องนี้ใหม่และคุ้มครองเวลาสำหรับช่อง 'ไม่ด่วนแต่สำคัญ' ให้ได้มากที่สุด",
+    "best_for": "คนที่ยุ่งทั้งวันแต่พอตกเย็นรู้สึกว่างานสำคัญจริงๆ ไม่คืบหน้าเลยหรือหัวหน้างาน/สายภาพที่ชอบจัดหมวดหมู่",
+    "limitations": "มือใหม่มักเผลอใส่เกือบทุกงานลงช่อง 'ด่วนและสำคัญ' จนตารางไม่ช่วยคัดกรองจริง",
+    "niche_tag_slugs": ["visual-learner", "writer-notes", "group-work"],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.1,
+      "reviewCount": 59,
+      "workedCount": 49,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 24, "workedCount": 21, "avgPracticality": 4.6, "avgEase": 4.3 },
+        { "nicheTagSlug": "group-work", "reviewCount": 14, "workedCount": 11, "avgPracticality": 4.3, "avgEase": 3.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The 7 Habits of Highly Effective People",
+        "authors": "Covey, S. R.",
+        "publication_year": 1989,
+        "source_name": "Free Press",
+        "url": null,
+        "doi": null,
+        "notes": "นำตารางจัดการเวลา 4 ช่องมาอธิบายอย่างเป็นระบบโดยเน้นการลงทุนเวลากับช่องที่ 2"
+      },
+      {
+        "ref_type": "book",
+        "title": "First Things First",
+        "authors": "Covey, S. R., Merrill, A. R., & Merrill, R. R.",
+        "publication_year": 1994,
+        "source_name": "Free Press",
+        "url": null,
+        "doi": null,
+        "notes": "ขยายแนวคิดการจัดลำดับความสำคัญที่มากกว่าแค่ความเร็วหรือความเร่งด่วน"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000027",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "Eat the Frog ทำงานที่ยากและไม่อยากทำที่สุดเป็นชิ้นแรก",
+    "summary": "จัดการ 'กบตัวใหญ่' หรืองานที่ผลัดวันมานานที่สุดให้เสร็จก่อนพักเที่ยง เพื่อปลดภาระทางใจและเพิ่มแรงส่งทั้งวัน",
+    "steps_markdown": "1. คืนก่อนหน้าให้ระบุงานหนึ่งชิ้นที่มีผลกระทบสูงสุดแต่มักจะแอบเลื่อนออกไปเรื่อยๆ\n2. แตกงานนั้นให้ชัดเป็นก้าวแรกที่ลงมือได้ทันทีเมื่อเปิดโต๊ะทำงาน เช่น ร่างหัวข้อ 5 บรรทัดหรือเปิดเอกสารแก้ส่วนที่ยาก\n3. เช้าวันถัดไปห้ามตอบอีเมลจุกจิกหรือไถฟีดจนกว่าจะได้ลงมือทำงานชิ้นนั้นจนคืบหน้าหรือจบ\n4. หลังกลืนกบสำเร็จค่อยไปเคลียร์งานเบาและตอบแชตในช่วงบ่ายที่พลังสมองเริ่มลดลง",
+    "best_for": "คนที่มักใช้เวลาทั้งเช้าไปกับการจัดโต๊ะและตอบแชตเล็กๆ เพื่อหนีงานใหญ่จนใกล้เส้นตาย",
+    "limitations": "บางคนที่สมองช้าช่วงเช้าอาจต้องเปลี่ยนไปวอร์มอัพด้วยงานเล็ก 10 นาทีก่อนแล้วค่อยเริ่มงานใหญ่",
+    "niche_tag_slugs": ["hands-on", "exam-sprint", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 3.4,
+      "reviewCount": 51,
+      "workedCount": 42,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 20, "workedCount": 17, "avgPracticality": 4.6, "avgEase": 3.5 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 17, "workedCount": 14, "avgPracticality": 4.5, "avgEase": 3.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Eat That Frog!",
+        "authors": "Tracy, B.",
+        "publication_year": 2001,
+        "source_name": "Berrett-Koehler Publishers",
+        "url": null,
+        "doi": null,
+        "notes": "รวบรวมแนวทางจัดการการผัดวันประกันพรุ่งด้วยการเลือกลงมือทำภารกิจสำคัญที่สุดก่อนเสมอ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000028",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "กฎ 1-3-5 จัดโควต้างานต่อวันเป็น ใหญ่ 1 กลาง 3 เล็ก 5",
+    "summary": "กำหนดเพดานปริมาณงานที่สมเหตุสมผลใน 1 วันให้ไม่เกิน 9 รายการแยกตามขนาด เพื่อให้เห็นทั้งงานหลักและงานจิปาถะโดยไม่ล้น",
+    "steps_markdown": "1. เขียนหัวข้อในสมุดหรือแอปแบ่งเป็น 3 กลุ่ม: งานใหญ่ (1), งานกลาง (3), งานเล็ก (5)\n2. ใส่ภารกิจสำคัญที่ใช้เวลา 1–2 ชั่วโมงลงในช่องงานใหญ่เพียง 1 ชิ้นเท่านั้น\n3. เติมงานขนาดกลางที่ใช้เวลา 20–45 นาทีอีก 3 ข้อ และงานจุกจิกที่ใช้เวลา 5–15 นาทีอีก 5 ข้อ\n4. ถ้ามีงานอื่นโผล่เข้ามาใหม่ต้องแลกเอาข้อเก่าออกหรือยกไปวันถัดไป ห้ามเพิ่มจนเกินโควต้า",
+    "best_for": "คนทำงานหรือนักศึกษาที่ต้องสลับทั้งโปรเจกต์ใหญ่และงานประสานย่อยๆ ภายในวันเดียวกัน",
+    "limitations": "ในวันที่มีประชุมติดกันครึ่งวันอาจต้องลดสเกลเหลือแค่ 1–2–3 เพื่อไม่ให้กดดันเกินจริง",
+    "niche_tag_slugs": ["writer-notes", "exam-sprint", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.3,
+      "reviewCount": 34,
+      "workedCount": 29,
+      "expertAvgPracticality": 4.2,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 13, "workedCount": 11, "avgPracticality": 4.5, "avgEase": 4.2 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.4, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "แนวทางจำกัดปริมาณรายการงานต่อวันด้วยสูตร 1-3-5 เพื่อลดอาการล้นตาราง",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "เหมาะเป็นสะพานเชื่อมระหว่างการโฟกัสงานใหญ่กับการเก็บงานเล็กๆ ไม่ให้ค้างสะสม"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000029",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "กฎ 2 นาที ทำทันทีเมื่อเจอเรื่องเล็กที่จบได้ไว",
+    "summary": "หากงานยิบย่อยอย่างล้างแก้ว ตอบยืนยันนัด หรือหยิบผ้าลงตะกร้าใช้เวลาไม่ถึง 2 นาที ให้ลงมือจบเลยไม่ต้องเสียแรงจด",
+    "steps_markdown": "1. ทุกครั้งที่เจอเรื่องใหม่ผ่านตาในบ้านหรือกล่องอีเมล ให้ถามสั้นๆ ว่าใช้เวลาทำจริงไม่เกิน 2 นาทีใช่หรือไม่\n2. ถ้าใช่ ให้ทำจบเดี๋ยวนั้นทันที เช่น เก็บจานลงอ่าง ตอบตกลงเวลาประชุม หรือเก็บพัสดุเข้าที่\n3. ถ้าใช้เวลานานกว่านั้น ค่อยจดลงรายการสิ่งที่ต้องทำและกำหนดช่วงเวลาจัดการทีหลัง\n4. ระวังไม่ให้ใช้กฎนี้กลางช่วงกำลังทำงานคิดลึก เพราะจะตัดสมาธิต่อเนื่อง ให้เก็บไว้ใช้ช่วงเปลี่ยนผ่านงาน",
+    "best_for": "คนที่มักดองงานเล็กๆ จนกลายเป็นกองใหญ่เต็มบ้านและเต็มกล่องข้อความในช่วงสุดสัปดาห์",
+    "limitations": "หากมีงาน 2 นาทีหลั่งไหลเข้ามา 20 งานรวดจะกินเวลาถึง 40 นาทีจนไม่เหลือเวลาให้ภารกิจหลัก",
+    "niche_tag_slugs": ["beginner", "short-time", "hands-on", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.8,
+      "reviewCount": 65,
+      "workedCount": 59,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 6,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 27, "workedCount": 25, "avgPracticality": 4.8, "avgEase": 4.9 },
+        { "nicheTagSlug": "short-time", "reviewCount": 23, "workedCount": 21, "avgPracticality": 4.7, "avgEase": 4.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Getting Things Done: The Art of Stress-Free Productivity",
+        "authors": "Allen, D.",
+        "publication_year": 2001,
+        "source_name": "Viking",
+        "url": null,
+        "doi": null,
+        "notes": "ต้นกำเนิดหลักการ 2-Minute Rule ในระบบจัดการงานเพื่อลดต้นทุนการจดและทบทวนงานชิ้นเล็ก"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000030",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "บันทึกการใช้เวลาจริง 3 วันติดทุกๆ 30 นาที",
+    "summary": "ทำ Time Audit สั้นๆ เพียง 3 วันเพื่อให้เห็นชัดว่าเวลาในหนึ่งวันรั่วหายไปตรงไหนจริงๆ แทนการเดาจากความรู้สึก",
+    "steps_markdown": "1. เตรียมตารางกระดาษหรือสเปรดชีตแบ่งช่องเวลาละ 30 นาทีสำหรับ 2 วันทำงานและ 1 วันหยุด\n2. ทุกครั้งที่เปลี่ยนกิจกรรมหรือครบครึ่งชั่วโมง ให้จดสั้นๆ แบบไม่ตัดสินว่าทำอะไรอยู่ เช่น ตอบแชต ดูคลิป พักคุย หรือทำงานหลัก\n3. ครบ 3 วันให้ใช้ปากกา 3 สีระบายแยก: งานสร้างคุณค่า / งานดูแลจำเป็น / เวลาที่เผลอไหลทิ้ง\n4. เลือกตัดหรือรวมช่วงเวลารั่วไหลออกเพียง 1–2 จุดใหญ่ก่อนแล้วค่อยดูผลในสัปดาห์ถัดไป",
+    "best_for": "คนที่รู้สึกว่าตัวเองไม่มีเวลาเลยทั้งวันแต่ก็อธิบายไม่ถูกว่าเวลาหายไปกับอะไรบ้าง",
+    "limitations": "ต้องอาศัยความซื่อสัตย์ในการจดแม้ตอนไถฟีด และบางคนอาจรู้สึกจุกจิกในช่วง 2 วันแรก",
+    "niche_tag_slugs": ["writer-notes", "visual-learner", "solo-learner"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 3.5,
+      "reviewCount": 11,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 6, "workedCount": 6, "avgPracticality": 4.8, "avgEase": 3.6 },
+        { "nicheTagSlug": "visual-learner", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.6, "avgEase": 3.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "168 Hours: You Have More Time Than You Think",
+        "authors": "Vanderkam, L.",
+        "publication_year": 2010,
+        "source_name": "Portfolio",
+        "url": null,
+        "doi": null,
+        "notes": "แนะนำการเก็บข้อมูลเวลาจริงก่อนลงมือแก้ไขตารางเพื่อหลีกเลี่ยงการคาดเดาที่คลาดเคลื่อน"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000031",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "มัดรวมธุระนอกบ้านตามเส้นทางเดินทางเดียว",
+    "summary": "จดลิสต์ธุระนอกบ้านไว้แยกตามย่านหรือป้ายรถผ่าน เช่น ส่งพัสดุ ธนาคาร ซื้อยา เพื่อรวบทำรอบเดียวประหยัดทั้งเวลาและค่าน้ำมัน",
+    "steps_markdown": "1. สร้างโน้ตแยกเป็นโซนเส้นทางประจำ เช่น แถวบ้าน / ทางผ่านไปทำงาน / ในห้างใกล้บ้าน\n2. ทุกครั้งที่นึกได้ว่าต้องส่งคืนของ ถ่ายเอกสาร หรือซื้อหลอดไฟ ให้โยนเข้าโน้ตตามโซนนั้นไว้ก่อน\n3. กำหนดวันทำธุระรวมสัปดาห์ละ 1–2 รอบ โดยปักหมุดจุดแวะเรียงเป็นวงรอบไม่ต้องวนรถกลับทางเดิม\n4. เก็บใบเสร็จและอุปกรณ์ที่ต้องใช้คืนในกระเป๋าผ้าเตรียมไว้หน้ารถหรือหน้าประตูตั้งแต่คืนก่อนไป",
+    "best_for": "คนที่ต้องขับรถหรือนั่งรถเมล์ออกไปทำธุระจุกจิกแทบทุกวันจนหมดเวลาพักช่วงเย็น",
+    "limitations": "ไม่ใช้ได้กับธุระเร่งด่วนที่มีเส้นตายทันที เช่น เจ็บป่วยกะทันหันหรือส่งเอกสารด่วนในวันเดียวกัน",
+    "niche_tag_slugs": ["budget-friendly", "short-time", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.5,
+      "reviewCount": 13,
+      "workedCount": 12,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 8, "workedCount": 7, "avgPracticality": 4.7, "avgEase": 4.6 },
+        { "nicheTagSlug": "short-time", "reviewCount": 6, "workedCount": 6, "avgPracticality": 4.6, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Getting Things Done: The Art of Stress-Free Productivity",
+        "authors": "Allen, D.",
+        "publication_year": 2001,
+        "source_name": "Viking",
+        "url": null,
+        "doi": null,
+        "notes": "สอดคล้องกับการแยก Context List อย่างหมวด @Errands เพื่อรวมทำธุระเมื่ออยู่ในสถานที่เดียวกัน"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000032",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "Sunday Reset 30 นาทีเคลียร์ชีวิตก่อนเช้าวันจันทร์",
+    "summary": "ตั้งเวลาครึ่งชั่วโมงช่วงเย็นวันอาทิตย์เพื่อตรวจปฏิทินทั้งสัปดาห์ เคลียร์ของสดหมดอายุ และรีเซ็ตมุมทำงานให้โล่ง",
+    "steps_markdown": "1. ตั้งนาฬิกาจับเวลา 30 นาทีในเย็นวันอาทิตย์ แบ่งเป็น 3 บล็อกละ 10 นาที\n2. 10 นาทีแรก: เก็บของบนโต๊ะทำงาน ทิ้งขยะ และแยกผ้าที่จะซักหรือชุดที่จะใส่ต้นสัปดาห์\n3. 10 นาทีกลาง: เช็กของในตู้เย็น ดึงของใกล้เสียมาใช้ก่อน และจดลิสต์ของต้องซื้อเข้าบ้าน\n4. 10 นาทีท้าย: กางปฏิทินดูนัดหมายทั้ง 5 วันข้างหน้า เตรียมกระเป๋าวันจันทร์ และเลือกงานใหญ่ 3 เรื่องของสัปดาห์",
+    "best_for": "คนทำงานหรือนักศึกษาที่มักตื่นเช้าวันจันทร์ด้วยความตื่นตระหนกและห้องรกจากวันหยุด",
+    "limitations": "ต้องเตือนตัวเองไม่ให้ขยายงานบ้านจาก 30 นาทีไปเป็นการทำความสะอาดใหญ่ทั้งวันจนไม่ได้พักผ่อน",
+    "niche_tag_slugs": ["short-time", "group-work", "beginner", "visual-learner"],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.3,
+      "reviewCount": 41,
+      "workedCount": 36,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.8, "avgEase": 4.4 },
+        { "nicheTagSlug": "group-work", "reviewCount": 10, "workedCount": 9, "avgPracticality": 4.6, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Getting Things Done: The Art of Stress-Free Productivity",
+        "authors": "Allen, D.",
+        "publication_year": 2001,
+        "source_name": "Viking",
+        "url": null,
+        "doi": null,
+        "notes": "ย่อแนวคิด Weekly Review ให้เหมาะกับการดูแลชีวิตประจำวันและสภาพแวดล้อมในบ้าน"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000033",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "เตรียมวัตถุดิบทำอาหารเป็นรอบ 2–3 วันครั้ง",
+    "summary": "หั่นผัก ลวกไข่ และหมักโปรตีนรอไว้เป็นกล่องแยก แทนการทำอาหารสำเร็จจนเบื่อหรือเสียเวลาล้างครัวหนักทุกเย็น",
+    "steps_markdown": "1. เลือกวัตถุดิบแกนหลักที่ผสมได้หลายเมนู เช่น อกไก่หมัก ผักล้างหั่น และไข่ต้ม แยกใส่กล่องมีฝาปิดสนิท\n2. ใช้เวลาหนึ่งชั่วโมงช่วงค่ำวันอาทิตย์หรือวันพุธในการเตรียมทั้งหมดรวดเดียวเพื่อล้างเขียงแค่ครั้งเดียว\n3. ปิดสติกเกอร์วันที่เตรียมไว้ข้างกล่องและเรียงของใช้ก่อนไว้ด้านหน้าสุด\n4. วันทำงานแค่หยิบของจากกล่องลงกระทะผัดร้อนๆ ได้มื้อใหม่ใน 10 นาทีโดยไม่จำเจ",
+    "best_for": "คนที่อยากประหยัดเงินและคุมอาหารเองแต่เบื่อข้าวกล่องเมนูซ้ำซากติดกัน 5 วัน",
+    "limitations": "ต้องมีตู้เย็นที่มีพื้นที่จัดเรียงเพียงพอและไม่เหมาะกับเมนูที่ผักเหี่ยวหรือช้ำง่ายเกิน 2 วัน",
+    "niche_tag_slugs": ["budget-friendly", "hands-on", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 3.7,
+      "reviewCount": 37,
+      "workedCount": 31,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 19, "workedCount": 17, "avgPracticality": 4.7, "avgEase": 3.9 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.4, "avgEase": 3.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "เปรียบเทียบการเตรียมวัตถุดิบ (Ingredient Prep) กับการทำกับข้าวใส่กล่องครบสัปดาห์",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "การเตรียมแค่ส่วนประกอบช่วยรักษาความสดอร่อยและลดการเบื่ออาหารได้ดีกว่าการอุ่นเมนูเดิมซ้ำ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000034",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "เช็กลิสต์ปิดวันก่อนนอน Digital Sunset 30–60 นาที",
+    "summary": "วางพิธีกรรมปิดงานและหรี่หน้าจอก่อนนอน เพื่อให้สมองวางเรื่องพรุ่งนี้ลงได้และไม่ตื่นมางัวเงียเพราะนอนหลับไม่ลึก",
+    "steps_markdown": "1. ตั้งนาฬิกาเตือนเวลา 'ปิดระบบ' ก่อนเวลานอนเป้าหมาย 45 นาที\n2. ใช้เวลา 5 นาทีจดงานที่ยังค้างลงสมุดและเขียนบรรทัดสุดท้ายว่าพรุ่งนี้เริ่มต่อตรงไหน\n3. ปิดไฟดวงใหญ่ในห้อง เปลี่ยนเป็นโคมไฟสีอุ่น และเสียบชาร์จโทรศัพท์ห่างจากเตียง\n4. ทำกิจกรรมผ่อนคลายไร้แสงจอ เช่น อาบน้ำอุ่น เก็บของบนโต๊ะ หรืออ่านหนังสือกระดาษจนง่วง",
+    "best_for": "คนที่สมองแล่นคิดงานไม่หยุดตอนปิดไฟ หรือเผลอไถมือถือจนเลยเวลานอนไป 1–2 ชั่วโมงทุกคืน",
+    "limitations": "ในวันที่ต้องเร่งปั่นงานด่วนหรือคุยกับทีมต่างประเทศต่างเขตเวลาอาจต้องขยับเวลาปิดระบบเป็นรายวัน",
+    "niche_tag_slugs": ["solo-learner", "writer-notes", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 3.6,
+      "reviewCount": 29,
+      "workedCount": 23,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.5, "avgEase": 3.7 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 9, "workedCount": 7, "avgPracticality": 4.4, "avgEase": 3.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Deep Work: Rules for Focused Success in a Distracted World",
+        "authors": "Newport, C.",
+        "publication_year": 2016,
+        "source_name": "Grand Central Publishing",
+        "url": null,
+        "doi": null,
+        "notes": "นำเสนอ Shutdown Ritual เพื่อบอกสมองว่างานวันนั้นสิ้นสุดแล้วและลดความกังวลค้างคาตอนกลางคืน"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000035",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "จับคู่งานตามระดับพลังงานของร่างกายในแต่ละช่วงวัน",
+    "summary": "หยุดฝืนทำงานวิเคราะห์ตอนสมองล้า ด้วยการสังเกตชั่วโมงพีคของตัวเองแล้วโยกงานยากมาชนเวลาที่หัวแล่นที่สุด",
+    "steps_markdown": "1. สังเกตระดับความสดชื่นของตัวเอง 3 ช่วงใน 1 สัปดาห์: เช้า / หลังเที่ยง / บ่ายแก่ๆ หรือค่ำ\n2. ระบุช่วงที่หัวแล่นที่สุด (Peak) เก็บไว้ทำงานคิดลึก เขียนสรุป หรือแก้ปัญหาซับซ้อนเท่านั้น\n3. ช่วงพลังตกหลังกินเที่ยง (Trough) ให้โยนงานง่ายที่ไม่ต้องใช้หัวเยอะ เช่น จัดไฟล์ แยกอีเมล หรือจ่ายบิล\n4. ช่วงฟื้นตัว (Recovery) ใช้ทำงานสร้างสรรค์ ประชุมแลกเปลี่ยน หรือวางแผนวันถัดไป",
+    "best_for": "คนที่จัดการเวลาได้ดีอยู่แล้วแต่ยังเหนื่อยล้าและรู้สึกทำงานยากไม่ค่อยเสร็จเวลาจัดลงช่วงบ่าย",
+    "limitations": "คนที่มีตารางประชุมตายตัวจากบริษัทอาจคุมเวลาช่วงเช้าได้ไม่เต็มที่ทุกวัน",
+    "niche_tag_slugs": ["frequent-switch", "solo-learner", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.2,
+      "reviewCount": 12,
+      "workedCount": 11,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.8, "avgEase": 4.3 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "When: The Scientific Secrets of Perfect Timing",
+        "authors": "Pink, D. H.",
+        "publication_year": 2018,
+        "source_name": "Riverhead Books",
+        "url": null,
+        "doi": null,
+        "notes": "รวบรวมรูปแบบจังหวะพลังงานระหว่างวันและแนวทางเลือกประเภทงานให้สอดคล้องกับนาฬิกาชีวภาพ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000036",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "กฎ 3 เป้าหมายหลักต่อวัน (Rule of Three)",
+    "summary": "ย่อความคาดหวังในหนึ่งวันให้เหลือเพียง 3 ผลลัพธ์หลักที่อยากเห็นเสร็จตอนเย็น เพื่อกันอาการท้อจากรายการงานยาวล้นหน้า",
+    "steps_markdown": "1. เปิดสมุดหรือโพสต์อิทแผ่นเล็กตอนเช้า ถามตัวเองว่าถ้าวันนี้จบได้แค่ 3 อย่าง อยากให้อะไรเสร็จมากที่สุด\n2. เขียนผลลัพธ์ให้เห็นภาพจับต้องได้ เช่น ส่งสไลด์ร่างแรก ซื้อของเข้าบ้าน และทบทวนบทที่ 4 จบ\n3. ปิดรายการอื่นๆ เก็บไว้ในแฟ้มงานรองและโฟกัสปักหมุดกับ 3 ข้อนี้จนครบก่อน\n4. ตอนเย็นขีดฆ่าและฉลองกับความคืบหน้าของ 3 ข้อหลัก ก่อนย้ายงานรองมาคัดใหม่ในวันพรุ่งนี้",
+    "best_for": "คนเวลาน้อย นักศึกษาช่วงใกล้สอบ หรือคนที่มักเขียนลิสต์ยาวจนทำไม่เสร็จแล้วหมดกำลังใจ",
+    "limitations": "ต้องยังคงมีรายการงานเสริมแยกไว้ต่างหากเพื่อไม่ให้ลืมงานประจำหรือกำหนดการที่มีเส้นตายไกลออกไป",
+    "niche_tag_slugs": ["short-time", "beginner", "exam-sprint", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.8,
+      "reviewCount": 43,
+      "workedCount": 39,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 19, "workedCount": 17, "avgPracticality": 4.7, "avgEase": 4.8 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 14, "workedCount": 13, "avgPracticality": 4.6, "avgEase": 4.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The ONE Thing",
+        "authors": "Keller, G., & Papasan, J.",
+        "publication_year": 2013,
+        "source_name": "Bard Press",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการตัดรายการงานที่ไม่สำคัญออกเพื่อทุ่มพลังให้ผลลัพธ์สำคัญเพียงไม่กี่เรื่องต่อวัน"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000037",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "เผื่อเวลาว่างกันชน 15 นาทีหลังทุกนัดหมายในปฏิทิน",
+    "summary": "ตั้งกฎห้ามลงนัดชนกันติดเป็นพืด เว้นช่วงว่าง 15 นาทีไว้สรุปโน้ต เข้าห้องน้ำ ดื่มน้ำ และรับมือประชุมที่เลทได้โดยไม่พังทั้งวัน",
+    "steps_markdown": "1. เปิดการตั้งค่าปฏิทินและปรับความยาวประชุมเริ่มต้นจาก 30 เป็น 25 นาที หรือ 60 เป็น 45 นาที\n2. ล็อกบล็อกสีเทา 15 นาทีต่อท้ายนัดหมายสำคัญหรือการเดินทางทุกครั้ง\n3. ใช้ช่วงกันชนนี้จดข้อตกลงที่เพิ่งคุย ล้างสายตา และเดินเปลี่ยนอิริยาบถก่อนเข้าเรื่องถัดไป\n4. หากนัดก่อนหน้าลากยาวเกินกำหนด เวลา 15 นาทีนี้จะช่วยดูดซับความเลทไม่ให้ลามไปกระทบคนนัดถัดไป",
+    "best_for": "คนทำงานทีมที่ประชุมออนไลน์ติดกันหลายชั่วโมงจนไม่มีเวลาสรุปงานและจดโน้ตตามไม่ทัน",
+    "limitations": "ในปฏิทินที่เปิดให้คนอื่นจองเวลาได้เอง อาจต้องตั้งข้อความแจ้งไว้ชัดเจนว่าช่วงกันชนไม่ใช่เวลาว่างรับนัดแทรก",
+    "niche_tag_slugs": ["group-work", "short-time", "frequent-switch"],
+    "image_path": "/images/demo-focus.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.3,
+      "reviewCount": 9,
+      "workedCount": 8,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.8, "avgEase": 4.4 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 4, "workedCount": 3, "avgPracticality": 4.5, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Make Time: How to Focus on What Matters Every Day",
+        "authors": "Knapp, J., & Zeratsky, J.",
+        "publication_year": 2018,
+        "source_name": "Currency",
+        "url": null,
+        "doi": null,
+        "notes": "แนะนำการสร้างช่องว่างในตารางเพื่อป้องกันอาการตารางเต็มเอี๊ยดจนเสียจังหวะโฟกัสงานหลัก"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000038",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "คัดของไม่ใช้ทิ้งหรือบริจาคสัปดาห์ละ 10 ชิ้น",
+    "summary": "ลดเวลาหาของและเก็บกวาดบ้านระยะยาวด้วยการคัดของที่หมดอายุหรือไม่ได้ใช้เลยออกจากพื้นที่อาศัยเป็นรอบสั้นๆ ทุกสัปดาห์",
+    "steps_markdown": "1. เตรียมกล่องกระดาษหนึ่งใบติดป้าย 'บริจาค/ขายต่อ' วางไว้มุมห้องเก็บของ\n2. ทุกวันเสาร์หรืออาทิตย์เดินตรวจหนึ่งโซนเล็กๆ เช่น ลิ้นชักโต๊ะ ชั้นวางเครื่องสำอาง หรือตู้เสื้อผ้า\n3. หยิบของที่ไม่ได้ใช้มานานเกิน 6 เดือน ขาดชำรุด หรือหมดอายุออกให้ครบ 10 ชิ้น (นับรวมของเล็กได้)\n4. เมื่อกล่องเต็มให้นำไปส่งต่อร้านบริจาคหรือจุดทิ้งขยะแยกประเภททันทีโดยไม่เก็บวนกลับมาวางในห้อง",
+    "best_for": "คนที่ห้องรกขึ้นเรื่อยๆ แต่ไม่เคยมีเวลาว่างทั้งวันมาจัดบ้านใหญ่ครั้งเดียว",
+    "limitations": "ต้องระวังไม่เผลอทิ้งของตามฤดูกาล เช่น เสื้อกันหนาวหรือเอกสารภาษีที่ต้องเก็บตามกฎหมาย",
+    "niche_tag_slugs": ["hands-on", "budget-friendly", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.3,
+      "reviewCount": 18,
+      "workedCount": 15,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 8, "workedCount": 7, "avgPracticality": 4.3, "avgEase": 4.4 },
+        { "nicheTagSlug": "beginner", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.2, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Life-Changing Magic of Tidying Up",
+        "authors": "Kondo, M.",
+        "publication_year": 2014,
+        "source_name": "Ten Speed Press",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการคัดแยกสิ่งของที่ไม่ได้ใช้แล้วออกจากชีวิตเพื่อลดภาระการจัดเก็บบ้านซ้ำซาก"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000039",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "พับผ้าทันทีที่เก็บลงจากราว ห้ามพักบนเก้าอี้",
+    "summary": "ตัดวงจรกองเสื้อผ้าค้างบนเก้าอี้ทั้งสัปดาห์ด้วยการตั้งกฎจับคู่ราวตากผ้าเข้ากับตะกร้าพับจบให้เสร็จในรอบเดียว",
+    "steps_markdown": "1. ทันทีที่ผ้าแห้งให้เดินไปเก็บและวางบนโต๊ะหรือเตียงที่โล่ง ไม่โยนกองทิ้งลงเก้าอี้นั่งทำงาน\n2. เปิดคลิปหรือเพลงโปรดความยาวประมาณ 10 นาทีระหว่างพับ เพื่อไม่ให้รู้สึกน่าเบื่อ\n3. พับแยกกองตามประเภท (เสื้อ/กางเกง/ชุดชั้นใน) แล้วรีบยกเข้าตู้เก็บทีละหมวดทันที\n4. เก็บไม้แขวนและตะกร้าเปล่าคืนจุดเดิมเมื่อเสร็จ จะได้จบงานบ้านหนึ่งรายการแบบไม่ค้างคาตา",
+    "best_for": "คนที่เก้าอี้ในห้องนอนกลายเป็นที่กองผ้าประจำจนหาเสื้อผ้าใส่ตอนเช้าลำบาก",
+    "limitations": "วันที่กลับบ้านดึกและเหนื่อยมากอาจเลือกแค่แขวนชุดทำงานไว้ก่อนแล้วพับที่เหลือในเช้าวันหยุด",
+    "niche_tag_slugs": ["hands-on", "short-time", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.1,
+      "avgEase": 3.7,
+      "reviewCount": 19,
+      "workedCount": 14,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 9, "workedCount": 7, "avgPracticality": 4.2, "avgEase": 3.8 },
+        { "nicheTagSlug": "short-time", "reviewCount": 7, "workedCount": 5, "avgPracticality": 4.1, "avgEase": 3.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "บันทึกวิธีเลิกกองผ้าบนเก้าอี้ในหอพักและคอนโดพื้นที่จำกัด",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "การลดปริมาณผ้าซักต่อรอบให้เล็กลงช่วยให้พับจบได้ใน 5–8 นาทีโดยไม่ท้อ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000040",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "ล้างจานและเช็ดเคาน์เตอร์ไปพร้อมตอนรอหม้อเดือด",
+    "summary": "เปลี่ยนช่วงเวลายืนรออาหารสุกหรือไมโครเวฟทำงาน 2–5 นาทีเป็นจังหวะเคลียร์ครัว ทำให้กินเสร็จแล้วเหลือล้างแค่จานตัวเองใบเดียว",
+    "steps_markdown": "1. ก่อนเริ่มทำอาหารให้เคลียร์อ่างล้างจานให้ว่างและเปิดฟองน้ำวางพร้อมไว้ข้างก๊อก\n2. ระหว่างรอน้ำเดือด รอกระทะร้อน หรือรออาหารเข้าไมโครเวฟ ให้เก็บขวดเครื่องปรุงกลับเข้าที่ทันที\n3. ล้างเขียง มีด ทัพพี และชามผสมที่ใช้เสร็จแล้วทันทีแทนการแช่ทิ้งซ้อนกันเต็มอ่าง\n4. ปิดไฟแล้วเช็ดหยดน้ำมันรอบเตาทันทีขณะที่คราบยังไม่แห้งติดแข็ง หลังกินมื้อค่ำจะเหลืองานน้อยมาก",
+    "best_for": "คนที่ชอบทำกับข้าวเองแต่ไม่อยากทำบ่อยเพราะท้อกับกองหม้อกระทะและอ่างจานล้นหลังกินเสร็จ",
+    "limitations": "ต้องไม่เผลอล้างจานเพลินจนลืมจับตาดูอาหารบนเตาไฟแรงซึ่งอาจไหม้หรือล้นหม้อได้",
+    "niche_tag_slugs": ["hands-on", "short-time", "frequent-switch", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.4,
+      "reviewCount": 10,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.8, "avgEase": 4.5 },
+        { "nicheTagSlug": "short-time", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.7, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การประยุกต์หลัก Clean-as-You-Go จากครัวร้านอาหารมาใช้ในบ้านพักอาศัย",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยตัดความเหนื่อยล้าหลังมื้ออาหารและป้องกันกลิ่นอับรวมถึงแมลงในห้องครัว"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000041",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "ตั้งจุดพักจดหมายและเอกสารขาเข้าในบ้านที่เดียว",
+    "summary": "จัดถาดเอกสารขาเข้าหนึ่งจุดสำหรับวางบิล จดหมายราชการ และใบเสร็จ เพื่อไม่ให้กระดาษสำคัญกระจายหายตามโต๊ะกินข้าว",
+    "steps_markdown": "1. เลือกกล่องหรือถาดตั้งโต๊ะหนึ่งใบวางใกล้โต๊ะทำงานหรือชั้นวางใกล้ประตู\n2. รวบรวมบิลค่าไฟ ใบเสร็จรับประกัน และจดหมายทั้งหมดที่เข้ามาในบ้านลงถาดนี้เท่านั้น\n3. กำหนดวันเคลียร์ถาดสัปดาห์ละ 1 ครั้ง เช่น ค่ำวันอาทิตย์เพื่อคัดแยกเป็น: ต้องจ่าย/ดำเนินการ เก็บเข้าแฟ้ม และทิ้ง\n4. สิ้นสุดรอบต้องเหลือถาดว่างเปล่า ไม่มีเอกสารค้างซ้อนจากสัปดาห์ก่อน",
+    "best_for": "บ้านหรือครอบครัวที่มีบิลกระดาษและพัสดุหลายชิ้นจนเคยจ่ายค่าน้ำไฟล่าช้าเพราะหาใบแจ้งหนี้ไม่เจอ",
+    "limitations": "ใบแจ้งหนี้ด่วนที่ครบกำหนดภายใน 2 วันควรติดไว้หน้าตู้เย็นหรือตั้งเตือนทันที ไม่ปล่อยรอถึงสุดสัปดาห์",
+    "niche_tag_slugs": ["visual-learner", "budget-friendly", "group-work"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.3,
+      "reviewCount": 13,
+      "workedCount": 11,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.3, "avgEase": 4.4 },
+        { "nicheTagSlug": "group-work", "reviewCount": 4, "workedCount": 3, "avgPracticality": 4.1, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Getting Things Done: The Art of Stress-Free Productivity",
+        "authors": "Allen, D.",
+        "publication_year": 2001,
+        "source_name": "Viking",
+        "url": null,
+        "doi": null,
+        "notes": "นำหลัก Physical Inbox จุดเดียวมาลดภาระเอกสารกระดาษกระจายตัวในชีวิตประจำวัน"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000042",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "เขียนแผนเงื่อนไข If-Then ล่วงหน้าสำหรับจุดสะดุด",
+    "summary": "วางกติกา 'ถ้าเจอสถานการณ์ A ฉันจะทำ B ทันที' เพื่อให้สมองตอบสนองอัตโนมัติเวลาเหนื่อยหรือเกิดเหตุไม่คาดคิด",
+    "steps_markdown": "1. ทบทวนสถานการณ์ที่มักทำให้แผนเวลาพังบ่อยที่สุด เช่น ประชุมเลิกช้า ฝนตกกลับบ้านไม่ได้ หรือเพลียหลังเลิกงาน\n2. เขียนประโยคคู่เงื่อนไขสั้นๆ 2–3 ข้อบนการ์ด: 'ถ้า [เหตุสะดุด] ฉันจะ [ทางสำรองที่ทำได้จริง]'\n3. ตัวอย่างเช่น 'ถ้าถึงบ้านเกินสองทุ่ม ฉันจะย่อการอ่านหนังสือเหลือ 15 นาทีแทนการไม่แตะเลย'\n4. แปะการ์ดไว้ตรงมุมทำงานหรือตั้งเป็นโน้ตปักหมุดในมือถือแล้วทำตามทันทีเมื่อเจอสถานการณ์นั้น",
+    "best_for": "คนที่มีแผนดีแต่ชอบหลุดตารางทันทีเมื่อเกิดเหตุแทรกหรือวันที่อารมณ์ไม่เอื้ออำนวย",
+    "limitations": "ต้องเลือกทางสำรองที่ทำได้จริงไม่ยากเกินไป หากตั้งข้อแม้ซับซ้อนหลายข้อจะลืมใช้งานจริง",
+    "niche_tag_slugs": ["writer-notes", "exam-sprint", "solo-learner"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.4,
+      "reviewCount": 6,
+      "workedCount": 6,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 4, "workedCount": 4, "avgPracticality": 4.8, "avgEase": 4.5 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 3, "workedCount": 3, "avgPracticality": 4.9, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายการใช้ Implementation Intentions รูปแบบเมื่อ-แล้วเพื่อยกระดับอัตราการลงมือทำจริง"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000043",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "จับเวลาเก็บบ้านหนึ่งเพลง 3–4 นาทีก่อนอาบน้ำ",
+    "summary": "กดเปิดเพลงจังหวะสนุกหนึ่งเพลงแล้วรีบเก็บของที่กระจายคืนที่ให้เสร็จก่อนเพลงจบ เพื่อไม่ให้ความรกสะสมข้ามวัน",
+    "steps_markdown": "1. เลือกเพลงประจำตัวความยาว 3–4 นาทีที่เปิดแล้วรู้สึกกระฉับกระเฉง\n2. กำหนดเวลาประจำ เช่น ก่อนอาบน้ำตอนค่ำ หรือก่อนปิดไฟเข้านอน\n3. ระหว่างเพลงเล่นให้วิ่งเก็บของเกลื่อนโต๊ะ ทิ้งเศษกระดาษ เก็บถุงเท้า และกวาดแก้วน้ำไปวางอ่าง\n4. เมื่อเพลงจบให้หยุดทันทีแม้จะยังไม่เนี้ยบ รักษาความรู้สึกว่าง่ายและเบาจนอยากทำซ้ำพรุ่งนี้",
+    "best_for": "คนที่เกลียดงานบ้านยาวๆ หรือสมาธิสั้นต้องการความรู้สึกสนุกเหมือนเล่นเกมแข่งกับเวลา",
+    "limitations": "ช่วยคงสภาพความเป็นระเบียบประจำวันเท่านั้น ไม่แทนงานทำความสะอาดลึกอย่างขัดห้องน้ำหรือถูพื้น",
+    "niche_tag_slugs": ["frequent-switch", "short-time", "beginner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.8,
+      "reviewCount": 18,
+      "workedCount": 16,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 9, "workedCount": 8, "avgPracticality": 4.5, "avgEase": 4.8 },
+        { "nicheTagSlug": "short-time", "reviewCount": 8, "workedCount": 7, "avgPracticality": 4.3, "avgEase": 4.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การเก็บบ้านแข่งกับเพลงเดียวเพื่อลดแรงต้านก่อนเข้านอน",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "เหมาะกับบ้านที่มีเด็กหรือสัตว์เลี้ยงซึ่งมีของชิ้นเล็กกระจายให้เก็บคืนทุกวัน"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000044",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "จดลิสต์ซื้อของแยกตามโซนชั้นวางซูเปอร์มาร์เก็ต",
+    "summary": "จัดกลุ่มรายการซื้อของตามแผนกเดินจริงอย่างผักผลไม้ ของแห้ง เนื้อสัตว์ และของใช้ เพื่อลดการเดินย้อนและเผลอหยิบของไม่จำเป็น",
+    "steps_markdown": "1. สร้างเทมเพลตเช็กลิสต์ในมือถือแบ่งเป็น 4 หัวข้อตามลำดับการเดินร้านประจำ: ของใช้แห้ง / เครื่องปรุง / ผักผลไม้ / ของสดแช่เย็น\n2. เติมรายการทุกครั้งที่สังเกตว่าของในบ้านใกล้หมดลงในหมวดนั้นทันที\n3. ตอนไปซื้อของให้เดินเก็บทีละโซนให้ครบและติ๊กออกทีละชิ้นโดยไม่เดินข้ามแผนกไปมา\n4. ปิดท้ายด้วยโซนแช่แข็งเป็นที่สุดท้ายเพื่อรักษาความสดก่อนเดินทางกลับบ้าน",
+    "best_for": "คนที่เข้าห้างทีไรใช้เวลาเดินหลงนานเป็นชั่วโมงและมักลืมของจำเป็นแต่ได้ขนมเต็มตะกร้า",
+    "limitations": "ต้องปรับลำดับหัวข้อใหม่หากไปซื้อของในสาขาหรือตลาดสดที่มีการจัดผังทางเดินต่างออกไป",
+    "niche_tag_slugs": ["budget-friendly", "short-time", "visual-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 4.5,
+      "reviewCount": 14,
+      "workedCount": 12,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 8, "workedCount": 7, "avgPracticality": 4.4, "avgEase": 4.6 },
+        { "nicheTagSlug": "short-time", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.2, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "วิธีจัดรายการซื้อของตามผังร้านช่วยประหยัดเวลาและคุมงบรายสัปดาห์",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "นอกจากเดินเร็วขึ้นแล้วยังลดการหยิบของนอกลิสต์ระหว่างเดินผ่านโซนขนมซ้ำๆ"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000045",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "กฎจับเอกสารหรือใบแจ้งหนี้แค่ครั้งเดียว (OHIO)",
+    "summary": "จัดการกระดาษ ใบเสร็จ และไฟล์แจ้งงานให้จบทางเลือกใดทางเลือกหนึ่งในครั้งแรกที่หยิบมาเปิด เพื่อไม่ให้เปิดอ่านซ้ำไปมา",
+    "steps_markdown": "1. ทันทีที่เปิดซองจดหมายหรือเอกสารไฟล์งาน ให้ตัดสินใจให้เสร็จภายในครั้งเดียวโดยห้ามวางพักไว้เฉยๆ\n2. เลือกดำเนินการเพียง 1 ใน 4 ทาง: จัดการจบเลย / กำหนดวันทำลงปฏิทิน / เก็บเข้าแฟ้มถาวร / ทิ้งหรือทำลายทันที\n3. หากเป็นบิลค่าใช้จ่าย ให้สแกนจ่ายหรือตั้งจ่ายล่วงหน้าในแอปธนาคารแล้วทิ้งซองได้เลย\n4. ฝึกใช้กติกาเดียวกันกับไฟล์ PDF หรือเอกสารสำคัญในกล่องแชตเพื่อไม่ให้ดองไว้จนหมดอายุ",
+    "best_for": "คนที่ชอบเปิดอ่านจดหมายหรืออีเมลแล้วกดปิดค้างไว้หลายวันจนต้องกลับมาอ่านทำความเข้าใจซ้ำหลายรอบ",
+    "limitations": "เอกสารสัญญาหรือข้อมูลซับซ้อนที่ต้องปรึกษาผู้อื่นยังต้องวางพักเข้าแฟ้ม 'รอพิจารณา' ที่มีวันติดตามชัดเจน",
+    "niche_tag_slugs": ["hands-on", "short-time", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 3.8,
+      "reviewCount": 12,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.3, "avgEase": 3.9 },
+        { "nicheTagSlug": "short-time", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.2, "avgEase": 3.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Getting Things Done: The Art of Stress-Free Productivity",
+        "authors": "Allen, D.",
+        "publication_year": 2001,
+        "source_name": "Viking",
+        "url": null,
+        "doi": null,
+        "notes": "ขยายแนวคิดการตัดสินใจกับรายการข้อมูลขาเข้าอย่างเป็นระบบแทนการหยิบมาดูแล้ววางคืนที่เดิม"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000046",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "จัดรอบเปิดตอบแชตและอีเมลส่วนตัววันละ 3 ช่วง",
+    "summary": "หยุดการคอยเงยหน้าเช็กมือถือทุก 10 นาทีด้วยการรวบการตอบข้อความไม่เร่งด่วนไปทำเป็นรอบเวลา เช่น เที่ยง บ่ายสาม และห้าโมงเย็น",
+    "steps_markdown": "1. ปิดการแจ้งเตือนกลุ่มแชตที่ไม่จำเป็นและปิดป้ายตัวเลขสีแดงบนหน้าจอโฮม\n2. กำหนดเวลาเช็กข้อความรวม 3 รอบต่อวัน เช่น 11:30 น. / 15:00 น. / 17:30 น. รอบละ 15 นาที\n3. สื่อสารให้คนรอบตัวหรือทีมงานทราบว่าหากมีเรื่องด่วนฉุกเฉินจริงๆ ให้โทรหาโดยตรง\n4. ในแต่ละรอบตอบเฉพาะเรื่องที่ต้องตอบให้ครบทุกข้อความแล้วปิดแอปทันทีกลับไปทำงานต่อ",
+    "best_for": "คนที่เสียสมาธิจากการเด้งแจ้งเตือนตลอดวันและต้องคอยเริ่มต้นใหม่กับงานที่ทำค้างบ่อยๆ",
+    "limitations": "อาจไม่เหมาะกับตำแหน่งงานบริการลูกค้าหรือแอดมินที่ต้องตอบแชตทันทีภายในไม่กี่นาที",
+    "niche_tag_slugs": ["frequent-switch", "group-work", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 3.5,
+      "reviewCount": 19,
+      "workedCount": 15,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 9, "workedCount": 7, "avgPracticality": 4.5, "avgEase": 3.6 },
+        { "nicheTagSlug": "group-work", "reviewCount": 6, "workedCount": 4, "avgPracticality": 4.1, "avgEase": 3.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Slow Productivity",
+        "authors": "Newport, C.",
+        "publication_year": 2024,
+        "source_name": "Portfolio",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการลดความรู้สึกยุ่งปลอมๆ จากการคอยตอบสนองข้อความตลอดทั้งวันเพื่อรักษาคุณภาพของงานหลัก"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000047",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "บวกเวลาประเมินงานและเวลาเดินทางเพิ่ม 1.25 เท่า",
+    "summary": "แก้กับดัก Planning Fallacy ด้วยการคูณเวลาที่คุณเดาในใจด้วย 1.25 เผื่อเวลาหาที่จอดรถ รอลิฟต์ หรืองานแก้จุกจิก",
+    "steps_markdown": "1. ทุกครั้งที่ประเมินว่างานหนึ่งหรือการเดินทางจะใช้เวลาเท่าไร ให้จดตัวเลขแรกในใจไว้ก่อน\n2. คูณตัวเลขนั้นด้วย 1.25 เช่น คิดว่าขับรถ 40 นาทีให้ลงตาราง 50 นาที คิดว่าทำสไลด์ 2 ชม. ให้ล็อก 2 ชม. ครึ่ง\n3. เผื่อเศษเวลานี้ไว้รองรับเหตุขัดข้องเล็กๆ อย่างไฟแดง รถช้า หรือแก้ตัวสะกดหน้าสุดท้าย\n4. สิ้นสัปดาห์ลองเทียบเวลาที่ใช้จริงกับที่เผื่อไว้ หากเร็วกว่าแผนให้ใช้เวลาที่เหลือเป็นช่วงพักสมอง",
+    "best_for": "คนที่กะเวลาทำโปรเจกต์หรืองานกลุ่มต่ำกว่าความเป็นจริงเสมอจนส่งงานช้าหรือไปถึงนัดแบบหอบเหนื่อย",
+    "limitations": "ในตารางที่มีนัดหมายหนาแน่นอาจดูเหมือนรับงานได้น้อยลง แต่ความจริงช่วยลดภาระการเลื่อนนัดซ้ำ",
+    "niche_tag_slugs": ["group-work", "exam-sprint", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.4,
+      "reviewCount": 14,
+      "workedCount": 12,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.4, "avgEase": 4.4 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.3, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Four Thousand Weeks: Time Management for Mortals",
+        "authors": "Burkeman, O.",
+        "publication_year": 2021,
+        "source_name": "Farrar, Straus and Giroux",
+        "url": null,
+        "doi": null,
+        "notes": "เตือนให้ยอมรับข้อจำกัดของเวลาจริงและวางแผนเผื่อความไม่แน่นอนแทนการอัดแน่นเกินจริง"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000048",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "จด Done List ตอนเย็นเพื่อเห็นงานที่เสร็จจริง",
+    "summary": "แทนการจบวันด้วยการมองแต่รายการที่ยังค้าง ให้เขียน 3–5 สิ่งที่ทำสำเร็จไปแล้วรวมทั้งเรื่องเล็กๆ ช่วยลดความรู้สึกผิดและหมดไฟ",
+    "steps_markdown": "1. เปิดหน้ากระดาษว่างด้านข้าง To-Do List ช่วง 10 นาทีก่อนปิดคอมหรือก่อนเข้านอน\n2. เขียนสิ่งที่ลงมือทำสำเร็จไปแล้วจริงในวันนี้ ไม่ว่าจะเป็นงานใหญ่หรืองานดูแลตัวเองอย่างซักผ้าและโทรหาครอบครัว\n3. วงกลมข้อที่ภูมิใจที่สุดหนึ่งข้อและบันทึกสั้นๆ ว่าอะไรช่วยให้ข้อนั้นเสร็จได้\n4. ปิดสมุดพักผ่อนได้สบายใจขึ้น เพราะเห็นหลักฐานชัดเจนว่าวันนั้นคุณไม่ได้อยู่เฉยๆ เลย",
+    "best_for": "คนที่ชอบกดดันตัวเองว่าทำไมวันนี้ทำไม่ครบทุกข้อ หรือรู้สึกหมดแรงทั้งที่ทำงานทั้งวัน",
+    "limitations": "ไม่ใช่เครื่องมือวางแผนล่วงหน้า จึงควรใช้คู่กับรายการงานหลักของวันถัดไป",
+    "niche_tag_slugs": ["writer-notes", "solo-learner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 4.7,
+      "reviewCount": 16,
+      "workedCount": 13,
+      "expertAvgPracticality": 4.1,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 9, "workedCount": 8, "avgPracticality": 4.2, "avgEase": 4.8 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.0, "avgEase": 4.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Time Smart",
+        "authors": "Whillans, A.",
+        "publication_year": 2020,
+        "source_name": "Harvard Business Review Press",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการปรับมุมมองต่อความคุ้มค่าของเวลาและความพึงพอใจในชีวิตประจำวันให้ดีขึ้น"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000049",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "กฎวางของคืนจุดเดิมภายใน 10 วินาทีหลังเลิกใช้",
+    "summary": "ตัดปัญหาเสียเวลาเดินควานหากรรไกร รีโมต หรือสายชาร์จ ด้วยการถือคติ 'อย่าพักของกลางทาง ให้เก็บคืนที่จริงเลย'",
+    "steps_markdown": "1. กำหนดบ้านถาวรให้ของใช้ประจำวัน 10 ชิ้นที่มักหายบ่อยที่สุด เช่น กรรไกร สายชาร์จ ที่ชาร์จพาวเวอร์แบงก์ รีโมต และกรรไกรตัดเล็บ\n2. เลือกตำแหน่งเก็บให้หยิบง่ายใน 1 ขั้นตอน ไม่ซ้อนกล่องหลายชั้นจนขี้เกียจเปิด\n3. ทุกครั้งที่ใช้เสร็จให้นับ 10 วินาทีในใจแล้วนำกลับไปวางจุดเดิมทันทีโดยไม่วางพักบนโต๊ะกลาง\n4. สังเกตเวลาที่ประหยัดได้จากการไม่ต้องลุกเดินหาของซ้ำๆ ตลอดทั้งสัปดาห์",
+    "best_for": "คนที่อาศัยในพื้นที่แคบอย่างหอพักหรือคอนโดและมักหงุดหงิดกับการหาของใช้พื้นฐานไม่เจอ",
+    "limitations": "หากอยู่ร่วมบ้านกับคนอื่นต้องตกลงจุดเก็บของส่วนกลางให้ตรงกันและติดป้ายเล็กๆ ช่วยเตือน",
+    "niche_tag_slugs": ["hands-on", "beginner", "budget-friendly", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.2,
+      "reviewCount": 14,
+      "workedCount": 12,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.4, "avgEase": 4.3 },
+        { "nicheTagSlug": "short-time", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.3, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "สรุปผลทดลองกำหนดจุดเก็บถาวรให้ของใช้ที่หายบ่อย 10 ชิ้นในห้องพัก",
+        "authors": "กองบรรณาธิการชุมชน TrickWise (ข้อมูลตัวอย่าง)",
+        "publication_year": 2025,
+        "source_name": "บันทึกประสบการณ์ชุมชน (ข้อมูลตัวอย่าง)",
+        "url": null,
+        "doi": null,
+        "notes": "ของที่ใช้บ่อยควรเก็บในจุดที่เข้าถึงได้โดยไม่ต้องเปิดฝาหรือเลื่อนของชิ้นอื่นออกก่อน"
+      }
+    ]
+  },
+  {
+    "id": "02000000-0000-4000-8000-000000000050",
+    "category_slug": "daily-life",
+    "topic_slug": "time-management",
+    "title": "จัดตารางลงปฏิทินละเอียดทุก 15 นาทีตลอดทั้งวัน",
+    "summary": "วางบล็อกเวลาอย่างละเอียดตั้งแต่ตื่นจนเข้านอนทุกช่อง 15 นาที เพื่อควบคุมการไหลของเวลาทุกนาทีแบบเข้มงวด",
+    "steps_markdown": "1. เปิดปฏิทินดิจิทัลหรือสมุดตารางเวลาแบบแบ่งช่องละ 15 นาทีตั้งแต่ 06:00 น. ถึง 22:00 น.\n2. เติมกิจกรรมทั้งหมดล่วงหน้าทั้งงานหลัก การกินข้าว พักดื่มน้ำ เดินทาง และเวลาตรวจแชต\n3. ปรับสีแยกประเภทงานและพยายามลงมือเปลี่ยนกิจกรรมตรงเวลาตามเส้นแบ่งช่องทุกครั้ง\n4. เมื่อมีงานเลทเกินกำหนดให้เลื่อนบล็อกที่เหลือทั้งคอลัมน์ลงมาใหม่เพื่อดูผลกระทบปลายวัน",
+    "best_for": "คนที่ชอบตัวเลขความแม่นยำสูงมากและทำงานซ้ำรูปแบบเดิมในสภาพแวดล้อมที่แทบไม่มีคนขัดจังหวะ",
+    "limitations": "ต้องเสียเวลามหาศาลในการคอยเลื่อนตารางทุกครั้งที่เกิดเรื่องไม่คาดคิด และอาจทำให้เครียดจัดหรือรู้สึกผิดง่าย",
+    "niche_tag_slugs": ["visual-learner", "solo-learner", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 2.9,
+      "avgEase": 2.5,
+      "reviewCount": 15,
+      "workedCount": 6,
+      "expertAvgPracticality": 3.2,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 6, "workedCount": 3, "avgPracticality": 3.2, "avgEase": 2.7 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 7, "workedCount": 3, "avgPracticality": 2.9, "avgEase": 2.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Four Thousand Weeks: Time Management for Mortals",
+        "authors": "Burkeman, O.",
+        "publication_year": 2021,
+        "source_name": "Farrar, Straus and Giroux",
+        "url": null,
+        "doi": null,
+        "notes": "ชี้ให้เห็นข้อจำกัดของการพยายามควบคุมทุกนาทีมากเกินไปซึ่งมักเพิ่มความวิตกกังวลมากกว่าผลลัพธ์จริง"
+      }
+    ]
+  }
+]

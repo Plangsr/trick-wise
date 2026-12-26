@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "01000000-0000-4000-8000-000000000001",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Feynman Technique อธิบายเรื่องยากให้เด็กประถมเข้าใจได้",
+    "summary": "ทดสอบความเข้าใจแท้จริงด้วยการอธิบายแนวคิดซับซ้อนด้วยภาษาง่ายที่สุด ถ้าติดขัดตรงไหนแปลว่าจุดนั้นยังจำแบบนกแก้วนกขุนทอง",
+    "steps_markdown": "1. เขียนชื่อหัวข้อหรือทฤษฎีไว้ด้านบนกระดาษเปล่า 1 แผ่น\n2. เขียนอธิบายหลักการนั้นเหมือนกำลังสอนนักเรียนชั้นประถม โดยห้ามใช้ศัพท์เทคนิคที่ยังไม่อธิบายความหมาย\n3. วงกลมจุดที่อธิบายตะกุกตะกัก ต้องเปิดตำรา หรือยกตัวอย่างไม่ขึ้น\n4. กลับไปอ่านเฉพาะจุดที่วงไว้ แล้วเรียบเรียงคำอธิบายใหม่ให้สั้นและเห็นภาพกว่าเดิม\n5. ลองเปรียบเทียบกับเรื่องใกล้ตัว 1 ตัวอย่างเพื่อเช็กว่าเชื่อมโยงใช้งานจริงได้",
+    "best_for": "นักเรียน นักศึกษา และคนทำงานที่ต้องจำทฤษฎี กฎวิทยาศาสตร์ หรือแนวคิดเชิงระบบแบบเข้าใจระยะยาวไม่ใช่แค่ท่องนิยาม",
+    "limitations": "ใช้เวลามากกว่าการท่องคำสั้นๆ และไม่คุ้มกับข้อมูลข้อเท็จจริงล้วน เช่น รหัสไปรษณีย์ หรือปี พ.ศ. ที่ไม่มีเหตุผลเบื้องหลัง",
+    "niche_tag_slugs": ["writer-notes", "solo-learner", "beginner"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.2,
+      "reviewCount": 58,
+      "workedCount": 52,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 6,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 24, "workedCount": 22, "avgPracticality": 4.9, "avgEase": 4.4 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 22, "workedCount": 19, "avgPracticality": 4.7, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Ultralearning: Master Hard Skills, Outsmart the Competition, and Accelerate Your Career",
+        "authors": "Young, S.",
+        "publication_year": 2019,
+        "source_name": "Harper Business",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายขั้นตอนการใช้การอธิบายย้อนกลับเพื่อค้นหาช่องว่างของความเข้าใจ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000002",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Leitner Box จัดกล่องแฟลชการ์ด 5 ระดับด้วยกระดาษเปล่า",
+    "summary": "แยกแฟลชการ์ดลง 5 ช่องตามความแม่น ข้อที่ตอบถูกขยับไปช่องทวนห่างขึ้น ส่วนข้อที่พลาดเด้งกลับช่องแรกทันทีแบบไม่ต้องเสียเงินซื้อแอป",
+    "steps_markdown": "1. เตรียมกล่องกระดาษหรือซองเอกสาร 5 ช่อง หมายเลข 1 ถึง 5 พร้อมการ์ดคำถามด้านหน้า–คำตอบด้านหลัง\n2. ใส่การ์ดใหม่ทั้งหมดลงช่อง 1 ซึ่งต้องหยิบมาทบทวนทุกวัน\n3. ข้อที่ตอบถูกให้เลื่อนไปช่องถัดไป (ช่อง 2 ทวนทุก 2 วัน, ช่อง 3 ทุก 4 วัน, ช่อง 4 ทุก 7 วัน, ช่อง 5 ทุก 14 วัน)\n4. ข้อไหนตอบผิดให้ย้ายกลับไปช่อง 1 เสมอ ไม่ว่าจะเคยอยู่ช่องไหนมาก่อน\n5. จำกัดเวลาเปิดกล่องวันละ 15–20 นาที และเมื่อการ์ดผ่านช่อง 5 ได้ 2 รอบค่อยเก็บออกจากกองหลัก",
+    "best_for": "สายงบประหยัดที่ชอบจับต้องกระดาษจริงและต้องจำศัพท์ สูตรสั้น หรือวันที่จำนวนมากแบบไม่เพ่งหน้าจอ",
+    "limitations": "พกพายากกว่าแอปมือถือเมื่อมีเกิน 200 ใบ และต้องมีวินัยติดป้ายรอบวันที่เพื่อไม่ให้ข้ามช่องทบทวน",
+    "niche_tag_slugs": ["budget-friendly", "hands-on", "solo-learner"],
+    "image_path": "/images/demo-memory.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.0,
+      "reviewCount": 41,
+      "workedCount": 36,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 19, "workedCount": 17, "avgPracticality": 4.6, "avgEase": 4.2 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 15, "workedCount": 13, "avgPracticality": 4.5, "avgEase": 3.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "ระบบกล่องทบทวนการ์ดแบบเลื่อนขั้นตามความจำ (Leitner System)",
+        "authors": "Leitner, S.",
+        "publication_year": 1972,
+        "source_name": "So lernt man lernen (แนวคิดต้นฉบับกล่อง 5 ระดับ)",
+        "url": null,
+        "doi": null,
+        "notes": "เหมาะกับการแปลงรอบทบทวนให้เห็นปริมาณงานที่ต้องทำด้วยตาเปล่า"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000003",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Dual Coding จับคู่คำนิยามสั้นกับไอคอนหรือแผนภาพเส้นง่าย",
+    "summary": "สมองจำข้อมูลได้มั่นขึ้นเมื่อมีทั้งรหัสภาษาและภาพประกอบคู่กัน แค่ขีดรูปวงกลม ลูกศร หรือสติ๊กแมนข้างโน้ตก็ดึงความจำง่ายกว่าข้อความล้วน",
+    "steps_markdown": "1. เลือกย่อหน้าสำคัญที่มักจำสลับกันแล้วย่อเป็นคำสำคัญไม่เกิน 10 คำ\n2. วาดภาพสัญลักษณ์แบบก้างปลา วงกลม หรือแผนภาพกล่องเทียบข้างคำนิยามนั้นภายใน 15 วินาที\n3. เน้นแสดงความสัมพันธ์ เช่น ทิศทางการไหล การเพิ่มขึ้น–ลดลง หรือก่อน–หลัง มากกว่าความสวยงาม\n4. ตอนทบทวน ให้เอามือปิดข้อความแล้วดูแต่ภาพเพื่อเล่าความหมายออกมา แล้วสลับปิดภาพดูแต่คำแล้วนึกภาพตาม\n5. เก็บเฉพาะภาพที่ช่วยให้นึกออกทันทีภายใน 3 วินาที",
+    "best_for": "สายภาพและคนที่อ่านชีทตัวหนังสือแน่นๆ แล้วเบลอหรือแยกขั้นตอนของกระบวนการไม่ออก",
+    "limitations": "ไม่ควรใช้เวลาวาดจนสวยเหมือนงานออกแบบ และบางแนวคิดเชิงนามธรรมอาจแปลงเป็นรูปตรงๆ ได้ยาก",
+    "niche_tag_slugs": ["visual-learner", "writer-notes", "beginner"],
+    "image_path": "/images/demo-memory.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.3,
+      "reviewCount": 34,
+      "workedCount": 29,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 18, "workedCount": 16, "avgPracticality": 4.7, "avgEase": 4.5 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.3, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "How We Learn: The Surprising Truth About When, Where, and Why It Happens",
+        "authors": "Carey, B.",
+        "publication_year": 2014,
+        "source_name": "Random House",
+        "url": null,
+        "doi": null,
+        "notes": "รวบรวมแนวคิดการเข้ารหัสความจำหลายช่องทางเพื่อช่วยเพิ่มจุดเชื่อมโยงในการดึงข้อมูล"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000004",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Chunking หั่นตัวเลขและรหัสยาวเป็นกลุ่ม 3–4 หลัก",
+    "summary": "ความจำใช้งานรับได้จำกัด การมัดข้อมูลที่ดูสะเปะสะปะให้เป็นก้อนที่มีความหมายช่วยจำได้ยาวขึ้นและลดอาการสลับตำแหน่ง",
+    "steps_markdown": "1. เขียนชุดข้อมูลยาวที่ต้องจำ เช่น รหัสกฎหมาย เลขอนุกรม หรือรายชื่อ 12 รายการลงบรรทัดเดียว\n2. แบ่งเป็นกลุ่มละ 3–4 หน่วย โดยพยายามจัดกลุ่มตามความหมาย หมวดหมู่ หรือจังหวะที่คุ้นเคย\n3. ตั้งชื่อสั้นๆ ให้แต่ละกลุ่มเพื่อลดจาก 12 หน่วยให้สมองถือเพียง 3 ก้อนหลัก\n4. ท่องออกเสียงทีละก้อนแล้วเว้นจังหวะสั้นๆ 1 วินาทีก่อนขึ้นก้อนถัดไป\n5. ทดสอบเขียนรวดเดียวโดยไม่มองต้นฉบับ 2 รอบห่างกัน 10 นาที",
+    "best_for": "คนที่ต้องจำชุดตัวเลข รหัสมาตรฐาน รายชื่ออวัยวะหรือขั้นตอนสั้นๆ ในเวลาเร่งด่วน",
+    "limitations": "ช่วยด้านการบรรจุความจำระยะสั้นถึงกลางได้ดี แต่ถ้าไม่ผูกความเข้าใจหรือทบทวนซ้ำก็จะเลือนหายในไม่กี่วัน",
+    "niche_tag_slugs": ["short-time", "beginner", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.3,
+      "avgEase": 4.7,
+      "reviewCount": 47,
+      "workedCount": 41,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 20, "workedCount": 18, "avgPracticality": 4.4, "avgEase": 4.8 },
+        { "nicheTagSlug": "beginner", "reviewCount": 18, "workedCount": 16, "avgPracticality": 4.3, "avgEase": 4.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "A Mind for Numbers: How to Excel at Math and Science",
+        "authors": "Oakley, B.",
+        "publication_year": 2014,
+        "source_name": "TarcherPerigee",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายการสร้างก้อนความรู้ (Chunk) เพื่อลดภาระของความจำใช้งานขณะเรียนเรื่องซับซ้อน"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000005",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Mnemonic Acronym ย่อหัวข้อเป็นคำจำง่ายหรือประโยคคล้องจอง",
+    "summary": "ดึงอักษรตัวแรกของรายการที่ต้องจำมาประกอบเป็นคำอ่านได้หรือประโยคขำๆ เพื่อให้เริ่มนึกตัวแรกออกแล้วลากรายการที่เหลือตามมา",
+    "steps_markdown": "1. ลิสต์คำสำคัญของรายการ 4–7 ข้อเรียงตามลำดับที่ต้องตอบในห้องสอบ\n2. ดึงพยัญชนะหรือพยางค์แรกของแต่ละข้อมาเรียงต่อกัน\n3. ปรับแต่งให้กลายเป็นคำที่มีความหมายในภาษาไทยหรืออังกฤษ หรือสร้างเป็นประโยคตลกสั้นๆ 1 ประโยค\n4. ขยายกลับจากตัวอักษรย่อเป็นคำเต็มให้ได้ครบทุกตัว 3 รอบโดยไม่แอบดู\n5. เขียนคำเต็มกำกับไว้คู่กับคำย่อเสมอในสมุดสรุปกันจำแต่คำย่อแต่ลืมความหมาย",
+    "best_for": "การสอบแบบท่องชื่อหัวข้อ ลำดับธาตุ ประเภทกฎหมาย หรือหลักการที่มีจำนวนข้อแน่นอนไม่เกิน 8 ข้อ",
+    "limitations": "เสี่ยงจำได้แต่ตัวย่อแต่ขยายคำตอบจริงไม่ได้ถ้าไม่ทบทวนความหมายคู่กัน และสับสนง่ายถ้าใช้คำย่อซ้ำหลายวิชา",
+    "niche_tag_slugs": ["exam-sprint", "short-time", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 4.5,
+      "reviewCount": 24,
+      "workedCount": 19,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.2, "avgEase": 4.6 },
+        { "nicheTagSlug": "short-time", "reviewCount": 8, "workedCount": 6, "avgPracticality": 3.9, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Memory Book: The Classic Guide to Improving Your Memory at Work, at School, and at Play",
+        "authors": "Lorayne, H., & Lucas, J.",
+        "publication_year": 1974,
+        "source_name": "Stein and Day",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายหลักการใช้คำย่อและประโยคช่วยจำสำหรับรายการข้อเท็จจริง"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000006",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Peg System แปลงตัวเลข 1–10 เป็นภาพตะขอแขวนรายการ",
+    "summary": "กำหนดภาพประจำตัวเลข 1 ถึง 10 ครั้งเดียวใช้ได้ตลอดชีวิต เวลาต้องจำรายการเรียงข้อให้นำภาพสิ่งของไปผูกชนกับตะขอเลขนั้น",
+    "steps_markdown": "1. สร้างภาพตะขอถาวรจากรูปทรงตัวเลข เช่น 1=ดินสอ, 2=หงส์, 3=หู, 4=เก้าอี้, 5=ตะขอเบ็ด, 6=ลูกกอล์ฟ จนครบ 10\n2. ฝึกหลับตานึกเลขสลับไปมา (เช่น 4, 9, 2) แล้วตอบภาพตะขอให้ได้ทันทีภายใน 1 วินาที\n3. เมื่อมีรายการต้องจำ 10 ข้อ ให้สร้างภาพการกระทำเว่อร์ๆ เชื่อมคำข้อนั้นเข้ากับภาพตะขอเลขเดียวกัน\n4. ทดสอบเรียกตอบแบบสุ่มเลข เช่น ข้อ 7 คืออะไร เพื่อเช็กว่าไม่จำเป็นต้องไล่นับตั้งแต่ข้อ 1\n5. เว้นระยะใช้งานคนละเรื่องอย่างน้อย 2–3 วัน หรือมีชุดตะขอรูปสัตว์แยกไว้อีกชุด",
+    "best_for": "สายภาพที่ต้องการตอบรายการตามลำดับเลขได้แบบสุ่มตำแหน่ง ไม่ต้องท่องไล่ตั้งแต่ต้นจนจบ",
+    "limitations": "ต้องลงทุนจำชุดภาพตะขอ 1–10 ให้คล่องก่อนใช้งานจริง และอาจสับสนภาพเก่าถ้าใช้ซ้ำหลายรายการในวันเดียวกัน",
+    "niche_tag_slugs": ["visual-learner", "solo-learner", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 3.7,
+      "reviewCount": 8,
+      "workedCount": 7,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.8, "avgEase": 4.0 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 3, "workedCount": 3, "avgPracticality": 4.5, "avgEase": 3.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Moonwalking with Einstein: The Art and Science of Remembering Everything",
+        "authors": "Foer, J.",
+        "publication_year": 2011,
+        "source_name": "Penguin Press",
+        "url": null,
+        "doi": null,
+        "notes": "เล่าหลักการระบบภาพตะขอและการนำเทคนิคนักจำมาใช้กับรายการเลขลำดับ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000007",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Story Chaining ผูกรายการคำศัพท์ที่ไม่เกี่ยวกันเป็นเรื่องสั้นตลก",
+    "summary": "ร้อยคำศัพท์หรือหัวข้อหลายคำที่ไม่มีความเชื่อมโยงกันให้กลายเป็นนิทานแปลกๆ 1 ฉากต่อกัน เพื่อให้คำหนึ่งกระตุ้นให้นึกคำถัดไปได้อัตโนมัติ",
+    "steps_markdown": "1. แปลงคำศัพท์หรือคีย์เวิร์ด 6–12 คำให้เป็นภาพวัตถุที่เห็นชัดและขยับได้\n2. เชื่อมคำที่ 1 เข้ากับคำที่ 2 ด้วยแอ็กชันแปลกตา เช่น กระโดดทับ ระเบิด หรือเปลี่ยนขนาด\n3. เดินเรื่องต่อไปทีละคู่ (2→3, 3→4) โดยเน้นจังหวะภาพสั้นๆ ไม่ต้องใส่รายละเอียดฉากที่ไม่จำเป็น\n4. ปิดรายการแล้วหลับตาฉายหนังเรื่องนั้นซ้ำ 1 รอบ พร้อมพูดคำเต็มออกมาตามจังหวะภาพ\n5. เช็กย้อนหลังหลังผ่านไป 3 ชั่วโมงและวันรุ่งขึ้นว่าฉากไหนหลุดแล้วปรับให้แรงขึ้น",
+    "best_for": "สายภาพหรือคนที่ต้องจำรายการชื่อเฉพาะ ธาตุ กลุ่มโรค หรือศัพท์ที่ไม่เรียงความหมายกันเอง",
+    "limitations": "ถ้าฉากใดฉากหนึ่งขาดหายตอนอยู่ในห้องสอบ อาจลามทำให้ลืมคำที่ต่อจากจุดนั้นไปด้วย",
+    "niche_tag_slugs": ["visual-learner", "frequent-switch", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.1,
+      "reviewCount": 10,
+      "workedCount": 8,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 4.3 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 4, "workedCount": 3, "avgPracticality": 4.4, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Memory Book: The Classic Guide to Improving Your Memory at Work, at School, and at Play",
+        "authors": "Lorayne, H., & Lucas, J.",
+        "publication_year": 1974,
+        "source_name": "Stein and Day",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายระบบ Link/Chain Method ที่ผูกภาพเป็นคู่ต่อเนื่อง"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000008",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Cloze Deletion Card เจาะช่องว่างในประโยคจริงแทนท่องคำเดี่ยว",
+    "summary": "ซ่อนเฉพาะคำสำคัญในประโยคบริบทจริง เช่น กฎ นิยาม หรือคำศัพท์ภาษาต่างประเทศ ช่วยให้จำได้ทั้งความหมายและวิธีนำไปใช้ในข้อสอบ",
+    "steps_markdown": "1. คัดประโยคสั้นที่สมบูรณ์และชัดเจน 1 ประโยคต่อ 1 ใจความสำคัญ\n2. แทนที่คำสำคัญหรือตัวเลขที่เป็นจุดออกสอบด้วยเครื่องหมาย [...] เพียง 1–2 จุดต่อใบ\n3. ใส่คำใบ้หมวดหมู่สั้นๆ ในวงเล็บถ้าจำเป็น เช่น [ชื่อกระบวนการ] เพื่อกันโจทย์กำกวม\n4. ทบทวนโดยอ่านเต็มประโยคแล้วเติมคำที่หายไปให้ถูกเป๊ะก่อนเปิดเฉลย\n5. ห้ามเจาะช่องว่างยาวทั้งบรรทัด เพราะจะกลายเป็นการท่องจำหน้ากระดาษแทนการเข้าใจบริบท",
+    "best_for": "นักเรียนสายภาษา กฎหมาย แพทย์ หรือคนที่ท่องคำศัพท์เดี่ยวแล้วแปลในข้อสอบไม่ออก",
+    "limitations": "ต้องใช้เวลาคัดประโยคที่กระชับกว่าการก๊อปคำแปลสั้นๆ และเสี่ยงจำรูปประโยคเดิมโดยไม่เข้าใจถ้าใช้ประโยคยาวเกินไป",
+    "niche_tag_slugs": ["writer-notes", "solo-learner", "exam-sprint"],
+    "image_path": "/images/demo-memory.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 4.2,
+      "reviewCount": 39,
+      "workedCount": 35,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 18, "workedCount": 17, "avgPracticality": 4.8, "avgEase": 4.3 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 15, "workedCount": 13, "avgPracticality": 4.6, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Fluent Forever: How to Learn Any Language Fast and Never Forget It",
+        "authors": "Wyner, G.",
+        "publication_year": 2014,
+        "source_name": "Harmony Books",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการสร้างการ์ดเติมคำในบริบทจริงเพื่อช่วยจำการใช้งานมากกว่าการแปลคำต่อคำ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000009",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Elaborative Interrogation ถาม \"ทำไมต้องเป็นแบบนี้\" ทุกหัวข้อใหม่",
+    "summary": "หยุดอ่านไหลผ่านแล้วบังคับตัวเองถามคำถาม \"ทำไม\" และ \"เชื่อมกับอะไร\" ท้ายทุกข้อเท็จจริง ช่วยยึดความรู้ใหม่เข้ากับฐานความรู้เดิม",
+    "steps_markdown": "1. หลังอ่านข้อเท็จจริงหรือกฎสำคัญ 1 ข้อ ให้ขีดเส้นใต้แล้วหยุด 20 วินาที\n2. ถามตัวเองออกเสียงว่า \"ทำไมข้อเท็จจริงนี้จึงจริง และทำไมไม่เป็นอีกแบบ\"\n3. เขียนคำอธิบายเชื่อมโยงสั้นๆ 1–2 บรรทัดข้างขอบกระดาษด้วยภาษาตัวเอง\n4. ถ้าตอบไม่ได้ให้พลิกไปหาเหตุผลในหนังสือหรือจดไว้ถามอาจารย์/ค้นเพิ่มเติม\n5. ก่อนจบชั่วโมง เลือกคำตอบ \"ทำไม\" ที่สำคัญที่สุด 3 ข้อมาทวนปากเปล่า",
+    "best_for": "วิชาที่เต็มไปด้วยเหตุและผล เช่น ชีววิทยา ประวัติศาสตร์ เศรษฐศาสตร์ หรือหลักการเขียนโปรแกรม",
+    "limitations": "ได้ผลน้อยลงถ้าผู้เรียนยังไม่มีพื้นฐานเรื่องนั้นเลย เพราะจะเดาเหตุผลเชื่อมโยงเองผิดๆ ได้ง่าย",
+    "niche_tag_slugs": ["solo-learner", "writer-notes", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.1,
+      "reviewCount": 31,
+      "workedCount": 26,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 4,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.5, "avgEase": 4.2 },
+        { "nicheTagSlug": "short-time", "reviewCount": 11, "workedCount": 9, "avgPracticality": 4.3, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Why Don't Students Like School?",
+        "authors": "Willingham, D. T.",
+        "publication_year": 2009,
+        "source_name": "Jossey-Bass",
+        "url": null,
+        "doi": null,
+        "notes": "ย้ำว่าความจำคือผลลัพธ์ของการคิดวิเคราะห์ความหมายและเหตุผลเบื้องหลังข้อมูล"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000010",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Root–Prefix–Suffix แยกรากศัพท์ภาษาอังกฤษทีเดียวได้เป็นชุด",
+    "summary": "แทนการท่องทีละคำแบบโดดเดี่ยว ให้จำชิ้นส่วนหน้า–กลาง–หลังของคำ เช่น un-, bio-, -logy แล้วต่อยอดเดาความหมายคำใหม่ในข้อสอบได้แม่นขึ้น",
+    "steps_markdown": "1. เวลาเจอคำศัพท์ยากในข้อสอบ ให้ขีดแยกคำนำหน้า (Prefix) รากศัพท์ (Root) และคำลงท้าย (Suffix)\n2. เขียนความหมายของแต่ละชิ้นลงตารางส่วนตัว เช่น re- = อีกครั้ง, pre- = ก่อน, -able = สามารถ\n3. หาตัวอย่างคำคุ้นเคยที่มีรากเดียวกันอีก 2–3 คำเพื่อตอกย้ำรูปแบบ\n4. ฝึกเดาความหมายคำใหม่ที่ยังไม่เคยท่องจากชิ้นส่วนก่อนเปิดพจนานุกรมเช็ก\n5. ทบทวนทีละ \"ตระกูลรากศัพท์\" สัปดาห์ละ 5 รากจะได้ศัพท์เพิ่มหลายสิบคำ",
+    "best_for": "ผู้เตรียมสอบอังกฤษ TGAT/A-Level/TOEIC/IELTS และนักศึกษาสายวิทย์–แพทย์ที่เจอศัพท์ละตินบ่อย",
+    "limitations": "บางคำความหมายเพี้ยนไปจากรากเดิมในประวัติศาสตร์ จึงต้องตรวจความหมายในประโยคจริงเสมอไม่เดาอย่างเดียว",
+    "niche_tag_slugs": ["writer-notes", "exam-sprint", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.2,
+      "reviewCount": 45,
+      "workedCount": 39,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 21, "workedCount": 18, "avgPracticality": 4.6, "avgEase": 4.2 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.5, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การจำแนกหน่วยคำ (Morphology) สำหรับผู้เรียนภาษาอังกฤษเป็นภาษาที่สอง",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์การสอนและเตรียมสอบภาษาอังกฤษ",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยลดจำนวนรายการที่ต้องท่องแยกและเพิ่มโอกาสเดาความหมายคำที่ไม่คุ้น"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000011",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Keyword Method ผูกเสียงคำศัพท์ต่างชาติกับคำไทยที่เห็นภาพชัด",
+    "summary": "แปลงเสียงอ่านของคำศัพท์ต่างชาติที่ไม่คุ้นให้พ้องกับคำไทย แล้วผูกภาพคำไทยนั้นชนกับความหมายจริง ช่วยให้จำศัพท์ใหม่ได้เร็วในรอบแรก",
+    "steps_markdown": "1. อ่านออกเสียงคำศัพท์ใหม่ช้าๆ แล้วหาคำไทยที่เสียงใกล้เคียงที่สุด 1 คำ (ไม่ต้องตรงทุกตัวอักษร)\n2. นำภาพของ \"คำพ้องเสียงไทย\" มาสร้างฉากปะทะกับ \"ความหมายจริง\" ของคำศัพท์นั้น\n3. เช่น คำที่เสียงเหมือนของใกล้ตัว ให้จินตนาการสีหรือท่าทางที่ชัดและขำพอจะสะดุดตา\n4. ทดสอบเห็นคำศัพท์แล้วเรียกภาพ→ความหมายให้เร็วขึ้นจนลัดขั้นตอนภาพได้เองในสัปดาห์ที่สอง\n5. จดการออกเสียงจริงคู่ไว้ด้วยเสมอ เพื่อไม่ให้เพี้ยนสำเนียงตามคำไทย",
+    "best_for": "สายภาพและมือใหม่ที่ต้องอัดจำศัพท์ภาษาที่สาม เช่น ญี่ปุ่น จีน เกาหลี หรือศัพท์วิทยาศาสตร์ยาวๆ",
+    "limitations": "ไม่ช่วยเรื่องตัวสะกดหรือการออกเสียงให้เป๊ะ 100% ต้องฝึกฟังและเขียนจริงคู่กันภายหลัง",
+    "niche_tag_slugs": ["visual-learner", "beginner", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.3,
+      "reviewCount": 11,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.2,
+      "expertReviewCount": 1,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.7, "avgEase": 4.4 },
+        { "nicheTagSlug": "beginner", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Fluent Forever: How to Learn Any Language Fast and Never Forget It",
+        "authors": "Wyner, G.",
+        "publication_year": 2014,
+        "source_name": "Harmony Books",
+        "url": null,
+        "doi": null,
+        "notes": "อภิปรายข้อดีและข้อจำกัดของการใช้ภาพเชื่อมเสียงพ้องเทียบกับการจำภาพตรง"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000012",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Mini-Route Loci ใช้จุด 5 ตำแหน่งบนโต๊ะเรียนแทนทั้งบ้าน",
+    "summary": "ย่อเทคนิคเชิงพื้นที่ให้จิ๋วที่สุด แค่เลือกของ 5 ชิ้นบนโต๊ะอ่านหนังสือ เช่น โคมไฟ ขวดน้ำ คีย์บอร์ด สมุด กล่องดินสอ ก็วางหัวข้อเรียงสอบย่อยได้ใน 2 นาที",
+    "steps_markdown": "1. กวาดตามองโต๊ะเรียนจากซ้ายไปขวาแล้วล็อกวัตถุ 5 ชิ้นที่วางอยู่ประจำทุกวัน\n2. แปลงหัวข้อสำคัญของบทเรียนสั้นๆ 5 ข้อเป็นภาพกิริยาง่ายๆ\n3. วางภาพทีละข้อให้โต้ตอบกับวัตถุจริง เช่น ลอยอยู่บนโคมไฟ หรือไหลออกมาจากขวดน้ำ\n4. แตะตาไปตามของจริงทั้ง 5 ชิ้นตามลำดับพร้อมพูดหัวข้อออกมาให้ครบ\n5. ใช้สำหรับชุดสรุปเล็กก่อนเข้าห้องสอบ และสลับไปใช้มุมเตียงหรือระเบียงหากมีอีกวิชา",
+    "best_for": "สายภาพเวลาน้อยที่อยากใช้ตัวช่วยเชิงตำแหน่งแต่ขี้เกียจออกแบบห้องใหญ่หลายสิบจุด",
+    "limitations": "รองรับได้แค่ชุดละ 5–7 หัวข้อสั้นๆ ไม่เหมาะกับรายการขนาดใหญ่ที่ต้องใช้หลายสิบตำแหน่ง",
+    "niche_tag_slugs": ["visual-learner", "short-time", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.5,
+      "reviewCount": 7,
+      "workedCount": 6,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.6, "avgEase": 4.6 },
+        { "nicheTagSlug": "short-time", "reviewCount": 4, "workedCount": 3, "avgPracticality": 4.4, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "Micro-Loci 5 จุดสำหรับท่องหัวข้อสั้นหน้าห้องสอบ",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์การใช้งานเทคนิคการจำเชิงพื้นที่ขนาดเล็ก",
+        "url": null,
+        "doi": null,
+        "notes": "ลดกำแพงการเริ่มต้นของเทคนิคเชิงพื้นที่ให้ใช้ได้ทันทีภายใน 2 นาที"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000013",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Audio Self-Summary อัดเสียงสรุป 60 วินาทีไว้ฟังตอนเดินทาง",
+    "summary": "เปลี่ยนเวลาบนรถไฟฟ้าหรือเดินกลับบ้านให้เป็นรอบทวนเบาๆ ด้วยเสียงตัวเองสรุปหัวข้อละ 1 นาที แถมตอนอัดยังได้ฝึกจัดลำดับคำพูดไปพร้อมกัน",
+    "steps_markdown": "1. จบการอ่าน 1 บท ให้ปิดหนังสือแล้วกดบันทึกเสียงในมือถือตั้งชื่อไฟล์ตามชื่อบท\n2. เล่าใจความสำคัญ 3–5 ข้อและข้อควรระวังให้จบใน 60–90 วินาที ห้ามอ่านตามชีทตรงๆ\n3. ฟังซ้ำเฉพาะท่อนที่ติดหรือฟังแล้วไม่เคลียร์ ถ้าอัดไม่ชัดให้สรุปใหม่อีกรอบสั้นๆ\n4. ตั้งเพลย์ลิสต์เฉพาะวิชาแล้วเปิดฟังตอนเดินทางหรือล้างจานวันละ 10 นาที\n5. กดหยุดก่อนท่อนเฉลยแล้วลองพูดตามล่วงหน้าในใจเพื่อไม่ให้เป็นการฟังผ่านหู",
+    "best_for": "คนเวลาน้อยที่เดินทางทุกวันและต้องการเปลี่ยนช่วงเวลาว่างให้เป็นรอบทบทวนที่ไม่ต้องก้มมองจอ",
+    "limitations": "ถ้าเปิดฟังเฉยๆ แบบเหม่อจะจำได้น้อยมาก และไม่เหมาะกับโจทย์คำนวณหรือรูปแผนภาพที่ต้องเห็นด้วยตา",
+    "niche_tag_slugs": ["short-time", "frequent-switch", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.7,
+      "avgEase": 4.3,
+      "reviewCount": 19,
+      "workedCount": 13,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 10, "workedCount": 7, "avgPracticality": 3.9, "avgEase": 4.4 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 7, "workedCount": 5, "avgPracticality": 3.6, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การใช้ Voice Note สรุปความรู้เพื่อทวนระหว่างเดินทาง",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์การทบทวนด้วยเสียงสำหรับคนเวลาน้อย",
+        "url": null,
+        "doi": null,
+        "notes": "ได้ผลดีที่สุดเมื่อผู้ฟังหยุดเทปและตอบล่วงหน้าเป็นระยะ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000014",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Rubber Duck Recall พูดอธิบายสูตรหรือกลไกให้ตุ๊กตาข้างโต๊ะฟัง",
+    "summary": "ตั้งของเล่นหรือแก้วน้ำไว้ตรงหน้าแล้วสมมติว่าเป็นเพื่อนที่ยังไม่เข้าใจเรื่องนี้ การพูดออกเสียงบังคับให้สมองจัดโครงสร้างชัดกว่าคิดเงียบๆ ในหัว",
+    "steps_markdown": "1. วางตุ๊กตา แก้วน้ำ หรือสติกเกอร์หน้ายิ้มตรงหน้า แล้วปิดสมุดบทเรียนทั้งหมด\n2. เริ่มพูดอธิบายหัวข้อนั้นตั้งแต่ต้นจนจบเหมือนมีคนรอฟังคำตอบอย่างตั้งใจ\n3. จังหวะไหนที่พูดวน \"อืม... ประมาณว่า...\" ให้หยุดแล้วแปะโน้ตว่ายังไม่แน่นตรงนี้\n4. เปิดหนังสือเช็กเฉพาะจุดที่สะดุด จากนั้นปิดใหม่แล้วพูดท่อนนั้นซ้ำให้ลื่น\n5. ใช้เวลาเพียงรอบละ 5–7 นาทีท้ายการอ่านแต่ละหัวข้อ",
+    "best_for": "สายเรียนคนเดียวที่ไม่มีเพื่อนติวด้วย หรือคนที่คิดว่าอ่านเข้าใจแล้วแต่พอต้องอธิบายจริงกลับนึกคำไม่ออก",
+    "limitations": "ต้องหาที่เงียบหรือพูดกระซิบหากอ่านในห้องสมุด และไม่สามารถทักท้วงได้ถ้าเราเข้าใจผิดโดยไม่กลับไปเปิดเฉลย",
+    "niche_tag_slugs": ["solo-learner", "budget-friendly", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 4.4,
+      "reviewCount": 14,
+      "workedCount": 11,
+      "expertAvgPracticality": 4.1,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 9, "workedCount": 7, "avgPracticality": 4.1, "avgEase": 4.5 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.0, "avgEase": 4.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "Rubber Duck Debugging ประยุกต์สู่การทบทวนบทเรียน",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "เทคนิคการพูดอธิบายเป็นลำดับขั้นตอนในสายวิศวกรรมและการเรียน",
+        "url": null,
+        "doi": null,
+        "notes": "ช่วยจับจุดเข้าใจคลุมเครือได้เร็วกว่าการอ่านทวนในใจ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000015",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Anchor Story เขียนประโยคเชื่อมความจำระหว่าง 2 แนวคิดที่คล้ายกัน",
+    "summary": "แก้ปัญหาจำสลับคู่แฝดด้วยประโยคเปรียบเทียบ 1 ประโยคที่ยึดลักษณะเด่นสุดของแต่ละฝั่งไว้กับประสบการณ์จริงในชีวิต",
+    "steps_markdown": "1. ระบุคู่หัวข้อที่คุณมักสลับไปมาในข้อสอบ เช่น ทฤษฎี A กับทฤษฎี B หรือตัวแปร X กับ Y\n2. เลือกความต่างเพียง 1 ข้อที่แยกสองฝั่งออกจากกันได้เด็ดขาดที่สุด\n3. แต่งประโยคสั้นเชื่อมฝั่ง A เข้ากับภาพหรือเหตุการณ์ที่คุณเจอบ่อยในชีวิตจริง\n4. ทำประโยคแยกสำหรับฝั่ง B ที่ให้อารมณ์หรือสีสันตรงข้ามกันชัดๆ\n5. จดไว้บนกระดาษแผ่นเดียวแล้วทดสอบแยกโจทย์สถานการณ์สั้นๆ 4 ข้อ",
+    "best_for": "คนที่เข้าใจเนื้อหาทั้งสองฝั่งแล้วแต่พอเจอตัวเลือกหลอกในข้อสอบทีไรก็สลับนิยามทุกที",
+    "limitations": "ใช้ได้ผลต่อเมื่อเปรียบเทียบเป็นคู่ที่ชัด ถ้าเนื้อหามีหลายสิบข้อย่อยต้องเลือกคู่ที่ออกสอบบ่อยที่สุดก่อน",
+    "niche_tag_slugs": ["writer-notes", "exam-sprint", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.2,
+      "reviewCount": 9,
+      "workedCount": 8,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 1,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 4.4 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.4, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Make It Stick: The Science of Successful Learning",
+        "authors": "Brown, P. C., Roediger, H. L., & McDaniel, M. A.",
+        "publication_year": 2014,
+        "source_name": "Belknap Press of Harvard University Press",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายพลังของการเชื่อมโยงความรู้ใหม่เข้ากับสิ่งที่ผู้เรียนรู้จักอยู่แล้ว (Elaboration)"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000016",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Color-Code Cap จำกัดไฮไลต์แค่ 3 สีที่มีความหมายตายตัว",
+    "summary": "เลิกป้ายสีทั้งหน้าจนดูไม่รู้ว่าอะไรสำคัญ ด้วยกฎสีตายตัว 3 สี (แนวคิดหลัก ตัวอย่าง จุดต้องระวัง) ช่วยกวาดตาหาคำตอบได้ไวขึ้น",
+    "steps_markdown": "1. เลือกปากกาไฮไลต์แค่ 3 สีและใช้ระบบเดียวกันทุกวิชาตลอดเทอม\n2. กำหนดกติกา เช่น เหลือง=นิยาม/คำสำคัญ, เขียว=ตัวอย่างหรือสูตร, ชมพู=ข้อยกเว้น/จุดที่มักผิด\n3. อ่านให้จบย่อหน้าก่อนค่อยหยิบปากกามาขีด ห้ามขีดไประหว่างอ่านบรรทัดแรก\n4. จำกัดปริมาณการไฮไลต์ไม่เกิน 20% ของหน้ากระดาษ\n5. หลังขีดเสร็จ ให้ใช้สีชมพูทุกจุดมาแปลงเป็นคำถามทบทวนไว้ทดสอบตัวเองท้ายบท",
+    "best_for": "สายภาพและมือใหม่ที่ชอบอ่านชีทและต้องการคุมความเป็นระเบียบไม่ให้หนังสือกลายเป็นสายรุ้ง",
+    "limitations": "การไฮไลต์อย่างเดียวให้ผลต่อความจำระยะยาวต่ำมาก ต้องแปลงจุดที่ขีดเป็นการปิดตอบหรือโจทย์ร่วมด้วยเสมอ",
+    "niche_tag_slugs": ["visual-learner", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.1,
+      "avgEase": 4.8,
+      "reviewCount": 22,
+      "workedCount": 12,
+      "expertAvgPracticality": 3.2,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 12, "workedCount": 7, "avgPracticality": 3.3, "avgEase": 4.8 },
+        { "nicheTagSlug": "beginner", "reviewCount": 10, "workedCount": 6, "avgPracticality": 3.1, "avgEase": 4.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Make It Stick: The Science of Successful Learning",
+        "authors": "Brown, P. C., Roediger, H. L., & McDaniel, M. A.",
+        "publication_year": 2014,
+        "source_name": "Belknap Press of Harvard University Press",
+        "url": null,
+        "doi": null,
+        "notes": "เตือนเรื่องภาพลวงตาของความคุ้นเคยจากการอ่านซ้ำและไฮไลต์โดยไม่ทดสอบดึงความจำ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000017",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Rhythm & Rhyme แปลงกฎหรือข้อยกเว้นเป็นกลอนแปดสั้นหรือจังหวะ",
+    "summary": "ใส่สัมผัสคล้องจองหรือเคาะจังหวะ 4 คำต่อวรรคให้กับข้อยกเว้นที่จำยาก ช่วยให้ปากขยับทวนได้คล่องโดยไม่สลับตำแหน่งคำ",
+    "steps_markdown": "1. คัดรายการข้อยกเว้นหรือลำดับสั้นๆ 4–8 ข้อที่พยายามท่องธรรมดาแล้วยังตกหล่นเสมอ\n2. เรียบเรียงคำสำคัญให้มีจังหวะสั้น 3–5 พยางค์ต่อท่อนและลงท้ายเสียงคล้องกัน\n3. อ่านออกเสียงพร้อมเคาะโต๊ะตามจังหวะ 3 รอบ เพื่อยึดความจำด้านการได้ยินและการขยับปาก\n4. แต่งให้เรียบที่สุดเท่าที่จะจำได้ ไม่ต้องเสียเวลานานจนกลายเป็นแต่งบทกวี\n5. เขียนคำเต็มและเงื่อนไขการใช้งานกำกับใต้กลอนกันตอบหลุดบริบท",
+    "best_for": "นักเรียนไทยที่คุ้นกับกลอนจำไวยากรณ์ กฎหมาย หรือตารางธาตุ และคนที่จำจังหวะเพลงได้ดี",
+    "limitations": "เหมาะเฉพาะข้อเท็จจริงชุดเล็ก ถ้าใช้กับหลักการซับซ้อนอาจจำได้แต่จังหวะโดยไม่เข้าใจเหตุผลเวลาข้อสอบพลิกแพลง",
+    "niche_tag_slugs": ["frequent-switch", "budget-friendly", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.8,
+      "avgEase": 3.9,
+      "reviewCount": 16,
+      "workedCount": 11,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 8, "workedCount": 6, "avgPracticality": 4.0, "avgEase": 4.0 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 5, "workedCount": 4, "avgPracticality": 3.8, "avgEase": 3.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การใช้คำคล้องจองและจังหวะในการท่องข้อยกเว้นภาษาและวิทยาศาสตร์",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "วัฒนธรรมการติวและสื่อการสอนในห้องเรียนไทย",
+        "url": null,
+        "doi": null,
+        "notes": "ควรทวนความหมายจริงกำกับทุกครั้งเพื่อให้ประยุกต์ทำข้อสอบวิเคราะห์ได้"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000018",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Image-Mask Flashcard ปิดป้ายชื่อบนรูปแผนภาพกายวิภาคหรือแผนที่",
+    "summary": "นำโพสต์อิทหรือกล่องทึบบังป้ายคำศัพท์บนแผนภาพเดียวทีละจุด แล้วทายชื่อกับหน้าที่จากตำแหน่งภาพจริงแทนการแยกท่องเป็นตารางข้อความ",
+    "steps_markdown": "1. เลือกรูปแผนภาพสำคัญ 1 หน้า เช่น โครงสร้างเซลล์ วงจรไฟฟ้า แผนที่ หรือผังระบบ\n2. ตัดโพสต์อิทแผ่นเล็กปิดเฉพาะชื่อป้ายที่ต้องจำ (หรือวาดกล่องบังในแอปแท็บเล็ต)\n3. สุ่มเปิดดูทีละป้าย โดยต้องทายชื่อพร้อมหน้าที่สั้นๆ ให้ได้ก่อนดึงกระดาษออก\n4. ป้ายที่ทายถูกติดกัน 2 ครั้งให้ถอดกระดาษออก เหลือบังเฉพาะจุดที่ยังตอบช้าหรือสลับ\n5. ก่อนสอบ 1 วัน ปิดทุกป้ายใหม่หมดแล้วจับเวลาทวนครบทั้งแผนภาพใน 3 นาที",
+    "best_for": "สายภาพ นักศึกษาแพทย์–วิทย์–วิศวะ และนักเรียนที่ต้องจำส่วนประกอบจากแผนภาพหรือแผนที่",
+    "limitations": "ใช้ไม่ได้กับบทเรียนที่เป็นตรรกะหรือคำนิยามเชิงข้อความล้วนโดยไม่มีโครงสร้างภาพให้ยึด",
+    "niche_tag_slugs": ["visual-learner", "hands-on", "exam-sprint"],
+    "image_path": "/images/demo-memory.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.4,
+      "reviewCount": 12,
+      "workedCount": 11,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 9, "workedCount": 8, "avgPracticality": 4.9, "avgEase": 4.6 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.8, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "Image Occlusion ด้วยโพสต์อิทและไฟล์ภาพสำหรับการสอบภาคปฏิบัติ",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "แนวทางปฏิบัติในการเตรียมสอบสายวิทย์สุขภาพและวิศวกรรม",
+        "url": null,
+        "doi": null,
+        "notes": "ประหยัดเวลาสร้างการ์ดและจำตำแหน่งเชิงพื้นที่ได้แม่นกว่าการ์ดข้อความล้วน"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000019",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Contextual Sentence Swap แต่ง 3 ประโยคใช้คำศัพท์ในบริบทชีวิตจริง",
+    "summary": "แทนการคัดคำแปลซ้ำ 10 บรรทัด ให้แต่งประโยคที่ใช้คำศัพท์ใหม่ 3 สถานการณ์ที่เกี่ยวกับตัวเองจริงๆ เพื่อให้สมองล็อกวิธีใช้และอารมณ์คำ",
+    "steps_markdown": "1. เลือกคำศัพท์ใหม่ไม่เกินวันละ 5–8 คำเพื่อกันสมองล้า\n2. เปิดดูตัวอย่างการใช้จากพจนานุกรมที่เชื่อถือได้เพื่อเช็กคำบุพบทและรูปคำ\n3. เขียน 3 ประโยคที่ใช้คำนั้นจริง ได้แก่ เรื่องเรียน เรื่องงาน/งานอดิเรก และเรื่องที่เจอเมื่อวาน\n4. อ่านออกเสียงทั้ง 3 ประโยคพร้อมเว้นช่วงคิดความหมายโดยไม่แปลเป็นไทยตรงตัว\n5. เก็บประโยคที่ดีที่สุด 1 ประโยคไปทำแฟลชการ์ดแทนการจดแค่คำเดี่ยว",
+    "best_for": "ผู้เรียนภาษาที่ท่องศัพท์ได้เยอะแต่เวลาเขียนเรียงความหรือพูดจริงกลับดึงคำออกมาใช้ไม่ถูก",
+    "limitations": "ใช้เวลานานกว่าการดูแฟลชการ์ดเร็วๆ และต้องมีเครื่องมือช่วยตรวจไวยากรณ์กันจำประโยคที่แต่งผิด",
+    "niche_tag_slugs": ["writer-notes", "hands-on", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 3.5,
+      "reviewCount": 18,
+      "workedCount": 14,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 9, "workedCount": 7, "avgPracticality": 4.3, "avgEase": 3.7 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.2, "avgEase": 3.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Fluent Forever: How to Learn Any Language Fast and Never Forget It",
+        "authors": "Wyner, G.",
+        "publication_year": 2014,
+        "source_name": "Harmony Books",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการผูกคำศัพท์เข้ากับประสบการณ์ส่วนตัวและบริบทการใช้งานจริง"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000020",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Compare-Contrast Card ทำการ์ดคู่แฝดแยกความต่างคำที่สับสนบ่อย",
+    "summary": "มัดคำศัพท์หรือนิยาม 2 ตัวที่หน้าตาหรือความหมายใกล้กันมาอยู่ในการ์ดใบเดียวกัน แล้วบังคับตัวเองบอกเกณฑ์แยกความต่างให้ได้ใน 1 ประโยค",
+    "steps_markdown": "1. ทุกครั้งที่ทำแบบฝึกหัดแล้วตอบสลับกันระหว่าง A กับ B ให้จดคู่นั้นลงกระดาษรอทำการ์ด\n2. ด้านหน้าการ์ดเขียนเพียง \"ต่างกันอย่างไร: A vs B?\" ไม่แยกเป็นสองใบ\n3. ด้านหลังแบ่งครึ่งซ้าย–ขวา ระบุเงื่อนไขตัดสินที่ชัดที่สุดและตัวอย่างคนละ 1 ข้อ\n4. ทบทวนโดยลองยกตัวอย่างโจทย์ในหัวเองว่าแบบไหนควรตอบ A แบบไหนควรตอบ B\n5. เคลียร์การ์ดนี้เฉพาะเมื่อแยกถูก 3 รอบติดต่อกันต่างวัน",
+    "best_for": "นักเรียนที่ผ่านเนื้อหาหลักแล้วแต่เสียคะแนนจากข้อสอบตัวเลือกหลอกที่สลับคำคล้ายกัน",
+    "limitations": "ต้องอาศัยการทำโจทย์จริงมาก่อนถึงจะรู้ว่าตัวเองสับสนคู่ไหน ไม่ใช่การ์ดสำหรับเริ่มอ่านครั้งแรก",
+    "niche_tag_slugs": ["writer-notes", "exam-sprint", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 3.8,
+      "reviewCount": 16,
+      "workedCount": 13,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 9, "workedCount": 8, "avgPracticality": 4.4, "avgEase": 3.9 },
+        { "nicheTagSlug": "short-time", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.1, "avgEase": 3.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Small Teaching: Everyday Lessons from the Science of Learning",
+        "authors": "Lang, J. M.",
+        "publication_year": 2016,
+        "source_name": "Jossey-Bass",
+        "url": null,
+        "doi": null,
+        "notes": "แนะนำการฝึกแยกความแตกต่างระหว่างแนวคิดใกล้เคียงเพื่อเสริมความแม่นยำในการสอบ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000021",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Pre-Sleep 5-Min Recall ทบทวนการ์ดชุดยาก 5 นาทีก่อนปิดไฟนอน",
+    "summary": "ปิดจอมือถือแล้วกวาดตาดึงคำตอบการ์ดกระดาษ 8–10 ใบสุดท้ายก่อนนอน ช่วยให้สมองจัดระเบียบความจำระหว่างหลับโดยไม่มีเรื่องอื่นมาแทรก",
+    "steps_markdown": "1. เตรียมการ์ดกระดาษเฉพาะข้อที่ยังจำไม่แม่นไม่เกิน 10 ใบวางไว้ข้างหัวเตียง\n2. หลังอาบน้ำและวางมือถือห่างตัว ตั้งนาฬิกาแค่ 5 นาทีใต้ไฟหัวเตียงอุ่นๆ\n3. ทายคำตอบแต่ละใบเงียบๆ 1 รอบแล้วพลิกเช็กเฉลย โดยไม่เริ่มอ่านบทใหม่ที่ทำให้เครียด\n4. ปิดไฟนอนทันทีหลังครบชุด โดยไม่กลับไปไถโซเชียลต่อ\n5. เช้าวันรุ่งขึ้นลองดึงคำตอบชุดเดิมซ้ำอีก 2 นาทีเพื่อเช็กว่าติดอยู่จริง",
+    "best_for": "คนเวลาน้อยที่อยากเพิ่มรอบทบทวนวันละนิดแบบใช้แรงต่ำและช่วยเลิกไถจอก่อนนอนไปในตัว",
+    "limitations": "ห้ามทำกับโจทย์ยากหรือข่าวร้ายก่อนนอนเพราะจะกระตุ้นสมองจนหลับยาก และไม่ควรอ่านผ่านหน้าจอสว่างจ้า",
+    "niche_tag_slugs": ["short-time", "solo-learner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 4.4,
+      "reviewCount": 21,
+      "workedCount": 15,
+      "expertAvgPracticality": 3.9,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 11, "workedCount": 8, "avgPracticality": 4.0, "avgEase": 4.5 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 8, "workedCount": 6, "avgPracticality": 3.9, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "How We Learn: The Surprising Truth About When, Where, and Why It Happens",
+        "authors": "Carey, B.",
+        "publication_year": 2014,
+        "source_name": "Random House",
+        "url": null,
+        "doi": null,
+        "notes": "กล่าวถึงบทบาทของการนอนหลับต่อการบ่มเพาะและจัดเรียงความจำที่เพิ่งเรียนรู้"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000022",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "First-Letter Recall Hint เหลือเฉพาะพยัญชนะตัวแรกเพื่อกระตุ้นความจำ",
+    "summary": "ย่อประโยคยาวหรือคำกล่าวที่ต้องจำเป๊ะให้เหลือเพียงอักษรตัวแรกของแต่ละคำ ใช้เป็นสะพานฝึกดึงข้อความเองก่อนลบตัวใบ้ออกหมด",
+    "steps_markdown": "1. เขียนข้อความสำคัญ 1–2 บรรทัดที่ต้องจำแม่น เช่น คำจำกัดความกฎหมายหรือสูตรขั้นตอน\n2. คัดลอกอีกบรรทัดโดยคงไว้เฉพาะพยัญชนะตัวแรกของแต่ละคำและเครื่องหมายวรรคตอน\n3. ปิดบรรทัดเต็มแล้วอ่านออกเสียงจากอักษรย่อเพื่อเติมคำเต็มให้จบประโยค\n4. จุดไหนติดให้แอบดูเฉพาะคำนั้นแล้วปิดทวนซ้ำตั้งแต่ต้นประโยค\n5. เมื่อตอบลื่น 2 รอบให้ปิดบรรทัดอักษรย่อแล้วเขียนประโยคจริงบนกระดาษเปล่า",
+    "best_for": "การท่องนิยาม บทอาขยาน ลำดับขั้นตอนพูดนำเสนอ หรือประโยคเฉพาะที่ห้ามเปลี่ยนใจความ",
+    "limitations": "เน้นความจำคำต่อคำมากกว่าความเข้าใจ ถ้าต้องตอบเชิงวิเคราะห์ต้องเสริมการอธิบายด้วยภาษาตัวเอง",
+    "niche_tag_slugs": ["writer-notes", "exam-sprint", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.5,
+      "avgEase": 4.0,
+      "reviewCount": 13,
+      "workedCount": 8,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 7, "workedCount": 4, "avgPracticality": 3.6, "avgEase": 4.1 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 5, "workedCount": 3, "avgPracticality": 3.4, "avgEase": 3.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "Cue-Reduced Memorization สำหรับบทท่องจำและคำนิยาม",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "เทคนิคซ้อมจำบทพูดและการสอบบรรยาย",
+        "url": null,
+        "doi": null,
+        "notes": "เหมาะเป็นขั้นกลางระหว่างการอ่านตามต้นฉบับกับการพูดปากเปล่าทั้งหมด"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000023",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Hand-Write Redo เขียนนิยามสั้นซ้ำด้วยลายมือพร้อมพูดออกเสียงเบาๆ",
+    "summary": "ผสานทั้งการมอง การขยับมือเขียน และการได้ยินเสียงตัวเองในรอบเดียว แต่จำกัดให้เขียนจากความจำจริงไม่ใช่ลอกตาค้างจากตำรา",
+    "steps_markdown": "1. คัดเลือกเฉพาะหัวข้อสั้นหรือสูตร 5 รายการที่ยังจำไม่แม่นที่สุด\n2. อ่านทำความเข้าใจ 1 รอบแล้วพลิกตำราคว่ำหน้าลง\n3. เขียนข้อความนั้นด้วยมือช้าๆ บนกระดาษรีไซเคิลพร้อมพูดพึมพำตามสิ่งที่มือกำลังเขียน\n4. เทียบกับต้นฉบับ ใช้ปากกาแดงวงเฉพาะคำที่ตกหรือตัวเลขที่สลับ\n5. ทำซ้ำอีกแค่ 1 รอบในวันถัดไป ไม่จำเป็นต้องคัดซ้ำติดกัน 10 บรรทัด",
+    "best_for": "สายเขียน/สรุปที่คุ้นชินกับการจดกระดาษและมักเผลอพิมพ์เร็วจนไม่ทันคิดทบทวน",
+    "limitations": "ช้าและเมื่อยมือถ้าใช้กับเนื้อหาปริมาณมาก และไม่ได้ผลถ้าทำแบบคัดลอกตามตัวอักษรโดยไม่ปิดตำรา",
+    "niche_tag_slugs": ["writer-notes", "hands-on", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.4,
+      "avgEase": 4.2,
+      "reviewCount": 23,
+      "workedCount": 14,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 12, "workedCount": 8, "avgPracticality": 3.6, "avgEase": 4.3 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 9, "workedCount": 6, "avgPracticality": 3.4, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การผสานการเขียนจากความจำกับการออกเสียงเบาๆ (Production Effect)",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์การจดทบทวนสูตรและคำศัพท์ด้วยกระดาษเปล่า",
+        "url": null,
+        "doi": null,
+        "notes": "ควรปิดต้นฉบับก่อนเขียนทุกครั้งเพื่อเลี่ยงการคัดลอกอัตโนมัติ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000024",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Body Peg Mapping ผูกลำดับขั้นตอนเข้ากับส่วนร่างกายจากหัวถึงเท้า",
+    "summary": "เมื่อไม่มีเวลาสร้างห้องในหัว ให้ใช้อวัยวะตัวเองเป็นตำแหน่งวางข้อมูล 8 จุดตั้งแต่ศีรษะถึงเท้าพร้อมแตะจุดจริงช่วยกระตุ้นความจำ",
+    "steps_markdown": "1. กำหนดลำดับตำแหน่งคงที่จากล่างขึ้นบนหรือบนลงล่าง เช่น 1=เท้า, 2=เข่า, 3=กระเป๋ากางเกง, 4=เอว, 5=อก, 6=ไหล่, 7=จมูก, 8=ผม\n2. แปลงหัวข้อที่ต้องจำ 8 ข้อเป็นภาพตลกที่เกิดกับส่วนร่างกายนั้นจริงๆ\n3. ลุกขึ้นยืนแล้วเอามือแตะจุดนั้นเบาๆ พร้อมพูดหัวข้อออกมาทีละขั้น\n4. ฝึกแตะย้อนจากหัวลงเท้า 1 รอบเพื่อยืนยันว่าภาพไม่ปนกัน\n5. ในห้องสอบสามารถมองหรือแตะเบาๆ เพื่อไล่หัวข้อที่ต้องเขียนเรียงความครบไม่หล่น",
+    "best_for": "สายลงมือทำและคนที่ชอบขยับตัวระหว่างอ่านหนังสือหรือต้องซ้อมพูดลำดับประเด็นโดยไม่ถือโพย",
+    "limitations": "จำกัดจำนวนข้อไม่เกิน 8–10 จุด และถ้านำไปใช้หลายรายการในวิชาเดียวกันภาพจะเริ่มซ้อนทับกัน",
+    "niche_tag_slugs": ["hands-on", "visual-learner", "frequent-switch"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.8,
+      "avgEase": 3.9,
+      "reviewCount": 8,
+      "workedCount": 5,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.0, "avgEase": 4.1 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 3, "workedCount": 2, "avgPracticality": 3.7, "avgEase": 3.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การใช้ร่างกายเป็นตะขอจำลำดับหัวข้อนำเสนอ (Body Loci)",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "เวิร์กชอปการพูดนำเสนอและการพัฒนาความจำระยะสั้น",
+        "url": null,
+        "doi": null,
+        "notes": "เหมาะมากสำหรับซ้อมลำดับประเด็นพูด 5–8 ข้อให้ไม่ตื่นเวที"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000025",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Major System ย่อรหัสปี พ.ศ. หรือตัวเลขยาวเป็นพยัญชนะสร้างคำ",
+    "summary": "แปลงตัวเลข 0–9 เป็นเสียงพยัญชนะมาตรฐาน แล้วเติมสระเองเพื่อสร้างคำเป็นภาพ ใช้จำค่าคงที่ เลขมาตรา หรือปีประวัติศาสตร์ได้ยาวๆ",
+    "steps_markdown": "1. ท่องตารางแปลงเลข 0–9 เป็นเสียงพยัญชนะชุดเดียวแบบตายตัว เช่น ชุดเสียงอังกฤษมาตรฐานของ Major System หรือกำหนดชุดไทยที่ตัวเองถนัด\n2. แยกตัวเลขยาวออกเป็นคู่ละ 2 หลัก เช่น ปี 1969 แยกเป็น 19 กับ 69\n3. นำพยัญชนะมาเติมสระอิสระจนเกิดคำที่มองเห็นภาพชัดเจน\n4. ผูกภาพคำนั้นเข้ากับเหตุการณ์ประวัติศาสตร์หรือชื่อค่าคงที่ที่ต้องจำ\n5. ถอดรหัสกลับเป็นตัวเลขบนกระดาษทันทีเพื่อเช็กว่าไม่สลับเสียง",
+    "best_for": "สายจริงจังที่ต้องจำตัวเลขจำนวนมาก เช่น มาตรากฎหมาย ปีประวัติศาสตร์ หรือรหัสค่าคงที่ทางวิทยาศาสตร์",
+    "limitations": "ช่วงเริ่มต้นสูงและยาก ต้องใช้เวลาฝึกแปลงเลขเป็นเสียงคล่องหลายวันถึงจะเริ่มคุ้มกว่าการท่องปกติ",
+    "niche_tag_slugs": ["solo-learner", "visual-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 2.5,
+      "reviewCount": 7,
+      "workedCount": 4,
+      "expertAvgPracticality": 4.2,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 5, "workedCount": 3, "avgPracticality": 4.1, "avgEase": 2.6 },
+        { "nicheTagSlug": "visual-learner", "reviewCount": 3, "workedCount": 2, "avgPracticality": 4.0, "avgEase": 2.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Moonwalking with Einstein: The Art and Science of Remembering Everything",
+        "authors": "Foer, J.",
+        "publication_year": 2011,
+        "source_name": "Penguin Press",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายประวัติและวิธีใช้ Phonetic/Major System ในการจำเลขยาวหลายสิบหลัก"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000026",
+    "category_slug": "education",
+    "topic_slug": "memorization-methods",
+    "title": "Sticky-Note Door Check แปะศัพท์ 3 คำที่ลืมบ่อยไว้จุดเปิดประตูทุกวัน",
+    "summary": "คัดแค่ 3 สูตรหรือ 3 คำศัพท์ตัวแสบที่สุดไปแปะประตูห้องหรือขอบจอ กฎเหล็กคือต้องตอบความหมายออกเสียงก่อนเปิดประตูผ่านไป",
+    "steps_markdown": "1. คัดเฉพาะข้อมูลที่สอบย่อยผิดซ้ำเกิน 2 รอบ จำนวนสูงสุดแค่ 3 แผ่นต่อจุด\n2. เขียนคำถามหรือคำศัพท์ตัวโตๆ ด้านหน้า ส่วนคำเฉลยเขียนตัวเล็กคว่ำไว้ด้านหลังแผ่น\n3. แปะระดับสายตาข้างลูกบิดประตูห้องน้ำหรือประตูทางออกห้องนอน\n4. ทุกครั้งที่จะจับลูกบิด ต้องหยุดตอบ 10 วินาทีก่อนแล้วค่อยพลิกตรวจเมื่อไม่มั่นใจ\n5. พอตอบถูกคล่อง 3 วันติด ให้ดึงลงใส่กล่องเก็บแล้วเอาตัวใหม่ที่ยังพลาดมาแทนที่",
+    "best_for": "คนขี้เกียจเปิดหนังสือและสายเวลาน้อยที่อยากจัดการจุดอ่อนตัวร้ายทีละเล็กทีละน้อย",
+    "limitations": "จำกัดปริมาณได้น้อยมาก และถ้าแปะเยอะเกิน 5 แผ่นสมองจะชินตาและมองข้ามเหมือนวอลเปเปอร์",
+    "niche_tag_slugs": ["short-time", "frequent-switch", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.2,
+      "avgEase": 4.7,
+      "reviewCount": 20,
+      "workedCount": 12,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 10, "workedCount": 6, "avgPracticality": 3.4, "avgEase": 4.8 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 9, "workedCount": 5, "avgPracticality": 3.2, "avgEase": 4.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Atomic Habits",
+        "authors": "Clear, J.",
+        "publication_year": 2018,
+        "source_name": "Avery",
+        "url": null,
+        "doi": null,
+        "notes": "ประยุกต์หลักการออกแบบตัวกระตุ้นในสภาพแวดล้อมให้เห็นชัดและเริ่มง่าย"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000027",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Cornell Notes แบ่งหน้าจด 3 ช่องพร้อมคำถามทบทวนฝั่งซ้าย",
+    "summary": "แบ่งกระดาษเป็นพื้นที่จดหลัก ช่องคำถามสั้นซ้ายมือ และช่องสรุป 2 บรรทัดล่างสุด เพื่อเปลี่ยนสมุดจดเลกเชอร์ให้กลายเป็นชุดทดสอบตัวเองทันที",
+    "steps_markdown": "1. ตีเส้นแบ่งหน้ากระดาษเป็น 3 ส่วน: คอลัมน์ซ้ายแคบ 6 ซม. (Cue/คำถาม) คอลัมน์ขวา (โน้ตหลัก) และแถบล่าง 5 ซม. (สรุป)\n2. ระหว่างฟังบรรยายหรืออ่านหนังสือ ให้จดใจความสำคัญและลูกศรเชื่อมในคอลัมน์ขวาเท่านั้น\n3. ภายใน 24 ชั่วโมงหลังจด เขียนคำถามที่ข้อสอบน่าจะถามและคีย์เวิร์ดลงคอลัมน์ซ้าย\n4. สรุปสาระทั้งหน้าด้วยประโยคของตัวเอง 2–3 บรรทัดไว้ในแถบล่าง\n5. เวลาก่อนสอบ ให้พับปิดคอลัมน์ขวาแล้วลองตอบคำถามจากคอลัมน์ซ้ายออกเสียงทีละข้อ",
+    "best_for": "นักเรียนและนักศึกษาที่จดโน้ตยาวเป็นพืดแต่พอถึงช่วงสอบกลับหยิบมาอ่านทบทวนไม่รู้เรื่อง",
+    "limitations": "ต้องใช้เวลาเติมคอลัมน์ซ้ายหลังเลิกเรียน หากจดเฉพาะฝั่งขวาแล้วทิ้งไว้ก็จะได้แค่โน้ตธรรมดา",
+    "niche_tag_slugs": ["writer-notes", "solo-learner", "budget-friendly"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.5,
+      "avgEase": 4.1,
+      "reviewCount": 52,
+      "workedCount": 45,
+      "expertAvgPracticality": 4.6,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 26, "workedCount": 23, "avgPracticality": 4.7, "avgEase": 4.2 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 18, "workedCount": 16, "avgPracticality": 4.5, "avgEase": 4.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "How to Study in College",
+        "authors": "Pauk, W.",
+        "publication_year": 1962,
+        "source_name": "Houghton Mifflin",
+        "url": null,
+        "doi": null,
+        "notes": "ต้นฉบับโครงสร้างการจดบันทึกแบบ Cornell ที่เปลี่ยนโน้ตให้พร้อมทบทวนแบบถาม–ตอบ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000028",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Blurting Method ปิดหนังสือแล้วเขียนทุกอย่างที่จำได้ลงกระดาษเปล่า",
+    "summary": "บังคับตัวเองเทความรู้ทั้งบทลงกระดาษขาวแบบจับเวลา แล้วใช้ปากกาอีกสีเติมจุดที่ตกหล่นเพื่อเห็นช่องโหว่ชัดใน 10 นาที",
+    "steps_markdown": "1. เขียนชื่อบทเรียนไว้กลางบนของกระดาษเปล่า ปิดหนังสือและโน้ตทุกแผ่นเก็บให้พ้นสายตา\n2. ตั้งเวลา 5–10 นาทีแล้วเขียนหรือวาดผังทุกหัวข้อ สูตร และรายละเอียดที่ยังจำได้ออกมาให้หมด\n3. หมดเวลาแล้วเปิดตำราเทียบ ใช้ปากกาสีแดงหรือเขียวเติมจุดที่ลืมและแก้จุดที่เขียนผิด\n4. วงกลม 3 จุดแดงใหญ่ที่สุดแล้วเน้นอ่านทบทวนเฉพาะจุดเหล่านั้นในรอบถัดไป\n5. เว้น 2 วันค่อยทำกระดาษเปล่าใบใหม่แล้วเปรียบเทียบว่าหมึกสีแดงลดลงกี่เปอร์เซ็นต์",
+    "best_for": "สายสอบเร่งด่วนที่อยากรู้ภายใน 10 นาทีว่าตัวเองจำบทไหนได้จริงหรือแค่คุ้นตาเวลาเปิดหนังสือ",
+    "limitations": "ช่วงแรกจะรู้สึกท้อเพราะเห็นจุดว่างเยอะ และต้องมีหนังสือหรือสรุปที่เชื่อถือได้ไว้ตรวจแก้ความถูกต้อง",
+    "niche_tag_slugs": ["exam-sprint", "writer-notes", "solo-learner"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.3,
+      "reviewCount": 49,
+      "workedCount": 44,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 24, "workedCount": 22, "avgPracticality": 4.9, "avgEase": 4.4 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 19, "workedCount": 17, "avgPracticality": 4.8, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Make It Stick: The Science of Successful Learning",
+        "authors": "Brown, P. C., Roediger, H. L., & McDaniel, M. A.",
+        "publication_year": 2014,
+        "source_name": "Belknap Press of Harvard University Press",
+        "url": null,
+        "doi": null,
+        "notes": "ยืนยันประสิทธิผลของการฝึกดึงความรู้แบบเปิดเปล่า (Free Recall) เทียบกับการอ่านทวน"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000029",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Interleaving Practice สลับทำโจทย์ต่างบทปนกันแทนทำซ้ำบทเดียว",
+    "summary": "หยุดทำโจทย์แบบเดิมรวดเดียว 20 ข้อ แล้วคละโจทย์จาก 3–4 บทเข้าด้วยกัน เพื่อฝึกทักษะที่ข้อสอบจริงวัดคือ \"การเลือกใช้สูตรให้ถูกเรื่อง\"",
+    "steps_markdown": "1. หลังเรียนจบพื้นฐาน 2–3 บท ให้สุ่มดึงโจทย์บทละ 3–4 ข้อมาปนเรียงลำดับกันใหม่\n2. ก่อนลงมือคำนวณทุกข้อ ให้หยุดเขียนไว้ 1 บรรทัดว่า \"โจทย์นี้มาจากบทไหนและใช้หลักอะไร\"\n3. ลงมือทำจนจบทีละข้อโดยไม่เปิดดูตัวอย่างหัวบท\n4. เมื่อตรวจเฉลย ให้แยกว่าผิดตรง \"เลือกวิธีผิด\" หรือผิดตรง \"คิดเลข/ลงขั้นตอนพลาด\"\n5. เริ่มจากการคละเบาๆ 2 บทก่อน แล้วค่อยขยายเป็นคละครบทุกบทสัปดาห์ก่อนสอบ",
+    "best_for": "วิชาคำนวณ ฟิสิกส์ สถิติ เคมี หรือกฎหมาย ที่โจทย์จริงไม่เขียนป้ายบอกหัวบทไว้ข้างหน้า",
+    "limitations": "ตอนซ้อมจะรู้สึกยากกว่าและทำถูกน้อยกว่าการทำซ้ำบทเดียว จึงมักทำให้มือใหม่ท้อใจหากไม่เข้าใจพื้นฐานมาก่อน",
+    "niche_tag_slugs": ["hands-on", "exam-sprint", "frequent-switch"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 3.4,
+      "reviewCount": 37,
+      "workedCount": 32,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 6,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 18, "workedCount": 16, "avgPracticality": 4.8, "avgEase": 3.6 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 15, "workedCount": 13, "avgPracticality": 4.7, "avgEase": 3.3 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Make It Stick: The Science of Successful Learning",
+        "authors": "Brown, P. C., Roediger, H. L., & McDaniel, M. A.",
+        "publication_year": 2014,
+        "source_name": "Belknap Press of Harvard University Press",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายเหตุผลที่การฝึกแบบสลับประเภทช่วยเพิ่มความแม่นยำในการคัดเลือกวิธีแก้โจทย์"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000030",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "SQ3R อ่านแบบตั้งคำถามก่อนไล่เนื้อหาตั้งแต่ต้นจนจบ",
+    "summary": "เปลี่ยนการอ่านตำราหนาๆ แบบง่วงนอนเป็น 5 ขั้นตอน (สำรวจ ตั้งคำถาม อ่าน เล่าซ้ำ ทวน) ช่วยจับโครงสร้างใหญ่ได้โดยไม่อ่านวนซ้ำบรรทัด",
+    "steps_markdown": "1. Survey (สำรวจ): กวาดตาดูชื่อบท หัวข้อย่อย ตาราง ภาพ และคำถามท้ายบทภายใน 3 นาที\n2. Question (ตั้งคำถาม): แปลงหัวข้อย่อยแต่ละอันให้เป็นคำถาม \"ใคร/อะไร/อย่างไร/ทำไม\"\n3. Read (อ่าน): อ่านเนื้อหาทีละหัวข้อเพื่อตามหาคำตอบของคำถามที่ตั้งไว้\n4. Recite (เล่าซ้ำ): จบหนึ่งหัวข้อให้ปิดหน้ากระดาษแล้วพูดคำตอบสั้นๆ ด้วยคำของตัวเอง\n5. Review (ทวน): อ่านจบทั้งบทแล้วไล่เช็กคำถามทุกข้ออีกครั้งโดยยังไม่เปิดเฉลย",
+    "best_for": "การอ่านตำราวิชาการยาวๆ บทความวิจัย หรือเตรียมสอบวิชามนุษยศาสตร์และสังคมศาสตร์ที่เนื้อหาแน่น",
+    "limitations": "ขั้นตอนเยอะเกินไปสำหรับเอกสารสั้น 1–2 หน้า และต้องอดทนไม่ข้ามขั้น Recite เพื่อให้ได้ผลจริง",
+    "niche_tag_slugs": ["solo-learner", "beginner", "writer-notes"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 3.7,
+      "reviewCount": 33,
+      "workedCount": 26,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "solo-learner", "reviewCount": 16, "workedCount": 13, "avgPracticality": 4.3, "avgEase": 3.8 },
+        { "nicheTagSlug": "beginner", "reviewCount": 12, "workedCount": 10, "avgPracticality": 4.2, "avgEase": 3.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Effective Study",
+        "authors": "Robinson, F. P.",
+        "publication_year": 1946,
+        "source_name": "Harper & Brothers",
+        "url": null,
+        "doi": null,
+        "notes": "หนังสือต้นฉบับที่วางกรอบระบบอ่านตำรา SQ3R สำหรับนักศึกษา"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000031",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Past-Paper Reverse Analysis แกะข้อสอบเก่าสร้างเช็กลิสต์หัวข้อออกบ่อย",
+    "summary": "เริ่มอ่านจากข้อสอบเก่าย้อนหลัง 3–5 ปีเพื่อจัดทำตารางความถี่ว่าหัวข้อไหนออกซ้ำและออกระดับลึกแค่ไหน ช่วยจัดสรรเวลาอ่านได้คุ้มที่สุด",
+    "steps_markdown": "1. รวบรวมข้อสอบเก่าหรือแนวข้อสอบทางการย้อนหลัง 3–5 ชุด (ไม่ใช้เพื่อท่องจำเฉลย)\n2. ขีดทำเครื่องหมายในตารางว่าข้อสอบแต่ละข้อถามหัวข้อจากบทไหนและเป็นรูปแบบไหน (จำ วิเคราะห์ คำนวณ)\n3. จัดอันดับหัวข้อออกบ่อย 3 อันดับแรกเป็นกลุ่มอ่านก่อนและฝึกโจทย์หนักที่สุด\n4. สังเกตรูปแบบคำถามที่อาจารย์ชอบใช้ เช่น เปรียบเทียบข้อยกเว้น หรือให้ยกกรณีศึกษา\n5. เก็บข้อสอบ 1 ชุดล่าสุดไว้ทำจำลองสอบจริงท้ายสุดโดยห้ามแอบดูมาก่อน",
+    "best_for": "สายสอบเร่งด่วนที่มีเวลาน้อยกว่า 2 สัปดาห์และต้องเลือกทุ่มเวลาให้ถูกบทมากที่สุด",
+    "limitations": "เสี่ยงพังถ้าหลักสูตรหรือผู้ออกข้อสอบเปลี่ยนแนวในปีนั้น จึงควรอ่านพื้นฐานบทอื่นกันเหนียวไว้ด้วย",
+    "niche_tag_slugs": ["exam-sprint", "short-time", "hands-on"],
+    "image_path": "/images/hero-desk.jpg",
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.4,
+      "reviewCount": 62,
+      "workedCount": 56,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 31, "workedCount": 29, "avgPracticality": 4.9, "avgEase": 4.5 },
+        { "nicheTagSlug": "short-time", "reviewCount": 22, "workedCount": 20, "avgPracticality": 4.8, "avgEase": 4.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การจัดตารางความถี่ข้อสอบย้อนหลังสำหรับวางแผนทบทวนสอบ",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "แนวปฏิบัติทั่วไปในการเตรียมสอบมาตรฐานและสอบมหาวิทยาลัย",
+        "url": null,
+        "doi": null,
+        "notes": "ควรใช้เพื่อระบุลำดับความสำคัญและรูปแบบการถาม ไม่ใช่การเก็งคำตอบตรงตัว"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000032",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Error Log Journal สมุดบันทึกจุดพลาดแยกประเภทสาเหตุทุกครั้งที่ทำโจทย์",
+    "summary": "หยุดทำโจทย์ผิดแล้วผ่านเลยไป ด้วยการจดสั้นๆ ลง 4 ช่อง (โจทย์พลาดอะไร ทำไมถึงพลาด วิธีที่ถูก กฎกันซ้ำ) ก่อนสอบอ่านแค่สมุดเล่มนี้คะแนนพุ่ง",
+    "steps_markdown": "1. เปิดสมุดหรือตาราง 4 คอลัมน์: หัวข้อ/เลขข้อ, สาเหตุที่พลาด, แนวคิดที่ถูก, วิธีตรวจเช็กกันซ้ำ\n2. แยกป้ายสาเหตุให้ชัด เช่น อ่านโจทย์ตก, ลืมสูตร, สับสนนิยาม, คำนวณผิด หรือเวลาไม่พอ\n3. เขียนคำอธิบายสั้นไม่เกิน 2 บรรทัดต่อข้อ และห้ามลอกโจทย์ทั้งหน้าให้เสียเวลา\n4. สุดสัปดาห์ให้เปิดเช็กว่าป้ายสาเหตุไหนโผล่บ่อยที่สุดแล้วแก้เฉพาะต้นเหตุนั้น\n5. ก่อนวันสอบ 2 วัน ให้ปิดเฉลยแล้วนำเฉพาะข้อที่เคยพลาดมาทำซ้ำอีกครั้ง",
+    "best_for": "สายลงมือทำที่ฝึกโจทย์เยอะแต่คะแนนนิ่ง เพราะมักเผลอพลาดเรื่องเดิมซ้ำๆ โดยไม่รู้ตัว",
+    "limitations": "ต้องอาศัยความสม่ำเสมอจดทันทีหลังตรวจเฉลย หากปล่อยกองไว้ทีละหลายสิบข้อจะขี้เกียจตามเก็บ",
+    "niche_tag_slugs": ["hands-on", "writer-notes", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 3.9,
+      "reviewCount": 38,
+      "workedCount": 34,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 19, "workedCount": 17, "avgPracticality": 4.8, "avgEase": 4.0 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 15, "workedCount": 14, "avgPracticality": 4.7, "avgEase": 3.9 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Peak: Secrets from the New Science of Expertise",
+        "authors": "Ericsson, A., & Pool, R.",
+        "publication_year": 2016,
+        "source_name": "Houghton Mifflin Harcourt",
+        "url": null,
+        "doi": null,
+        "notes": "สอดคล้องกับหลัก Deliberate Practice ที่เจาะจงแก้ไขข้อผิดพลาดซ้ำๆ ด้วยข้อมูลย้อนกลับ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000033",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Pre-Testing ทำแบบทดสอบก่อนเริ่มอ่านเพื่อตั้งเสาอากาศให้สมอง",
+    "summary": "ลองทำข้อสอบท้ายบทก่อนเปิดอ่านเนื้อหาจริงแม้จะเดาผิดเกือบหมด สมองที่รู้ล่วงหน้าว่าไม่รู้อะไรจะจับประเด็นตอนอ่านได้แม่นขึ้นชัดเจน",
+    "steps_markdown": "1. ก่อนเปิดอ่านบทใหม่ ให้พลิกไปดูคำถามท้ายบทหรือหาโจทย์สั้น 5–8 ข้อมาก่อน\n2. ลองเขียนคำตอบจากสัญชาตญาณหรือความรู้เดิมทั้งหมดภายใน 5 นาทีโดยไม่แอบเปิดดู\n3. เฉลยอย่างเดียวแค่ว่าข้อไหนผิดหรือยังเดาไม่ถูก โดยยังไม่จำเป็นต้องท่องเฉลยละเอียด\n4. เริ่มอ่านเนื้อหาหลักตามปกติ พร้อมวงข้อความทันทีที่เจอคำตอบของข้อที่เดาพลาด\n5. จบบทแล้วกลับมาทำชุดเดิมอีกครั้งเพื่อวัดว่าเข้าใจถูกขึ้นจริงแค่ไหน",
+    "best_for": "คนที่อ่านหนังสือแล้วสมาธิหลุดง่ายและชอบอ่านเรื่อยๆ จนไม่รู้ว่าข้อสอบต้องการวัดอะไร",
+    "limitations": "ต้องทำใจให้ยอมรับการตอบผิดตอนเริ่มได้ เพราะหลายคนรู้สึกหงุดหงิดหรือเสียความมั่นใจเร็วถ้าเดาพลาดหมด",
+    "niche_tag_slugs": ["short-time", "solo-learner", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 4.1,
+      "reviewCount": 11,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 6, "workedCount": 6, "avgPracticality": 4.8, "avgEase": 4.2 },
+        { "nicheTagSlug": "short-time", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Small Teaching: Everyday Lessons from the Science of Learning",
+        "authors": "Lang, J. M.",
+        "publication_year": 2016,
+        "source_name": "Jossey-Bass",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายประโยชน์ของการทำนายคำตอบก่อนเรียนเพื่อเปิดสมองรับรายละเอียดสำคัญ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000034",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Timed Exam Simulation จำลองจับเวลาทำข้อสอบจริงแบบไม่เปิดชีท",
+    "summary": "ซ้อมทั้งความเร็ว การจัดการความเครียด และลำดับการข้ามข้อ โดยจำลองเงื่อนไขเหมือนห้องสอบจริงทุกอย่างตั้งแต่จับเวลาถึงปิดมือถือ",
+    "steps_markdown": "1. เตรียมข้อสอบเต็มชุดพร้อมกระดาษทดและเครื่องเขียนที่อนุญาตในห้องสอบจริงเท่านั้น\n2. ตั้งเวลานับถอยหลังตามเกณฑ์สอบจริง (เช่น 90 นาที) ปิดแจ้งเตือนและวางหนังสือไว้อีกมุมห้อง\n3. ซ้อมกฎการข้ามข้อ เช่น ติดข้อใดเกิน 2 นาทีให้วงดาวแล้วข้ามไปเก็บข้ออื่นก่อน\n4. หมดเวลาให้หยุดเขียนทันที แล้วค่อยตรวจคำตอบด้วยปากกาแดงเพื่อเห็นคะแนนจริงภายใต้แรงกดดัน\n5. จดข้อที่ทำไม่ทันแยกออกจากข้อที่ทำผิด เพื่อปรับแผนแบ่งเวลาในสนามจริง",
+    "best_for": "ผู้เตรียมสอบแข่งขัน สอบปลายภาค หรือข้อสอบจำกัดเวลาแน่นๆ ที่มักตื่นเต้นจนทำข้อท้ายๆ ไม่ทัน",
+    "limitations": "ใช้พลังงานสูงและไม่ควรทำทุกวันติดกัน ควรทำสัปดาห์ละ 1–2 ครั้งเมื่ออ่านเนื้อหาพื้นฐานไปแล้วอย่างน้อย 70%",
+    "niche_tag_slugs": ["exam-sprint", "hands-on", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 3.8,
+      "reviewCount": 46,
+      "workedCount": 41,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 5,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 25, "workedCount": 23, "avgPracticality": 4.9, "avgEase": 3.9 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.7, "avgEase": 3.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "Ultralearning: Master Hard Skills, Outsmart the Competition, and Accelerate Your Career",
+        "authors": "Young, S.",
+        "publication_year": 2019,
+        "source_name": "Harper Business",
+        "url": null,
+        "doi": null,
+        "notes": "สอดคล้องกับหลัก Directness ที่ฝึกให้ใกล้เคียงสถานการณ์ทดสอบจริงที่สุด"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000035",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "PQ4R เพิ่มขั้น Reflect เชื่อมเนื้อหาเข้ากับสิ่งที่รู้อยู่ก่อน",
+    "summary": "ต่อยอดจาก SQ3R ด้วยการบังคับตัวเองหยุด \"ใคร่ครวญ\" กลางทางว่าเรื่องนี้ขัดหรือเสริมกับความรู้บทก่อนหน้าอย่างไร ช่วยตอบข้อสอบวิเคราะห์ได้ดีขึ้น",
+    "steps_markdown": "1. Preview & Question: กวาดดูหัวข้อย่อยและจดคำถามสั้นๆ 3–5 ข้อประจำบท\n2. Read: อ่านหาคำตอบโดยไม่เพ่งจำทีละประโยค\n3. Reflect (ใคร่ครวญ): หยุดเขียน 2 บรรทัดเชื่อมเรื่องนี้เข้ากับข่าว ตัวอย่างจริง หรือบทเก่าที่เคยเรียน\n4. Recite: ปิดตำราแล้วตอบคำถามที่ตั้งไว้พร้อมยกตัวอย่างจากขั้น Reflect\n5. Review: ปิดท้ายด้วยการกวาดอ่านเฉพาะข้อสรุปและคำถามที่ตัวเองตอบติด",
+    "best_for": "นักศึกษามหาวิทยาลัยที่เจอข้อสอบอัตนัย วิเคราะห์กรณีศึกษา หรือต้องสังเคราะห์ความรู้ข้ามบท",
+    "limitations": "กินเวลานานที่สุดในกลุ่มวิธีอ่านตำรา จึงควรเลือกใช้เฉพาะบทแกนหลักที่มีน้ำหนักคะแนนสูง",
+    "niche_tag_slugs": ["writer-notes", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.9,
+      "avgEase": 3.3,
+      "reviewCount": 14,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.1,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 8, "workedCount": 6, "avgPracticality": 4.1, "avgEase": 3.5 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 6, "workedCount": 4, "avgPracticality": 3.8, "avgEase": 3.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "How to Read a Book",
+        "authors": "Adler, M. J., & Van Doren, C.",
+        "publication_year": 1972,
+        "source_name": "Touchstone",
+        "url": null,
+        "doi": null,
+        "notes": "ขยายแนวคิดการอ่านเชิงวิเคราะห์และการตั้งคำถามเชื่อมโยงระหว่างผู้เขียนกับความรู้เดิม"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000036",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Mind Map Branching แตกกิ่งภาพรวมบทเรียนจากแกนกลางก่อนลงลึก",
+    "summary": "วางกระดาษแนวนอนแล้วแตกแขนงจากชื่อบทตรงกลางเป็น 4–6 กิ่งหลัก ช่วยให้เห็นสัดส่วนและตำแหน่งของทุกรายละเอียดได้ก่อนเข้าห้องสอบ",
+    "steps_markdown": "1. วางกระดาษ A4 แนวนอน เขียนชื่อบทเรียนไว้ตรงกลางในวงกลมเล็ก\n2. แตกกิ่งใหญ่ตามหัวข้อหลักของบทด้วยคำสำคัญ 1–2 คำต่อกิ่ง ไม่เขียนเป็นประโยคยาว\n3. เติมกิ่งย่อยเฉพาะจุดสำคัญหรือตัวเชื่อมที่ข้อสอบมักถาม\n4. ใช้เส้นประเชื่อมข้ามกิ่งเมื่อพบความสัมพันธ์ระหว่างสองหัวข้อที่อยู่คนละมุมหน้า\n5. ก่อนสอบ 1 วัน ลองวาดเฉพาะโครงกิ่งหลักจากความจำลงกระดาษเปล่าเพื่อเช็กว่าไม่ลืมหมวดใด",
+    "best_for": "สายภาพที่ชอบเห็นโครงสร้างความเชื่อมโยงทั้งบทก่อนจำรายละเอียดและวิชาที่มีหมวดหมู่ชัดเจน",
+    "limitations": "เสียเวลาง่ายถ้ามัวแต่งสีวาดรูป และมักเก็บรายละเอียดสูตรหรือข้อยกเว้นซับซ้อนได้ไม่ครบเท่าโน้ตแบบอื่น",
+    "niche_tag_slugs": ["visual-learner", "beginner", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.8,
+      "avgEase": 4.1,
+      "reviewCount": 26,
+      "workedCount": 19,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 15, "workedCount": 12, "avgPracticality": 4.1, "avgEase": 4.3 },
+        { "nicheTagSlug": "beginner", "reviewCount": 10, "workedCount": 7, "avgPracticality": 3.7, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "The Mind Map Book",
+        "authors": "Buzan, T., & Buzan, B.",
+        "publication_year": 1993,
+        "source_name": "BBC Books",
+        "url": null,
+        "doi": null,
+        "notes": "อธิบายหลักการแตกกิ่งด้วยคำสำคัญเพื่อสรุปภาพรวมแบบไม่เรียงเป็นย่อหน้า"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000037",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "3-Pass Speed Reading อ่าน 3 รอบจากโครงใหญ่ถึงรายละเอียดสำคัญ",
+    "summary": "แทนที่จะติดหล่มที่หน้าแรกตั้งแต่เปิดหนังสือ ให้สแกนโครงรอบแรก อ่านจับใจความรอบสอง และเจาะเฉพาะจุดยาก/สูตรรอบสาม",
+    "steps_markdown": "1. รอบที่ 1 (5 นาที): อ่านเฉพาะชื่อบท หัวข้อย่อย ประโยคแรกของแต่ละย่อหน้า ตาราง และบทสรุปท้ายบท\n2. รอบที่ 2 (15–20 นาที): อ่านต่อเนื่องทั้งบทโดยข้ามการพิสูจน์ยาวหรือศัพท์ยากที่ไม่ทำให้เสียใจความหลัก แล้วจดเครื่องหมายคำถามไว้\n3. รอบที่ 3 (15 นาที): กลับไปเจาะลึกเฉพาะย่อหน้าที่ติดเครื่องหมายคำถาม พิสูจน์สูตร และจุดที่ออกข้อสอบบ่อย\n4. ปิดเล่มหลังจบรอบ 3 แล้วเขียนสรุปแก่น 3 ข้อจากความจำ\n5. ใช้จับเวลาแยกแต่ละรอบเพื่อป้องกันไม่ให้รอบแรกยาวเกินไป",
+    "best_for": "นักศึกษาและคนทำงานที่ต้องอ่านเปเปอร์วิจัย รายงานหนาๆ หรือสไลด์จำนวนมากในเวลาจำกัด",
+    "limitations": "ไม่เหมาะกับโจทย์คำนวณทีละบรรทัดหรือกฎหมายทุกตัวอักษรที่ห้ามข้ามข้อยกเว้นในประโยคกลาง",
+    "niche_tag_slugs": ["short-time", "frequent-switch", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.6,
+      "avgEase": 3.9,
+      "reviewCount": 12,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.5,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "short-time", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.7, "avgEase": 4.0 },
+        { "nicheTagSlug": "frequent-switch", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.5, "avgEase": 3.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "article",
+        "title": "How to Read a Paper (Three-Pass Approach)",
+        "authors": "Keshav, S.",
+        "publication_year": 2007,
+        "source_name": "ACM SIGCOMM Computer Communication Review",
+        "url": null,
+        "doi": null,
+        "notes": "กรอบการอ่าน 3 รอบที่ได้รับความนิยมสูงในการทบทวนบทความวิชาการให้ประหยัดเวลา"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000038",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Formula Derivation Card การ์ดพิสูจน์ที่มาสูตรสั้นกันลืมตอนตื่นสนาม",
+    "summary": "หยุดท่องสูตรเป็นตัวอักษรเปล่าๆ ด้วยการ์ด 1 ใบต่อ 1 สูตรหลักที่เขียนแค่ \"จุดตั้งต้น 2 บรรทัด → เงื่อนไขที่ใช้ได้ → หน่วย\"",
+    "steps_markdown": "1. คัดเฉพาะสูตรแม่บทที่ออกบ่อยและมีสูตรลูกแตกแขนงเยอะ\n2. ด้านหน้าเขียนชื่อสถานการณ์และคำถามว่า \"เริ่มตั้งต้นจากสมการใด\"\n3. ด้านหลังเขียนเฉพาะเส้นทางพิสูจน์สั้น 3–4 บรรทัด พร้อมระบุข้อจำกัด (เช่น ใช้ได้เฉพาะความเร่งคงที่)\n4. เพิ่มหน่วยของตัวแปรสำคัญกำกับท้ายบรรทัดเพื่อกันสลับหน่วยในห้องสอบ\n5. ฝึกไล่เขียนที่มาเองบนกระดาษทด 1 ครั้งต่อสัปดาห์แทนการท่องจำแบบตาเปล่า",
+    "best_for": "สายฟิสิกส์ คณิตศาสตร์ วิศวกรรม สถิติ และการเงิน ที่ชอบลืมเครื่องหมายบวกลบตอนตื่นเต้น",
+    "limitations": "เสียเวลาถ้าพิสูจน์สูตรที่ยาวมากระดับงานวิจัย และควรรู้ว่าข้อสอบเน้นประยุกต์สูตรไหนจึงค่อยทำ",
+    "niche_tag_slugs": ["hands-on", "writer-notes", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.7,
+      "avgEase": 3.7,
+      "reviewCount": 9,
+      "workedCount": 8,
+      "expertAvgPracticality": 4.8,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 5, "workedCount": 5, "avgPracticality": 4.9, "avgEase": 3.9 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.7, "avgEase": 3.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "A Mind for Numbers: How to Excel at Math and Science",
+        "authors": "Oakley, B.",
+        "publication_year": 2014,
+        "source_name": "TarcherPerigee",
+        "url": null,
+        "doi": null,
+        "notes": "ย้ำความสำคัญของการเข้าใจที่มาและเงื่อนไขการใช้งานของสูตรมากกว่าการท่องสัญลักษณ์เปล่า"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000039",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Concept Comparison Matrix ตารางเปรียบเทียบหัวข้อคล้ายกันในหน้าเดียว",
+    "summary": "ตีตารางให้คอลัมน์เป็นหัวข้อที่คล้ายกัน 3–5 เรื่อง และแถวเป็นเกณฑ์เดียวกันทุกเรื่อง เห็นความต่างและช่องว่างที่มักโดนหลอกทันที",
+    "steps_markdown": "1. รวบรวมเรื่องที่มักถูกเอามาเปรียบเทียบในข้อสอบ 3–5 รายการตั้งเป็นหัวคอลัมน์\n2. กำหนดแถวเป็นมิติเดียวกันทั้งหมด เช่น นิยามสั้น ข้อดี ข้อจำกัด เงื่อนไขใช้จริง ตัวอย่าง\n3. เขียนข้อมูลแต่ละช่องไม่เกิน 8–12 คำเพื่อบังคับตัวเองกลั่นเฉพาะจุดเด่น\n4. ปริ้นหรือวาดโครงตารางเปล่าไว้ 1 ใบ แล้วก่อนสอบลองกรอกทุกช่องด้วยตัวเองโดยปิดเฉลย\n5. ไฮไลต์ช่องที่กรอกผิดหรือสลับแถวเป็นจุดต้องทวนซ้ำรอบสุดท้าย",
+    "best_for": "วิชาที่มีทฤษฎีคู่ขนาน ยุคสมัย กฎหมายเปรียบเทียบ อัลกอริทึม หรือชนิดโรคหลายกลุ่มที่คล้ายกัน",
+    "limitations": "ไม่เหมาะกับเนื้อหาที่เป็นขั้นตอนเส้นตรงต่อเนื่องเพียงเรื่องเดียว และควรคุมไม่ให้เกิน 5 คอลัมน์ในหนึ่งหน้า",
+    "niche_tag_slugs": ["visual-learner", "writer-notes", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.8,
+      "avgEase": 4.2,
+      "reviewCount": 13,
+      "workedCount": 11,
+      "expertAvgPracticality": 4.7,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "visual-learner", "reviewCount": 7, "workedCount": 6, "avgPracticality": 4.9, "avgEase": 4.4 },
+        { "nicheTagSlug": "writer-notes", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.7, "avgEase": 4.1 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การใช้ Matrix เปรียบเทียบแนวคิดเพื่อเตรียมสอบเปรียบเทียบและกรณีศึกษา",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "แนวปฏิบัติการจัดทำสรุปก่อนสอบระดับมัธยมปลายและมหาวิทยาลัย",
+        "url": null,
+        "doi": null,
+        "notes": "ทำซ้ำแบบตารางเปล่าได้ทันทีเพื่อเปลี่ยนจากการอ่านสรุปเป็น Active Recall"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000040",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Two-Column Q&A Sheet กระดาษพับครึ่งแปลงหัวข้อย่อยเป็นข้อสอบอัตนัย",
+    "summary": "แทนการลอกสรุปเป็นความเรียงยาวๆ ให้พับกระดาษครึ่งหนึ่ง ด้านซ้ายเขียนเป็นคำถามสั้น ด้านขวาเขียนคำตอบ พับแล้วทบทวนได้ทันทีเหมือนชีทข้อสอบ",
+    "steps_markdown": "1. พับกระดาษ A4 ตามแนวตั้งแบ่งซ้าย–ขวาเท่ากัน\n2. ระหว่างอ่านเนื้อหา ให้แปลงทุกประเด็นสำคัญเป็นคำถามฝั่งซ้าย เช่น \"ข้อเสียหลัก 3 ข้อของวิธีนี้คืออะไร\"\n3. เขียนคำตอบย่อเป็นบูลเล็ตในบรรทัดตรงกันฝั่งขวาโดยไม่ลอกยาวทั้งย่อหน้า\n4. ตอนทบทวน พับฝั่งขวาหลบไว้ด้านหลังแล้วไล่ตอบคำถามฝั่งซ้ายให้ครบทุกข้อ\n5. ติ๊กเครื่องหมาย ✓ หน้าข้อที่คล่อง และ × หน้าข้อที่ต้องกลับมาถามใหม่พรุ่งนี้",
+    "best_for": "สายเขียนและคนงบประหยัดที่อยากได้แฟลชการ์ดแบบง่ายโดยไม่ต้องตัดกระดาษหลายสิบใบ",
+    "limitations": "คำถามอยู่เรียงตามลำดับเดิมตลอด จึงอาจเผลอจำคำตอบตามตำแหน่งบน–ล่างถ้าไม่สุ่มชี้ข้ามบรรทัด",
+    "niche_tag_slugs": ["writer-notes", "budget-friendly", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.4,
+      "avgEase": 4.6,
+      "reviewCount": 35,
+      "workedCount": 30,
+      "expertAvgPracticality": 4.3,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 16, "workedCount": 14, "avgPracticality": 4.5, "avgEase": 4.7 },
+        { "nicheTagSlug": "budget-friendly", "reviewCount": 14, "workedCount": 12, "avgPracticality": 4.4, "avgEase": 4.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "กระดาษพับครึ่งแบบ Toggle Q&A สำหรับทบทวนก่อนสอบ",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "วิธีจดทบทวนประหยัดอุปกรณ์สำหรับนักเรียนและนักศึกษา",
+        "url": null,
+        "doi": null,
+        "notes": "เหมาะมากเวลาต้องการสร้างชุดคำถามเร็วๆ ในห้องเรียนหรือบนกระดาษใบเดียว"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000041",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Traffic Light Syllabus ระบายสีบทเรียน เขียว–เหลือง–แดง จัดคิวอ่าน",
+    "summary": "เอาสารบัญหรือโครงรายวิชามาระบายสีความมั่นใจจริงเพื่อหยุดอาการอ่านซ้ำบทที่ชอบแล้วหลีกเลี่ยงบทที่ตัวเองกลัว",
+    "steps_markdown": "1. ก๊อปปี้หรือปริ้นรายการหัวข้อทั้งหมดของวิชานั้นลงใน 1 หน้ากระดาษ\n2. ระบายสีหลังทำควิซเช็กตัวเองสั้นๆ: แดง=ยังทำไม่ได้เลย, เหลือง=พอเข้าใจแต่ยังพลาดบ่อย, เขียว=คล่องแล้ว\n3. ห้ามจัดสีจากความรู้สึกว่า \"คุ้นตา\" ให้จัดจากผลที่ลองตอบปากเปล่าหรือทำโจทย์\n4. จัดเวลา 60% ให้สีแดง 30% ให้สีเหลือง และแค่ 10% เพื่อทวนรักษาสีเขียว\n5. อัปเดตสีทุก 2–3 วันให้เห็นความคืบหน้าชัดเจนจนลดความกังวลก่อนสอบ",
+    "best_for": "คนที่อ่านหนังสือไม่รู้จะเริ่มบทไหนก่อนและมักเผลออ่านซ้ำบทง่ายๆ เพื่อปลอบใจตัวเอง",
+    "limitations": "ต้องซื่อสัตย์กับตัวเองตอนประเมินสี ถ้าให้เขียวเร็วเกินไปจะพลาดเก็บหัวข้อสำคัญตอนท้าย",
+    "niche_tag_slugs": ["visual-learner", "beginner", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 4.6,
+      "reviewCount": 21,
+      "workedCount": 16,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 11, "workedCount": 9, "avgPracticality": 4.1, "avgEase": 4.7 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 9, "workedCount": 7, "avgPracticality": 4.0, "avgEase": 4.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "Retrospective Revision Timetable (ระบบระบายสีติดตามความแม่นยำ)",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "แนวทางจัดลำดับการทบทวนสอบแบบย้อนกลับตามความแม่นจริง",
+        "url": null,
+        "doi": null,
+        "notes": "ยืดหยุ่นกว่าตารางอ่านหนังสือแบบล็อกวันที่ซึ่งมักพังเมื่อมีงานด่วนแทรก"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000042",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Reverse Outline ร่างโครงย้อนกลับจากย่อหน้าในหนังสือเพื่อจับแก่น",
+    "summary": "สรุปแต่ละย่อหน้าของตำราหรือบทความให้เหลือเพียงประโยคใจความเดียว 10 คำ ช่วยมองเห็นตรรกะการเดินเรื่องและทวนบทความยาวได้เร็ว",
+    "steps_markdown": "1. ใส่หมายเลขกำกับทุกย่อหน้าในบทความหรือบทเรียนที่ต้องสอบ\n2. อ่านจบทีละย่อหน้าแล้วเขียนไว้ขอบกระดาษแค่ 1 ประโยคว่า \"ย่อหน้านี้กำลังพิสูจน์หรือบอกอะไร\"\n3. นำประโยคทั้งหมดมาเรียงต่อกันบนกระดาษแผ่นใหม่เพื่อเช็กการไหลของเหตุ–ผล\n4. ตัดประโยคที่เป็นแค่ตัวอย่างประกอบออกหากต้องจำเฉพาะโครงหลัก\n5. ใช้โครงย้อนกลับนี้เป็นโครงร่างตอนซ้อมเขียนข้อสอบอัตนัย",
+    "best_for": "นักศึกษาที่ต้องสอบอ่านบทความวิชาการยาวๆ หรือวิชาเรียงความ–รัฐศาสตร์–นิติศาสตร์",
+    "limitations": "ไม่ช่วยจำรายละเอียดปลีกย่อยหรือตัวเลขเฉพาะจุด จึงต้องเก็บรายละเอียดสำคัญแยกใส่การ์ดคำถาม",
+    "niche_tag_slugs": ["writer-notes", "solo-learner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.8,
+      "avgEase": 3.6,
+      "reviewCount": 12,
+      "workedCount": 8,
+      "expertAvgPracticality": 4.0,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 7, "workedCount": 5, "avgPracticality": 4.0, "avgEase": 3.7 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 5, "workedCount": 3, "avgPracticality": 3.7, "avgEase": 3.5 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "How to Read a Book",
+        "authors": "Adler, M. J., & Van Doren, C.",
+        "publication_year": 1972,
+        "source_name": "Touchstone",
+        "url": null,
+        "doi": null,
+        "notes": "สอดคล้องกับขั้น Analytical Reading ที่ดึงโครงกระดูกทางความคิดออกจากงานเขียน"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000043",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Teach-Back Trio ผลัดกันสอนบทละ 10 นาทีในกลุ่มติว 3 คน",
+    "summary": "แบ่งบทให้เพื่อนกลุ่มละ 3 คนไปเตรียมมาอธิบายสั้นๆ คนละ 10 นาที พร้อมกติกาผู้ฟังต้องถาม \"ทำไม\" อย่างน้อยคนละ 1 คำถามเพื่อกันอ่านตามสไลด์",
+    "steps_markdown": "1. จัดกลุ่มเล็กแค่ 3 คน (ใหญ่กว่านี้จะคุยเล่นและมีคนไม่ทันพูด) แล้วแบ่งหัวข้อล่วงหน้าคนละ 1 บท\n2. แต่ละคนเตรียมชีทเปล่าหรือกระดานเล็ก ห้ามก้มอ่านตามตำราตรงตัว\n3. จับเวลาสอนคนละ 10 นาทีเต็ม โดยผู้ฟังจดจุดที่ตัวเองยังไม่เข้าใจระหว่างฟัง\n4. จบรอบให้ถาม 2 คำถามเจาะลึก ถ้าผู้สอนตอบไม่ชัดให้ทั้งกลุ่มช่วยกันเปิดตำราเคลียร์ตรงนั้น\n5. จดสรุป 3 บรรทัดท้ายคาบติวว่าจุดไหนทั้งกลุ่มเข้าใจตรงกันและจุดไหนยังต้องกลับไปทวน",
+    "best_for": "สายงานกลุ่มที่อยากลดอาการง่วงตอนอ่านคนเดียวและบังคับตัวเองเตรียมตัวให้ลึกพอจะอธิบายให้คนอื่นฟัง",
+    "limitations": "ล่มได้ง่ายถ้ามีสมาชิกไม่ทำการบ้านมาหรือกลุ่มเผลอคุยออกนอกเรื่องนานเกินครึ่งเวลา",
+    "niche_tag_slugs": ["group-work", "exam-sprint", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.1,
+      "avgEase": 3.5,
+      "reviewCount": 20,
+      "workedCount": 14,
+      "expertAvgPracticality": 4.2,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 14, "workedCount": 11, "avgPracticality": 4.3, "avgEase": 3.7 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 7, "workedCount": 5, "avgPracticality": 4.0, "avgEase": 3.4 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การจัดการกลุ่มติวแบบ Jigsaw ขนาด 3 คนพร้อมเวลาซักถาม",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์การเรียนรู้แบบร่วมมือในห้องเรียนและกลุ่มติว",
+        "url": null,
+        "doi": null,
+        "notes": "การบังคับจำกัดจำนวนคนและจับเวลาช่วยลดโอกาสที่กลุ่มติวจะกลายเป็นการนั่งคุยเล่น"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000044",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Blank Sheet Re-Derivation ปิดเฉลยแล้วเขียนพิสูจน์หรือโค้ดซ้ำจากศูนย์",
+    "summary": "แก้กับดัก \"อ่านเฉลยแล้วพยักหน้าว่าเข้าใจ\" ด้วยการปิดเฉลยให้มิดแล้วลงมือแก้โจทย์หรือเขียนโค้ดบรรทัดแรกจนจบด้วยตัวเอง",
+    "steps_markdown": "1. เลือกโจทย์ยาก บทพิสูจน์ หรืออัลกอริทึม 1 ข้อที่เพิ่งอ่านเฉลยแล้วคิดว่าเข้าใจ\n2. รออย่างน้อย 15–30 นาที (หรือข้ามวัน) เพื่อไม่ให้จำติดแค่ความจำระยะสั้น\n3. ปิดเฉลยและหน้าหนังสือทั้งหมด เปิดกระดาษเปล่าหรือไฟล์ว่างแล้วเขียนตั้งแต่ต้นจนได้คำตอบ\n4. จุดไหนตันเกิน 2 นาที ให้แอบเปิดดูแค่บรรทัดถัดไป 1 บรรทัดแล้วรีบปิดกลับ\n5. ทำซ้ำเฉพาะข้อที่ต้องแอบดูในวันรุ่งขึ้นจนเขียนจบได้รวดเดียวไม่สะดุด",
+    "best_for": "สายเขียนโค้ด คณิตศาสตร์ ฟิสิกส์ บัญชี และวิศวกรรมที่มักงงในห้องสอบทั้งที่ตอนอ่านเฉลยรู้สึกง่าย",
+    "limitations": "ต้องใช้เวลาต่อข้อมากกว่าการนั่งอ่านเฉลยเร็วๆ และไม่จำเป็นต้องทำซ้ำกับข้อที่ง่ายเกินไปจนทำได้คล่องอยู่แล้ว",
+    "niche_tag_slugs": ["hands-on", "solo-learner", "exam-sprint"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.9,
+      "avgEase": 3.8,
+      "reviewCount": 10,
+      "workedCount": 9,
+      "expertAvgPracticality": 4.9,
+      "expertReviewCount": 3,
+      "nicheTagStats": [
+        { "nicheTagSlug": "hands-on", "reviewCount": 7, "workedCount": 7, "avgPracticality": 5.0, "avgEase": 3.9 },
+        { "nicheTagSlug": "solo-learner", "reviewCount": 5, "workedCount": 4, "avgPracticality": 4.8, "avgEase": 3.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "How to Solve It: A New Aspect of Mathematical Method",
+        "authors": "Pólya, G.",
+        "publication_year": 1945,
+        "source_name": "Princeton University Press",
+        "url": null,
+        "doi": null,
+        "notes": "เน้นการฝึกทบทวนเส้นทางการแก้ปัญหาด้วยตัวเองตั้งแต่การวางแผนจนถึงตรวจคำตอบ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000045",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Distractor Dissection วิเคราะห์เหตุผลว่าตัวเลือกที่ผิดในช้อยส์หลอกตรงไหน",
+    "summary": "หลังตรวจข้อสอบปรนัย อย่าหยุดแค่ดูว่าข้อไหนถูก แต่เขียน 1 วลีสั้นข้างช้อยส์ที่ผิดว่า \"ผิดเพราะคำไหน\" เพื่อฝึกสายตาจับกับดักข้อสอบ",
+    "steps_markdown": "1. เลือกข้อสอบปรนัยเฉพาะข้อที่คุณลังเลหรือเดาถูกหวุดหวิด 5–10 ข้อต่อรอบ\n2. วงกลมคำเฉลยที่ถูกต้องแล้วอ่านตัวเลือกที่เหลืออีก 3–4 ข้ออย่างละเอียด\n3. ขีดฆ่าคำหรือตัวเลขที่เป็นจุดทำให้ตัวเลือกนั้นผิด เช่น สลับหน่วย เหมารวม หรือเงื่อนไขเกิน\n4. แก้ข้อความในตัวเลือกที่ผิดนั้นให้กลายเป็นข้อความที่ถูกต้อง 1 จุด\n5. เก็บแพตเทิร์นหลอกที่เจอบ่อยไว้เตือนตัวเองก่อนเข้าสอบ",
+    "best_for": "การสอบปรนัยจำนวนมาก เช่น สอบ ก.พ. TGAT/TPAT ใบประกอบวิชาชีพ หรือข้อสอบ IT Certification",
+    "limitations": "กินเวลามากถ้าทำทุกข้อที่รู้อยู่แล้ว ควรเจาะเฉพาะข้อที่ผิด ข้อที่ลังเล และข้อที่ออกซ้ำบ่อย",
+    "niche_tag_slugs": ["exam-sprint", "hands-on", "writer-notes"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.2,
+      "avgEase": 3.7,
+      "reviewCount": 17,
+      "workedCount": 13,
+      "expertAvgPracticality": 4.4,
+      "expertReviewCount": 2,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.3, "avgEase": 3.8 },
+        { "nicheTagSlug": "hands-on", "reviewCount": 6, "workedCount": 5, "avgPracticality": 4.2, "avgEase": 3.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "การวิเคราะห์ตัวลวง (Distractor Analysis) ในข้อสอบปรนัยมาตรฐาน",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์การเตรียมสอบใบประกอบวิชาชีพและข้อสอบแข่งขัน",
+        "url": null,
+        "doi": null,
+        "notes": "เพิ่มมูลค่าจากข้อสอบหนึ่งข้อให้ได้ความรู้เทียบเท่าการทวนคำถามย่อย 4 ข้อ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000046",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Exam Day Cheat-Sheet Draft ย่อสรุปทั้งหมดเหลือใบเดียวแม้ห้องสอบไม่ให้เอาเข้า",
+    "summary": "สมมติว่าอาจารย์อนุญาตให้พกกระดาษ A4 เข้าได้แค่ 1 แผ่นแล้วคัดเฉพาะจุดสำคัญสุดลงไป กระบวนการคัดทิ้งและจัดเรียงช่วยจัดระเบียบความจำทั้งเทอม",
+    "steps_markdown": "1. เตรียมกระดาษ A4 แผ่นเดียวและตั้งกติกาว่าจะไม่ใช้แผ่นที่สอง\n2. คัดออกทุกอย่างที่จำได้ขึ้นใจแล้ว เหลือเฉพาะสูตร เงื่อนไข ข้อยกเว้น และความต่างที่สับสนบ่อย\n3. จัดโซนเป็นช่องสี่เหลี่ยมชัดเจน ไม่ต้องเขียนตัวเล็กยิบจนอ่านไม่ออกเพราะจะสติหลุด\n4. หลังเขียนเสร็จให้ลองทำข้อสอบ 1 ชุดโดยเปิดดูได้แค่ใบนี้ เพื่อเช็กว่ายังขาดเรื่องสำคัญอะไร\n5. เช้าวันสอบอ่านทวนเฉพาะแผ่นเดียวนี้ 10 นาทีแล้วเก็บเข้ากระเป๋าอย่างมั่นใจ",
+    "best_for": "สายเขียน/สรุปที่ต้องการกิจกรรมปิดจบการเตรียมสอบและลดความลนลานก่อนเดินเข้าห้องสอบ",
+    "limitations": "ต้องเตือนตัวเองไม่ให้เอาเวลาไปเขียนสวยหรือเน้นลอกทุกอย่างด้วยลายมือจิ๋วจนไม่ได้ซ้อมทำโจทย์",
+    "niche_tag_slugs": ["writer-notes", "exam-sprint", "budget-friendly"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 4.1,
+      "reviewCount": 22,
+      "workedCount": 16,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "writer-notes", "reviewCount": 12, "workedCount": 9, "avgPracticality": 4.1, "avgEase": 4.2 },
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 10, "workedCount": 7, "avgPracticality": 4.0, "avgEase": 4.0 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "เทคนิคสร้าง One-Page Reference Sheet ก่อนสอบ",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์การเตรียมสอบในวิชากึ่งคำนวณและวิชาบรรยาย",
+        "url": null,
+        "doi": null,
+        "notes": "คุณค่าสูงสุดเกิดขึ้นระหว่างตัดสินใจคัดเข้า–คัดออกข้อมูล มากกว่าตอนถืออ่านผ่านๆ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000047",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Margin Question Marks เขียนสัญลักษณ์ถาม–สงสัย–จุดเน้นข้างขอบหน้า",
+    "summary": "กำหนดสัญลักษณ์ดินสอ 3 แบบ (? งงมาก, ! สำคัญออกสอบ, * ต้องไปหาตัวอย่าง) ไว้ข้างบรรทัดขณะเรียน ช่วยให้ตอนทวนก่อนสอบไม่ต้องอ่านตั้งแต่บรรทัดแรกใหม่",
+    "steps_markdown": "1. ตกลงสัญลักษณ์กับตัวเองเพียง 3–4 แบบที่ใช้ตลอดทั้งเล่ม เช่น ? = งง, ! = กฎหลัก, ★ = อาจารย์ย้ำ\n2. ระหว่างฟังเลกเชอร์หรืออ่านรอบแรก ใช้ดินสอวางสัญลักษณ์ที่ขอบนอกอย่างไวโดยไม่หยุดจดยาว\n3. จบคาบหรือจบบท ให้เปิดไล่เก็บเฉพาะเครื่องหมาย ? ภายในวันนั้นเพื่อให้หายค้างคา\n4. ก่อนสอบ 1 สัปดาห์ ให้พลิกกวาดดูเฉพาะบรรทัดที่มี ! และ ★ เป็นชุดทบทวนด่วน\n5. ลบหรือขีดฆ่าเครื่องหมาย ? เมื่อเข้าใจเคลียร์แล้วเพื่อลดความรกตา",
+    "best_for": "มือใหม่และสายสมาธิสั้นที่ไม่อยากหยุดอ่านเพื่อจดโน้ตยาวๆ แต่กลัวลืมว่าติดตรงไหน",
+    "limitations": "ถ้าวางสัญลักษณ์เกลื่อนเต็มหน้าจะแยกความสำคัญไม่ออก และยังไม่ช่วยดึงความจำหากไม่นำไปแปลงเป็นคำถามทบทวน",
+    "niche_tag_slugs": ["beginner", "frequent-switch", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.5,
+      "avgEase": 4.7,
+      "reviewCount": 18,
+      "workedCount": 12,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "beginner", "reviewCount": 9, "workedCount": 6, "avgPracticality": 3.6, "avgEase": 4.8 },
+        { "nicheTagSlug": "short-time", "reviewCount": 8, "workedCount": 5, "avgPracticality": 3.5, "avgEase": 4.6 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "book",
+        "title": "How to Read a Book",
+        "authors": "Adler, M. J., & Van Doren, C.",
+        "publication_year": 1972,
+        "source_name": "Touchstone",
+        "url": null,
+        "doi": null,
+        "notes": "แนะนำการทำเครื่องหมายเชิงโต้ตอบขอบหน้าหนังสือเพื่อให้ผู้อ่านตื่นตัวตลอดการอ่าน"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000048",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Micro-Quiz Swap แลกกันออกข้อสอบสั้น 5 ข้อกับเพื่อนท้ายคาบ",
+    "summary": "บังคับให้ตัวเองและเพื่อนคนละ 1 ชุดออกข้อสอบสั้นๆ ที่หลอกเนียนที่สุด 5 ข้อแล้วสลับกันทำ ได้ทั้งฝึกจับจุดออกสอบและทดสอบตัวเองพร้อมกัน",
+    "steps_markdown": "1. หลังเรียนจบบท ให้จับคู่กับเพื่อนแล้วแยกกันออกข้อสอบ 5 ข้อภายใน 10 นาที (เป็นคำถามปลายเปิดหรือช้อยส์ก็ได้)\n2. ห้ามถามท่องจำตรงๆ เช่น \"ปีอะไร\" ให้เน้นถาม \"ถ้าเปลี่ยนเงื่อนไข X จะเกิดอะไร\" อย่างน้อย 2 ข้อ\n3. เขียนเฉลยสั้นและหน้าหนังสืออ้างอิงไว้ด้านหลังกระดาษ\n4. สลับกันทำแบบจับเวลา 5 นาทีโดยปิดสมุดทั้งหมด\n5. ตรวจแล้วแลกเปลี่ยนเหตุผลกันว่าข้อไหนตั้งกำกวมหรือจุดไหนทั้งคู่พลาด",
+    "best_for": "สายงานกลุ่มหรือคู่บัดดี้เรียนที่ต้องการเพิ่มความสนุกและมุมมองคำถามนอกเหนือจากที่ตัวเองคิดออก",
+    "limitations": "คุณภาพของคำถามขึ้นอยู่กับความเข้าใจของเพื่อน ต้องยึดตำราและสไลด์อาจารย์เป็นหลักเมื่อเฉลยขัดกัน",
+    "niche_tag_slugs": ["group-work", "short-time", "hands-on"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.0,
+      "avgEase": 3.8,
+      "reviewCount": 14,
+      "workedCount": 10,
+      "expertAvgPracticality": 4.1,
+      "expertReviewCount": 1,
+      "nicheTagStats": [
+        { "nicheTagSlug": "group-work", "reviewCount": 10, "workedCount": 8, "avgPracticality": 4.2, "avgEase": 4.0 },
+        { "nicheTagSlug": "short-time", "reviewCount": 5, "workedCount": 3, "avgPracticality": 3.9, "avgEase": 3.7 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "Peer Question Exchange สำหรับทวนบทเรียนท้ายคาบ",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "กิจกรรมทบทวนในชั้นเรียนและการจับคู่ติวหนังสือ",
+        "url": null,
+        "doi": null,
+        "notes": "การออกคำถามเองบังคับให้วิเคราะห์โครงสร้างเนื้อหาเทียบเท่ากับการเฉลยข้อสอบ"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000049",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "Trap-Word Spotlight ขีดเส้นใต้คำพลิกโจทย์อย่าง \"ยกเว้น–น้อยที่สุด–ไม่ถูกต้อง\"",
+    "summary": "สร้างกล้ามเนื้อสายตาให้จับคำปฏิเสธ คำบอกหน่วย และคำจำกัดขอบเขตทุกครั้งก่อนอ่านตัวเลือก ลดคะแนนหล่นฟรีจากความสะเพร่า",
+    "steps_markdown": "1. ตกลงนิสัยปากกาทุกครั้งที่ซ้อมทำโจทย์: วงกลมคำปฏิเสธ/พลิกโจทย์ เช่น \"ไม่\", \"ยกเว้น\", \"น้อยที่สุด\", \"เท่านั้น\"\n2. ขีดเส้นใต้ 2 เส้นใต้หน่วยวัดและช่วงเวลา เช่น นาที vs ชั่วโมง, ร้อยละ vs จำนวนเต็ม\n3. อ่านคำถามซ้ำอีกครั้งหลังคำนวณเสร็จ เพื่อเช็กว่าไม่ได้ตอบค่า x ทั้งที่โจทย์ถามค่า 2x\n4. เก็บสถิติหลังทำแบบฝึกหัดว่าสัปดาห์นี้ลดคะแนนเสียฟรีได้กี่ข้อ\n5. ทำจนกลายเป็นปฏิกิริยาอัตโนมัติในห้องสอบจริง",
+    "best_for": "คนที่รู้เนื้อหาดีอยู่แล้วแต่ชอบโดนหักคะแนนฟรี 5–10% ทุกครั้งเพราะรีบอ่านโจทย์ไม่จบ",
+    "limitations": "ไม่ช่วยเพิ่มคะแนนถ้ายังไม่เข้าใจเนื้อหาหลัก แต่คุ้มมากในฐานะตาข่ายนิรภัยกันพลาดตอนใกล้สอบ",
+    "niche_tag_slugs": ["exam-sprint", "beginner", "short-time"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 3.6,
+      "avgEase": 4.8,
+      "reviewCount": 23,
+      "workedCount": 16,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 13, "workedCount": 10, "avgPracticality": 3.8, "avgEase": 4.9 },
+        { "nicheTagSlug": "beginner", "reviewCount": 10, "workedCount": 7, "avgPracticality": 3.6, "avgEase": 4.8 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "เช็กลิสต์ป้องกันข้อผิดพลาดจากความสะเพร่าในห้องสอบจับเวลา",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "ประสบการณ์การวิเคราะห์กระดาษคำตอบนักเรียนที่คะแนนต่ำกว่าความรู้จริง",
+        "url": null,
+        "doi": null,
+        "notes": "ควรฝึกคู่กับการจับเวลาจริงเพื่อให้เกิดเป็นนิสัยภายใต้ความเครียด"
+      }
+    ]
+  },
+  {
+    "id": "01000000-0000-4000-8000-000000000050",
+    "category_slug": "education",
+    "topic_slug": "exam-review",
+    "title": "7-Day Backwards Countdown วางแผนทวนย้อนหลังจากวันสอบถึงวันนี้",
+    "summary": "แทนการกางแผนจากวันแรกจนอ่านไม่ทัน ให้ปักหมุดวันสอบก่อนแล้วไล่ย้อนมาทีละวันว่าวันไหนเก็บจุดอ่อน วันไหนจำลองสอบ และวันไหนพักสมอง",
+    "steps_markdown": "1. เขียนวันสอบไว้ช่องล่างสุด (วันที่ 0) แล้วกันคืนก่อนสอบไว้แค่ทบทวนเบาๆ 1–2 ชม. และนอนเต็มที่\n2. วันที่ -2 และ -1: เว้นไว้ทำข้อสอบจำลองจับเวลาและทบทวนเฉพาะสมุดจุดพลาด (Error Log)\n3. วันที่ -4 และ -3: เคลียร์บทสีแดง/เหลืองที่ยังพลาดบ่อยและฝึกคละโจทย์ต่างบท\n4. วันที่ -6 และ -5: เก็บสรุปภาพรวมทุกบทพร้อมสร้างคำถามทบทวนและชุดการ์ดที่ยังขาด\n5. กันช่องว่างสำรองอย่างน้อยครึ่งวันไว้เผื่อมีงานด่วนหรือบทที่กินเวลากว่าคาด",
+    "best_for": "สายสอบเร่งด่วนช่วงโค้งสุดท้าย 1 สัปดาห์ที่มักตกใจจนจัดคิวอ่านมั่วและโต้รุ่งคืนก่อนสอบ",
+    "limitations": "ถ้าพื้นฐานยังเหลือบทไม่เคยเรียนเกินครึ่ง แผน 7 วันจะช่วยได้แค่ประคองคะแนน ไม่ทันเข้าใจลึกทุกหัวข้อ",
+    "niche_tag_slugs": ["exam-sprint", "short-time", "beginner"],
+    "image_path": null,
+    "demo_seed_stats": {
+      "avgPracticality": 4.1,
+      "avgEase": 4.2,
+      "reviewCount": 24,
+      "workedCount": 18,
+      "expertAvgPracticality": null,
+      "expertReviewCount": 0,
+      "nicheTagStats": [
+        { "nicheTagSlug": "exam-sprint", "reviewCount": 15, "workedCount": 12, "avgPracticality": 4.2, "avgEase": 4.3 },
+        { "nicheTagSlug": "short-time", "reviewCount": 9, "workedCount": 7, "avgPracticality": 4.0, "avgEase": 4.2 }
+      ]
+    },
+    "references": [
+      {
+        "ref_type": "experience",
+        "title": "Backward Scheduling สำหรับสัปดาห์สุดท้ายก่อนสอบ",
+        "authors": "",
+        "publication_year": null,
+        "source_name": "แนวทางวางแผนการอ่านสอบเพื่อลดการโต้รุ่งคืนก่อนวันจริง",
+        "url": null,
+        "doi": null,
+        "notes": "ควรกันเวลาพักผ่อนคืนก่อนสอบไว้อย่างชัดเจนเพื่อรักษาสมาธิในห้องสอบ"
+      }
+    ]
+  }
+]
